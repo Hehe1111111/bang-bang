@@ -6,12 +6,53 @@ import datetime, gzip, sys
 from collections import Counter, defaultdict
 from common import *
 from inspect_packages import load_index
+from find_candidates import words, JUNK
 
 SWITCH_MARGIN = 12      # an alternative must be clearly better before it replaces a working link
 ROOTS = {"art", "ui", "audio", "astcinpack", "document", "scenes", "assets"}
 THIS_MONTH = datetime.date.today().strftime("%Y-%m")
 HERO = re.compile(r"(?:^|/)(?:zzp\d_)?hero_(?:next|lod_)?([a-z0-9]+?)_skin", re.I)
 SLOT = re.compile(r"/hero_[a-z0-9]+_skin(\d*)(?:_high|_\d)?(?:_add)?\.unity3d$", re.I)
+
+SHARED = re.compile(r"/(shadervariants\w*|inbattledepend\w*|herotexturedepend\w*)\.unity3d$", re.I)   # used by every hero
+
+def parts(pkg):
+    """{part name: (size, skin number)} for the models and effects in a package.
+    Interface pictures and voice lines are left out: copies of one skin differ there without any visible effect."""
+    out = {}
+    for f in pkg.get("files", []):
+        n = f[0].lower(); b = n.rsplit("/", 1)[-1]
+        if n.startswith("art/") and b.endswith(".unity3d") and "heroshow" not in b and not SHARED.search("/" + b) and f[1] > 1500:
+            m = re.search(r"_skin(\d+)", b)
+            out[b] = (f[1], m.group(1) if m else "")
+    return out
+
+def fuller(new, old):
+    """How many more parts `new` has than `old`, or 0 when they are not the same skin or `new` also lacks some.
+    Repacked copies get new checksums but keep the size to within a few bytes, so a part is the same by name and size."""
+    if len(old) < 4:
+        return 0
+    same = sum(k in new and abs(new[k][0] - v[0]) <= 64 for k, v in old.items())
+    lost = sum(k not in new for k in old)
+    # zzp files are the extra effect layers and keep the number of the original skin, so one number means one skin.
+    # Any other numbered file replaces a different skin of the hero, which is not what this package is for.
+    extra = [k for k in new if k not in old and (k.startswith("zzp") or not new[k][1])]
+    numbers = {new[k][1] for k in new if k.startswith("zzp")} - {""}
+    heroes_in = lambda p: {m.group(1) for k in p if (m := HERO.search(k))}
+    if heroes_in(new) - heroes_in(old):   # carries another hero's model too
+        return 0
+    others = lambda p: sum(bool(v[1]) and not k.startswith("zzp") for k, v in p.items())
+    model = [k for k in old if re.match(r"hero_\w+_skin(_high_add|_extlow_add)?\.unity3d$", k)]
+    if not model or any(k not in new or abs(new[k][0] - old[k][0]) > 64 for k in model):   # must be the same hero model
+        return 0
+    if (same < 0.7 * len(old) or lost > 0.1 * len(old) or len(extra) <= lost or len(numbers) > 1
+            or others(new) > others(old)):
+        return 0
+    return len(extra) - lost
+
+def overlap(p, q):
+    """Share of the parts in q that p holds too (same name and size)."""
+    return sum(k in p and abs(p[k][0] - v[0]) <= 64 for k, v in q.items()) / max(1, len(q))
 
 def facts(pkg):
     names = [f[0].lower() for f in pkg.get("files", [])]
@@ -25,6 +66,7 @@ def facts(pkg):
         "audio": any(n.endswith(".bnk") for n in names),
         "tiers": sum(any(f"zzp{i}_" in n for n in names) for i in (1, 2)),
         "manifest": any(n.startswith("document/") for n in names),
+        "shared": any(SHARED.search(n) for n in names),
         "odd_root": sorted({n.split("/")[0] for n in names} - ROOTS),
         "wrapped": bool(names) and sum(n.startswith(("art/", "ui/", "audio/", "astcinpack/", "document/")) for n in names) < len(names) / 2,
     }
@@ -87,6 +129,8 @@ def judge(pkg, kind, hero_codes=None, foreign=frozenset(), hint=""):
         content, partial = 60, False
     if f["manifest"]:
         content -= 10; notes.append("overwrites game manifest files")
+    if f["shared"]:   # these go stale with the next game update and can break other heroes
+        content -= 15; notes.append("overwrites shared game files")
     if f["odd_root"]:
         content -= 5; notes.append("stray files: " + ", ".join(f["odd_root"][:2]))
     if year and year < 2023: notes.append(f"built {built}")
@@ -174,6 +218,47 @@ def main():
                 v.update(list(facts(idx[loc[3]])["codes"])[:1])
         votes[h["heroInfo"]["id"]] = v
     main_code = {i: v.most_common(1)[0][0] for i, v in votes.items()}
+    by_code = defaultdict(list)   # hero code -> every readable package that replaces the default slot
+    for sha in by_blob:
+        pkg = idx.get(sha)
+        if pkg and pkg.get("files"):
+            f = facts(pkg)
+            if f["codes"] and (not f["slots"] or "" in f["slots"]):
+                by_code[f["codes"].most_common(1)[0][0]].append((sha, parts(pkg)))
+
+    hero_words = {h["heroInfo"]["id"]: "".join(words(h["heroInfo"]["name"])) for h in heroes}
+
+    def names_other(sha, hid, skin, skins):
+        """True if a file name says this is another hero or another skin of the same hero."""
+        mine = set(words(skin)) - JUNK
+        clash = {w for s in skins if s != skin for w in set(words(s)) - JUNK if len(w) > 3} - mine
+        for _, path, _ in by_blob[sha]:
+            w = words(path.rsplit("/", 1)[-1][:-4]); flat = "".join(words(path[:-4]))
+            if any(len(n) > 3 and n in flat and n not in hero_words[hid] and hero_words[hid] not in flat
+                   for i, n in hero_words.items() if i != hid):
+                return True
+            if set(w) & clash and not set(w) & mine:
+                return True
+        return False
+
+    def fullest(loc, verdict, codes, foreign, hid, skin, skins, rest):
+        """The copy of the same skin with the most models and effects, searched over all packages of the hero."""
+        mine = parts(idx[loc[3]]); found = None
+        for code in codes:
+            for sha, p in by_code.get(code, []):
+                if sha == loc[3] or not (gain := fuller(p, mine)):
+                    continue
+                like = overlap(p, mine)
+                if names_other(sha, hid, skin, skins) or any(b == sha or overlap(p, q) >= like for b, q in rest):
+                    continue   # it is, or looks at least as much like, another skin of this hero
+                v = judge(idx[sha], "skin", codes, foreign)
+                if v[0] < verdict[0] - 10 or (v[0] < verdict[0] and gain < 4) or (v[1] != "good" and v[1] != verdict[1]) or len(v[2]) > len(verdict[2]):
+                    continue   # never trade a healthy recent build for a much older or flawed one
+                c = max(by_blob[sha], key=lambda x: src[x[0]].get("pushed_at", ""))
+                key = (gain, v[0], *pref((c[0], c[1], c[2], sha)))
+                if not found or key > found[0]:
+                    found = (key, (c[0], c[1], c[2], sha), v)
+        return found
 
     for h in heroes:
         info = h["heroInfo"]; names = {s["id"]: s["name"] for s in h["skins"]}
@@ -182,6 +267,8 @@ def main():
         foreign = {c for i, c in main_code.items() if i != hid}
         codes = {c for c, n in votes[hid].items() if n >= 3} - foreign | {main_code[hid]}
         codes |= {re.sub(r"[^a-z0-9]", "", info["name"].lower())}
+        held = {i: (c[3], parts(idx[c[3]])) for i, d in links.items()   # what each skin uses now
+                if (c := locate(d.get("sc"))) and idx.get(c[3], {}).get("files")}
         for sid, name in names.items():
             label = f"{info['name']} / {name}"; d = links.get(sid)
             cur = locate(d and d.get("sc")); now = judge(idx.get(cur[3]) if cur else None, "skin", codes, foreign, hint(cur, info["name"]))
@@ -204,7 +291,13 @@ def main():
                     key_ = (v[0], *pref(c))
                     if v[0] and (not best or key_ > best_key):
                         best, how, best_key = (c, v), source, key_
-            if best and best[1][0] >= now[0] + (SWITCH_MARGIN if now[0] else 1):
+            take = best and best[1][0] >= now[0] + (SWITCH_MARGIN if now[0] else 1)
+            base = best if take else (cur, now) if now[0] else None
+            more = base and fullest(*base, codes, foreign, hid, name, list(names.values()),
+                                    [x for i, x in held.items() if i != sid and x[0] != base[0][3]])
+            if more:
+                best, how, take = more[1:], f"fuller copy, {more[0][0]} more parts", True
+            if take:
                 if d is None:
                     d = {"skinInfo": sid}; h.setdefault("defaultSkins", []).append(d)
                 changes.append((label, now[0], best[1][0], f"{best[0][0]}/{best[0][1]}", how,

@@ -9,6 +9,20 @@ def pkg(files, built="2026-05", **k):
 FULL = ["Art/android/h/hero_ling_skin_high_add.unity3d", "Art/android/l/ling_skill01.unity3d", "UI/android/a.unity3d"]
 
 class Tools(unittest.TestCase):
+    def test_fuller_copy_wins_only_for_the_same_skin(self):
+        base = [["Art/android/h/hero_x_skin.unity3d", 900000, "a"]] + [
+            [f"Art/android/n/next_x_skill0{i}_fire.unity3d", 20000 + i, "b"] for i in range(5)]
+        layer = [[f"Art/android/zzp2_n/zzp2_next_x_skill0{i}_fire_skin12_add.unity3d", 30000, "c"] for i in range(3)]
+        p = lambda files: curate.parts({"files": files})
+        self.assertEqual(curate.fuller(p(base + layer), p(base)), 3)
+        self.assertEqual(curate.fuller(p(base), p(base + layer)), 0)
+        repacked = [[n, size + 10, "z"] for n, size, _ in base + layer]          # same skin, new checksums
+        self.assertEqual(curate.fuller(p(repacked), p(base)), 3)
+        other = [[base[0][0], 700000, "d"]] + base[1:] + layer                    # a different hero model
+        self.assertEqual(curate.fuller(p(other), p(base)), 0)
+        pack = base + layer + [["Art/android/n/next_x_skill01_fire_skin03_add.unity3d", 20000, "e"]]
+        self.assertEqual(curate.fuller(p(pack), p(base)), 0)                      # also replaces another skin
+
     def test_parse(self):
         self.assertEqual(common.parse("https://github.com/o/r/raw/main/a%20b/c.zip"), ("o/r", "a b/c.zip"))
         self.assertEqual(common.parse("https://raw.githubusercontent.com/o/r/refs/heads/main/x.zip"), ("o/r", "x.zip"))
