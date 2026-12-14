@@ -1,0 +1,91 @@
+name: Update catalog
+# Weekly (Tuesday 02:23 UTC) or by hand. On schedule `inputs.*` are empty, so the defaults below apply.
+on:
+  schedule: [{cron: "23 2 * * 2"}]
+  workflow_dispatch:
+    inputs:
+      rescan: {description: "Discover, rescan sources and re-curate", type: boolean, default: true}
+permissions: {contents: write, issues: write}
+concurrency: library
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      GH_TOKEN: "${{ github.token }}"
+      RESCAN: "${{ github.event_name == 'schedule' || inputs.rescan }}"
+    steps:
+      - uses: actions/checkout@v5
+      - name: Fetch the package index
+        run: gh release download index -p packages.json.gz -D data --clobber || echo "no index release yet, using the committed copy"
+      - name: Remember the published catalog
+        run: cp dist/catalog.json.gz "$RUNNER_TEMP/old.json.gz"
+      # Dead sources or a flaky API are reported in the summary and data/monitor.md; they never fail the run.
+      - name: Discover, rescan, curate
+        if: env.RESCAN == 'true'
+        run: |
+          python3 tools/discover.py || echo "discover failed (kept old list)" >> "$GITHUB_STEP_SUMMARY"
+          python3 tools/monitor.py || echo "monitor failed" >> "$GITHUB_STEP_SUMMARY"
+          python3 tools/artwork.py || echo "artwork failed (kept old file)" >> "$GITHUB_STEP_SUMMARY"
+          python3 tools/skins.py || echo "skins failed (kept old list)" >> "$GITHUB_STEP_SUMMARY"
+          python3 tools/find_candidates.py || echo "find_candidates failed" >> "$GITHUB_STEP_SUMMARY"
+          python3 tools/inspect_packages.py refs || echo "inspect refs incomplete" >> "$GITHUB_STEP_SUMMARY"
+          python3 tools/inspect_packages.py all || echo "inspect all incomplete (resumes next run)" >> "$GITHUB_STEP_SUMMARY"
+          python3 tools/match_content.py || echo "match_content failed" >> "$GITHUB_STEP_SUMMARY"
+          python3 tools/curate.py
+      - name: Check the new catalog
+        id: guard
+        run: |
+          python3 tools/curate.py
+          if python3 tools/guard.py "$RUNNER_TEMP/old.json.gz" && python3 -m unittest discover -s tests; then
+            echo ok=true >> "$GITHUB_OUTPUT"
+          else
+            echo ok=false >> "$GITHUB_OUTPUT"
+          fi
+      # Every selected URL must answer a plain (no token) HEAD request with the right size; dead ones are swapped for
+      # another copy of the same file or another candidate, then checked again.
+      - name: Verify source URLs
+        if: steps.guard.outputs.ok == 'true'
+        run: |
+          python3 tools/verify_urls.py | tee -a "$GITHUB_STEP_SUMMARY" || true
+          python3 tools/curate.py
+          python3 tools/verify_urls.py | tee -a "$GITHUB_STEP_SUMMARY" || true
+      - name: Rebuild and validate again
+        id: final
+        if: steps.guard.outputs.ok == 'true'
+        run: |
+          python3 tools/curate.py
+          if python3 tools/guard.py "$RUNNER_TEMP/old.json.gz" && python3 -m unittest discover -s tests; then
+            echo ok=true >> "$GITHUB_OUTPUT"
+          else
+            echo ok=false >> "$GITHUB_OUTPUT"
+          fi
+      - name: Save the package index
+        if: always()
+        run: |
+          gh release view index >/dev/null 2>&1 || gh release create index -t "Package index" -n "Zip directories keyed by blob id. Cache, replaced every run."
+          gh release upload index data/packages.json.gz --clobber || echo "index upload failed" >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit
+        if: always()
+        run: |
+          git rm -q --cached --ignore-unmatch data/packages.json.gz
+          ok=${{ steps.final.outputs.ok || 'false' }}
+          # Never publish a bad catalog: put the published dist/ and its selection back.
+          if [ "$ok" != "true" ]; then
+            cp "$RUNNER_TEMP/old.json.gz" dist/catalog.json.gz
+            git checkout -- REPORT.md data/selection.json 2>/dev/null || true
+          fi
+          git config user.name github-actions; git config user.email github-actions@users.noreply.github.com
+          # GitHub stops schedules after 60 days without a commit, so every run leaves one.
+          date -u +%F > data/last_run.txt
+          git add -A data dist REPORT.md; git diff --cached --quiet || git commit -qm "catalog: weekly update"
+          git pull -q --rebase && git push -q
+      - name: Open an issue if the catalog was not published
+        if: always() && steps.final.outputs.ok != 'true'
+        run: |
+          gh label create monitor --force >/dev/null
+          { echo "The weekly update did not publish dist/ (the catalog lost more than 5% of its packages, or tests failed)."
+            echo; echo "Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"; echo
+            head -c 20000 data/monitor.md; } > body.md
+          n=$(gh issue list --label monitor --state open --json number --jq '.[0].number')
+          if [ -n "$n" ]; then gh issue comment "$n" -F body.md; else gh issue create -t "Catalog update not published" -l monitor -F body.md; fi

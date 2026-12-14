@@ -1,0 +1,516 @@
+[
+  {
+    "name": "Tideborn Sailor",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/Kalea%20-%20Tideborn%20Sailor.webp",
+    "type": "Starlight Skin",
+    "id": 68
+  },
+  {
+    "name": "Dragon Charmer",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/Lylia%20-%20Dragon%20Charmer.jpg",
+    "type": "Collector Skin",
+    "id": 84
+  },
+  {
+    "name": "Empress of the Sands",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/Zetian%20-%20Empress%20of%20the%20Sands.jpg",
+    "type": "Collector Skin",
+    "id": 129
+  },
+  {
+    "name": "Carnival of Dread",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/Franco%20-%20Carnival%20of%20Dread.jpg",
+    "type": "Starlight Skin",
+    "id": 41
+  },
+  {
+    "name": "Wildfang Reckoner",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/Lukas%20-%20Wildfang%20Reckoner.jpg",
+    "type": "Starlight Skin",
+    "id": 81
+  },
+  {
+    "name": "Blaze of Dawn",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/Freya%20-%20Blaze%20of%20Dawn.jpg",
+    "type": "M8 Skin",
+    "id": 43
+  },
+  {
+    "name": "Ardent Blaze",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/Freya%20-%20Ardent%20Blaze.jpg",
+    "type": "M8 Skin",
+    "id": 43
+  },
+  {
+    "name": "Gilded Warden",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/Ixia%20-%20Gilded%20Warden.jpg",
+    "type": "Collector Skin",
+    "id": 60
+  },
+  {
+    "name": "Ascendant of Flame",
+    "image": "https://raw.githubusercontent.com/RyuDevGFX/updated-skin-v2/main/IMG/zilong-ascendant-flame.jpg",
+    "type": "CREATE Skin",
+    "id": 132
+  },
+  {
+    "name": "Feast of Eternity",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/kagura-feast-of-enternity.jpg",
+    "type": "Legend Skin (updated)",
+    "id": 66
+  },
+  {
+    "name": "Mr. Crabs",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/bane-mr-crabs.jpg",
+    "type": "SpongeBob Skin",
+    "id": 15
+  },
+  {
+    "name": "Oni kabuto",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/aldous-oni-kabuto.jpg",
+    "type": "Annual Starlight Skin",
+    "id": 3
+  },
+  {
+    "name": "Frostblade Duelist",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/suyou-frostblade-duelist.jpg",
+    "type": "Starlight Skin",
+    "id": 113
+  },
+  {
+    "name": "Aurora Gaming PH",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/lapu-aurora-gaming.jpg",
+    "type": "Champion Skin",
+    "id": 75
+  },
+  {
+    "name": "Colosus of Light",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/grock-collosus-of-light.jpg",
+    "type": "Finals MVP Skin",
+    "id": 48
+  },
+  {
+    "name": "The Purifier",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/bruno-the-purifier.jpg",
+    "type": "Collector Skin",
+    "id": 22
+  },
+  {
+    "name": "Jewel of Envy",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/valentina-jewel-of-envy.jpg",
+    "type": "Basic Skin",
+    "id": 119
+  },
+
+  {
+    "name": "Timeless Jade",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/zetian-timeless-jade.webp",
+    "type": "Epic Skin",
+    "id": 129
+  },
+  {
+    "name": "Glaze Earth",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/yuzhong-glaze-earth.jpg",
+    "type": "Epic Skin",
+    "id": 127
+  },
+  {
+    "name": "Imperatrix Arashi",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/obsidia-imperatrix-arashi.jpg",
+    "type": "The Aspirants Skin",
+    "id": 99
+  },
+  {
+    "name": "Spirit Artisan",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/nana-spirit-artisan.jpg",
+    "type": "Epic Skin",
+    "id": 94
+  },
+  {
+    "name": "Cyber Infiltrator",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/helcurt-cyber-infiltrator.jpg",
+    "type": "Epic Skin",
+    "id": 56
+  },
+  {
+    "name": "Kitsune Shadow",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/hayabusa-kitsune-shadow.jpg",
+    "type": "Starlight Skin",
+    "id": 55
+  },
+  {
+    "name": "Silverbolt",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/Selena-silverbolt.jpg",
+    "type": "The Aspirants Skin",
+    "id": 109
+  },
+  {
+    "name": "Sun Celestial Rebel",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/sun-celestial-rebel.jpg",
+    "type": "Collector Skin",
+    "id": 112
+  },
+  {
+    "name": "Raiden Maru",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/argus-raiden-maru.jpg",
+    "type": "Collector Titans",
+    "id": 8
+  },
+  {
+    "name": "Megumi Fushiguro",
+    "image": "https://liquipedia.net/commons/images/thumb/7/79/Julian_Megumi_Fushiguro_Skin.jpg/475px-Julian_Megumi_Fushiguro_Skin.jpg",
+    "type": "Jujutsu Kaisen Skin",
+    "id": 64
+  },
+  {
+    "name": "Nobara Kugisaki",
+    "image": "https://liquipedia.net/commons/images/thumb/e/ec/Melissa_Nobara_Kugisaki_Skin.jpg/475px-Melissa_Nobara_Kugisaki_Skin.jpg",
+    "type": "Jujutsu Kaisen Skin (Revamped)",
+    "id": 89
+  },
+  {
+    "name": "Yuji Itadori",
+    "image": "https://liquipedia.net/commons/images/thumb/0/0e/Yin_Yuji_Itadori_Skin.jpg/475px-Yin_Yuji_Itadori_Skin.jpg",
+    "type": "Jujutsu Kaisen Skin (Revamped)",
+    "id": 126
+  },
+  {
+    "name": "Satoru Gojo",
+    "image": "https://liquipedia.net/commons/images/thumb/5/5b/Xavier_Satoru_Gojo_Skin.jpg/475px-Xavier_Satoru_Gojo_Skin.jpg",
+    "type": "Jujutsu Kaisen Skin (Revamped)",
+    "id": 124
+  },
+  {
+    "name": "Electric Diva",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/guin-electric-diva.jpg",
+    "type": "Epic Skin",
+    "id": 49
+  },
+  {
+    "name": "Michael Jackson V2",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/chou-mj-v2.jpg",
+    "type": "MJ Skin V2",
+    "id": 27
+  },
+  {
+    "name": "Homelander",
+    "image": "https://raw.githubusercontent.com/RyuDevGFX/updated-skin-v2/main/IMG/argus-homelander.jpg",
+    "type": "Homelander Skin",
+    "id": 5
+  },
+  {
+    "name": "Blade of Rakshasa",
+    "image": "https://raw.githubusercontent.com/RyuDevGFX/updated-skin-v2/main/IMG/argus-blade-of-rakshasa.jpg",
+    "type": "Epic Skin",
+    "id": 8
+  },
+  {
+    "name": "Michael Jackson",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/chou-mj.jpg",
+    "type": "MJ Skin",
+    "id": 27
+  },
+  {
+    "name": "Big Smoke",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/paquito-bigsmoke.jpg",
+    "type": "GTA Skin",
+    "id": 14
+  },
+  {
+    "name": "MCDO",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/chou-mcdo.jpg",
+    "type": "MCDO Skin",
+    "id": 27
+  },
+  {
+    "name": "Finn",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/alu-fin.jpg",
+    "type": "Adventure Time Skin",
+    "id": 6
+  },
+  {
+    "name": "Jake",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/khufra-jake.jpg",
+    "type": "Adventure Time Skin",
+    "id": 72
+  },
+  {
+    "name": "Ken Masters 1",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/ken-outfit-1.jpg",
+    "type": "Street Fighter Skin (Outfit 1)",
+    "id": 27
+  },
+  {
+    "name": "Ken Masters 2",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/chou-ken-outfit-2.jpg",
+    "type": "Street Fighter Skin (Outfit 2)",
+    "id": 27
+  },
+
+  {
+    "name": "Ryu 1",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/paquito-ryu-oufit-1.jpg",
+    "type": "Street Fighter Skin (Outfit 1)",
+    "id": 101
+  },
+  {
+    "name": "Ryu 2",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/paquito-ryu-outfit-2.jpg",
+    "type": "Street Fighter Skin (Outfit 2)",
+    "id": 101
+  },
+  {
+    "name": "Chun Li 1",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/guin-chun-li-outfit-1.jpg",
+    "type": "Street Fighter Skin (Outfit 1)",
+    "id": 49
+  },
+  {
+    "name": "Chun Li 2",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/guin-chun-li-outfit-2.jpg",
+    "type": "Street Fighter Skin (Outfit 2)",
+    "id": 49
+  },
+  {
+    "name": "Guile 1",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/dyroth-guile-outfit-1.jpg",
+    "type": "Street Fighter Skin (Outfit 1)",
+    "id": 33
+  },
+  {
+    "name": "Guile 2",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/dyroth%2Bguile-outfit-2.jpg",
+    "type": "Street Fighter Skin (Outfit 2)",
+    "id": 33
+  },
+  {
+    "name": "Kaiju of the Deep",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/helcurt-kaiju.jpg",
+    "type": "Collector Titans",
+    "id": 56
+  },
+  {
+    "name": "Vulcan Lionheart",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/balmond-new-collector.jpg",
+    "type": "Collector Titans",
+    "id": 14
+  },
+  {
+    "name": "Ashbone Gunslinger",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/roger-special.jpg",
+    "type": "Special Skin",
+    "id": 106
+  },
+  {
+    "name": "Badlands Scrapper",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/joy-special.jpg",
+    "type": "Special Skin",
+    "id": 63
+  },
+  {
+    "name": "Skyblocker",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/kaja-skyblocker.jpg",
+    "type": "Epic Skin (Revamped)",
+    "id": 67
+  },
+  {
+    "name": "Starlight Harith",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/harith-starligth.jpg",
+    "type": "Starlight Skin",
+    "id": 53
+  },
+  {
+    "name": "Samurai Mech",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/jawhead-samurai.jpg",
+    "type": "Collector Skin (Revamped)",
+    "id": 61
+  },
+  {
+    "name": "God of Mountains",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/balmond-god-of-mountains-revamp.jpg",
+    "type": "Collector Skin (Revamped)",
+    "id": 14
+  },
+  {
+    "name": "War Lion",
+    "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/aulus-special-revamp.jpg",
+    "type": "Special Skin (Revamped)",
+    "id": 11
+  },
+  {
+    "name": "Imperial Assassin",
+    "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/56/Akai_Imperial_Assassin.png/revision/latest/scale-to-width-down/1000?cb=20260202010456",
+    "type": "Epic Skin (Revamped)",
+    "id": 2
+  },
+
+  {
+    "name": "Realm Watcher",
+    "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a7/Aldous_%28Realm_Watcher%29.jpg/revision/latest/scale-to-width-down/1000?cb=20211214153755",
+    "type": "Collector Skin (Optimized)",
+    "id": 3
+  },
+  {
+    "name": "Skylark",
+    "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b2/Fanny_%28Skylark%29.jpg/revision/latest/scale-to-width-down/1000?cb=20211010124153",
+    "type": "Epic Skin (Optimized)",
+    "id": 38
+  },
+  {
+    "name": "Valhalla Ruler",
+    "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/da/Franco_%28Valhalla_Ruler%29.jpg/revision/latest/scale-to-width-down/1000?cb=20230818085128",
+    "type": "Epic Skin (Optimized)",
+    "id": 41
+  },
+  {
+    "name": "Falcon Mistress",
+    "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/ac/Lesley_%28Falcon_Mistress%29.jpg/revision/latest/scale-to-width-down/1000?cb=20250209074944",
+    "type": "Collector Skin (Optimized)",
+    "id": 78
+  },
+  {
+    "name": "Serene Plume",
+    "image": "https://github.com/RyuDevGFX/version2/raw/main/updated-skins/IMG/ling-serene-plume-optomized.jpg",
+    "type": "Collector Skin (Optimized)",
+    "id": 79
+  },
+  {
+    "name": "Butterfly Seraphim",
+    "image": "https://github.com/RyuDevGFX/version2/raw/main/updated-skins/IMG/lunox-butterfly-revamped.jpg",
+    "type": "Epic Skin (Revamped)",
+    "id": 82
+  },
+  {
+    "name": "Obsidian Blade",
+    "image": "https://github.com/RyuDevGFX/version2/raw/main/updated-skins/IMG/alucard-revamped.jpg",
+    "type": "Legend Skin (Optimized)",
+    "id": 6
+  },
+  {
+    "name": "Codename - Storm",
+    "image": "https://github.com/RyuDevGFX/version2/raw/main/updated-skins/IMG/saber-legend-optimized.jpg",
+    "type": "Legend Skin (Revamped)",
+    "id": 108
+  },
+  {
+    "name": "Night Owl",
+    "image": "https://github.com/RyuDevGFX/version2/raw/main/updated-skins/IMG/gusion-nigth-owl-optimized.jpg",
+    "type": "Collector Skin (Optimized)",
+    "id": 50
+  },
+  {
+    "name": "Steve Minecraft",
+    "image": "https://raw.githubusercontent.com/RyuDevGFX/UpdatedSkins/main/IMG_20260512_104438.jpg",
+    "type": "Minecraft Skin",
+    "id": 8
+  },
+  {
+    "name": "Angelic Agent",
+    "image": "https://liquipedia.net/commons/images/thumb/c/c4/Lesley_Angelic_Agent_Skin.jpg/475px-Lesley_Angelic_Agent_Skin.jpg",
+    "type": "Legend Skin (Revamped)",
+    "id": 78
+  },
+  {
+    "name": "GTA CJ",
+    "image": "https://raw.githubusercontent.com/RyuDevGFX/UpdatedSkins/main/IMG_20260504_173311.jpg",
+    "type": "Weird Skin",
+    "id": 101
+  },
+  {
+    "name": "Toji Fushiguro",
+    "image": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/ANIME_SKINS/IMG_20260425_215248.jpg",
+    "type": "Anime Skin",
+    "id": 8
+  },
+  {
+    "name": "Jett",
+    "image": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/WEIRD_SKIN/IMG/aldous-big-jett.jpg",
+    "type": "Weird Skin",
+    "id": 3
+  },
+  {
+    "name": "Angela Summer",
+    "image": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/WEIRD_SKIN/IMG/chou-summer-angela.jpg",
+    "type": "Weird Skin",
+    "id": 27
+  },
+  {
+    "id": 101,
+    "name": "Jollibee",
+    "image": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/WEIRD_SKIN/IMG/jollibee.jpg",
+    "type": "Weird Skin"
+  },
+  {
+    "id": 86,
+    "name": "Wild Renegade",
+    "image": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/SKINS_UPCOMING/IMG/martis-wild-renegade.jpg",
+    "type": "Epic Skin"
+  },
+  {
+    "id": 5,
+    "name": "Edict of Sand",
+    "image": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/SKINS_UPCOMING/IMG/alpha-edict-of-sand.jpg",
+    "type": "Epic Skin"
+  },
+
+  {
+    "id": 4,
+    "name": "Dreaming Monarch",
+    "image": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/SKINS_UPCOMING/IMG/alice-dreaming-monarch.jpg",
+    "type": "Collector Skin"
+  },
+  {
+    "id": 79,
+    "name": "Phantom Current",
+    "image": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/SKINS_UPCOMING/IMG/ling-phantom-current.jpg",
+    "type": "All Star Skin"
+  },
+  {
+    "id": 102,
+    "name": "Seasworn",
+    "image": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/SKINS_UPCOMING/IMG/pharsa-seasworn.jpg",
+    "type": "All Star Skin"
+  },
+  {
+    "id": 127,
+    "name": "Tidescale Sealord",
+    "image": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/SKINS_UPCOMING/IMG/yuzhong-tidescale-sealord.jpg",
+    "type": "All Star Skin"
+  },
+  {
+    "id": 129,
+    "name": "Sunset Luminance",
+    "image": "https://github.com/RyuDevGFX/UpdatedSkins/raw/main/zetian-sunset-luminance.legends.jpg",
+    "type": "Starlight Skin"
+  },
+  {
+    "id": 41,
+    "name": "Captain Lost",
+    "image": "https://github.com/RyuDevGFX/UpdatedSkins/raw/main/franco-captain-lost.legends.jpg",
+    "type": "Special Skin"
+  },
+  {
+    "id": 50,
+    "name": "Minato Kamikaze",
+    "image": "https://github.com/RyuDevGFX/UpdatedSkins/raw/main/gusion-minato.legends.jpg",
+    "type": "Naruto Skin"
+  },
+  {
+    "id": 64,
+    "name": "Itachi Uchiha",
+    "image": "https://github.com/RyuDevGFX/UpdatedSkins/raw/main/julian-itachi.legends.jpg",
+    "type": "Naruto Skin"
+  },
+  {
+    "id": 1,
+    "name": "Vessel of Deceit",
+    "image": "https://raw.githubusercontent.com/RyuDevGFX/UpdatedSkins/main/Screenshot_2026-04-05-10-05-48-284_com.mobile.legends.jpg",
+    "type": "Default Skin"
+  },
+  {
+    "id": 1,
+    "name": "Soul Reaver",
+    "image": "https://raw.githubusercontent.com/RyuDevGFX/UpdatedSkins/main/Screenshot_2026-04-05-10-06-02-810_com.mobile.legends.jpg",
+    "type": "Default Skin"
+  }
+]

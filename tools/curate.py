@@ -1,0 +1,278 @@
+"""Score packages, choose the best one per skin and build dist/catalog.json.gz + REPORT.md.
+
+Scores are static evidence (archive contents and dates), not in-game tests.
+"""
+import datetime, gzip, sys
+from collections import Counter, defaultdict
+from common import *
+from inspect_packages import load_index
+
+SWITCH_MARGIN = 12      # an alternative must be clearly better before it replaces a working link
+ROOTS = {"art", "ui", "audio", "astcinpack", "document", "scenes", "assets"}
+THIS_MONTH = datetime.date.today().strftime("%Y-%m")
+HERO = re.compile(r"(?:^|/)(?:zzp\d_)?hero_(?:next|lod_)?([a-z0-9]+?)_skin", re.I)
+SLOT = re.compile(r"/hero_[a-z0-9]+_skin(\d*)(?:_high|_\d)?(?:_add)?\.unity3d$", re.I)
+
+def facts(pkg):
+    names = [f[0].lower() for f in pkg.get("files", [])]
+    fx = sum(bool(re.search(r"_(skill|attack|ulti|cityaction|zhaohuan|ren)", n)) for n in names)
+    return {
+        "codes": Counter(m.group(1).lower() for n in names if (m := HERO.search(n))),
+        "slots": {m.group(1) for n in names if (m := SLOT.search(n))},
+        "model": any(HERO.search(n) and "_skin" in n for n in names),
+        "fx": fx,
+        "ui": any(n.startswith(("ui/", "astcinpack/ui/")) for n in names),
+        "audio": any(n.endswith(".bnk") for n in names),
+        "tiers": sum(any(f"zzp{i}_" in n for n in names) for i in (1, 2)),
+        "manifest": any(n.startswith("document/") for n in names),
+        "odd_root": sorted({n.split("/")[0] for n in names} - ROOTS),
+        "wrapped": bool(names) and sum(n.startswith(("art/", "ui/", "audio/", "astcinpack/", "document/")) for n in names) < len(names) / 2,
+    }
+
+THUMB = re.compile(r"^(https://liquipedia\.net/[a-z]+/commons/images|https://liquipedia\.net/commons/images)/thumb/(.+?)/\d+px-[^/]+$")
+
+def clean_url(v):
+    """Liquipedia thumbnail -> original file; dead via.placeholder.com images -> ''."""
+    if "via.placeholder.com" in v:
+        return ""
+    m = THUMB.match(v)
+    return f"{m.group(1)}/{m.group(2)}" if m else v
+
+def clean_images(o):
+    if isinstance(o, dict):
+        for k, v in o.items():
+            o[k] = clean_url(v) if isinstance(v, str) and v.startswith("http") and k != "sc" else clean_images(v)
+    elif isinstance(o, list):
+        for i, v in enumerate(o):
+            o[i] = clean_url(v) if isinstance(v, str) and v.startswith("http") else clean_images(v)
+    return o
+
+def previous_packages():
+    """(repo lower, path) -> (pinned url, package record) from the catalog published last time."""
+    f = ROOT / "dist" / "catalog.json.gz"
+    out = {}
+    if f.exists():
+        for url, rec in json.loads(gzip.decompress(f.read_bytes())).get("packages", {}).items():
+            if (p := parse(url)):
+                out[(p[0].lower(), p[1])] = (url, rec)
+    return out
+
+def valid_date(built):
+    return built if "2016-01" < built <= THIS_MONTH and re.search(r"-(0[1-9]|1[0-2])$", built) else ""
+
+def judge(pkg, kind, hero_codes=None, foreign=frozenset(), hint=""):
+    """-> (score, health, notes); score 0 means rejected."""
+    if not pkg or "error" in pkg or not pkg.get("files"):
+        return 0, "missing", [pkg["error"] if pkg and "error" in pkg else "not found"]
+    bad = set(pkg.get("flags", [])) & {"unsafe-path", "encrypted", "truncated"}
+    if bad:
+        return 0, "missing", sorted(bad)
+    f, notes, hero_kind = facts(pkg), [], kind in ("skin", "s2s")
+    if f["wrapped"]:
+        return 0, "missing", ["files are not under the game's asset folders"]
+    # Model names often differ from hero names, so only a model known to belong to another hero is wrong.
+    if hero_kind and hero_codes and set(f["codes"]) & foreign and not set(f["codes"]) & hero_codes:
+        msg = "contains a different hero: " + ", ".join(list(f["codes"])[:2])
+        if not hint:
+            return 0, "missing", [msg]
+        notes.append(msg + " (file name says otherwise)")   # contradictory evidence: keep, but warn
+    built = valid_date(pkg["built"]); year = int(built[:4]) if built else 0
+    age = {2026: 40, 2025: 34, 2024: 26, 2023: 18}.get(year, 8 if year else 12)
+    if hero_kind:
+        content = 22 * f["model"] + min(15, f["fx"]) + 8 * f["ui"] + 5 * f["audio"] + 5 * f["tiers"]
+        if not f["model"]: notes.append("no hero model")
+        if not f["fx"]: notes.append("no skill effects")
+        partial = not f["model"] or not f["fx"]
+    else:
+        content, partial = 60, False
+    if f["manifest"]:
+        content -= 10; notes.append("overwrites game manifest files")
+    if f["odd_root"]:
+        content -= 5; notes.append("stray files: " + ", ".join(f["odd_root"][:2]))
+    if year and year < 2023: notes.append(f"built {built}")
+    return max(1, content + age), "partial" if partial else "old" if year and year < 2023 else "good", notes
+
+def main():
+    src, idx = load(DATA / "sources.json"), load_index()
+    low = {r.lower(): r for r in src}
+    dead = load(DATA / "dead_urls.json", {})   # "repo/path" that failed the last URL check (see verify_urls.py)
+    for r, s_ in src.items():
+        for path in [p for p in s_["files"] if f"{r}/{p}" in dead]:
+            del s_["files"][path]
+    by_blob = defaultdict(list)   # blob -> every (repo, path, size) that holds the exact same file
+    for r, s_ in src.items():
+        if s_.get("alive") and s_.get("commit"):
+            for path, (size, sha) in s_["files"].items():
+                if path.lower().endswith(".zip"):
+                    by_blob[sha].append((r, path, size))
+    match, by_tier = load(DATA / "matches.json", {}), load(DATA / "matches_tier.json", {})
+    by_content = load(DATA / "matches_content.json", {})
+    heroes = load(CATALOG / "heroes.json")
+    art = load(DATA / "artwork.json", {})
+    focus = load(DATA / "art_focus.json", {})   # {art file: where the face is, 0 left .. 1 right}; new art stays centred
+    for h in heroes:
+        h["heroInfo"]["art"] = art.get(h["heroInfo"]["name"]) or ""
+        h["heroInfo"]["artFocus"] = focus.get(h["heroInfo"]["art"].split("/revision/")[0].rsplit("/", 1)[-1], 0.5)
+
+    prev = previous_packages()
+
+    def pref(c):
+        """Tie-break between equal candidates: the same file in 2+ owners' repos, then a repo pushed in 2025-2026."""
+        owners = {r.split("/")[0].lower() for r, _, _ in by_blob.get(c[3], [])}
+        return (len(owners) >= 2, src[c[0]].get("pushed_at", "") >= "2025")
+
+    def alt_urls(sha, repo):
+        """Up to 2 URLs of the identical file in other owners' repos (newest push first)."""
+        seen, out = {repo.split("/")[0].lower()}, []
+        for r, path, _ in sorted(by_blob.get(sha, []), key=lambda x: src[x[0]].get("pushed_at", ""), reverse=True):
+            o = r.split("/")[0].lower()
+            if o not in seen:
+                seen.add(o); out.append(raw_url(r, path, src[r]["commit"]))
+            if len(out) == 2:
+                break
+        return out
+
+    def locate(url):
+        p = url and parse(url); r = p and low.get(p[0].lower())
+        f = r and src[r]["files"].get(p[1])
+        if f:
+            return (r, p[1], f[0], f[1])
+        # Source file is gone: use the identical file (same blob) from another repo, if the published one had one.
+        old = p and prev.get((p[0].lower(), p[1]))
+        if old and old[1]["blob"] in idx:
+            copies = [c for c in by_blob.get(old[1]["blob"], []) if src[c[0]]["alive"]]
+            if copies:
+                r2, p2, size2 = max(copies, key=lambda c: src[c[0]].get("pushed_at", ""))
+                return (r2, p2, size2, old[1]["blob"])
+        return None
+
+    def hint(loc, name):
+        flat = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
+        return loc and flat(name) in flat(loc[1])
+
+    packages, changes, gone, stats = {}, [], [], Counter()
+
+    def use(holder, loc, verdict):
+        """Point the entry at an immutable commit URL and record its facts."""
+        repo, path, size, sha = loc; score, health, notes = verdict
+        url = raw_url(repo, path, src[repo]["commit"])
+        holder["sc"] = url
+        packages[url] = {"size": size, "blob": sha, "files": len(idx[sha]["files"]), "score": score,
+                         "built": valid_date(idx[sha]["built"]), "health": health, "notes": notes,
+                         **({"alt": a} if (a := alt_urls(sha, repo)) else {})}
+
+    for h in heroes:  # drop links to skins the hero does not list; of duplicates keep the last
+        known = {s["id"] for s in h["skins"]}
+        h["defaultSkins"] = list({d["skinInfo"]: d for d in h.get("defaultSkins") or [] if d["skinInfo"] in known}.values())
+
+    votes = {}
+    for h in heroes:
+        name = re.sub(r"[^a-z0-9]", "", h["heroInfo"]["name"].lower()); v = Counter({name: 1})
+        for d in [*(h.get("defaultSkins") or []), *[s for g in h.get("skinToSkin") or [] for s in g]]:
+            loc = locate(d.get("sc"))
+            if loc and "files" in idx.get(loc[3], {}):
+                v.update(list(facts(idx[loc[3]])["codes"])[:1])
+        votes[h["heroInfo"]["id"]] = v
+    main_code = {i: v.most_common(1)[0][0] for i, v in votes.items()}
+
+    for h in heroes:
+        info = h["heroInfo"]; names = {s["id"]: s["name"] for s in h["skins"]}
+        links = {d["skinInfo"]: d for d in h.get("defaultSkins") or []}
+        hid = info["id"]
+        foreign = {c for i, c in main_code.items() if i != hid}
+        codes = {c for c, n in votes[hid].items() if n >= 3} - foreign | {main_code[hid]}
+        codes |= {re.sub(r"[^a-z0-9]", "", info["name"].lower())}
+        for sid, name in names.items():
+            label = f"{info['name']} / {name}"; d = links.get(sid)
+            cur = locate(d and d.get("sc")); now = judge(idx.get(cur[3]) if cur else None, "skin", codes, foreign, hint(cur, info["name"]))
+            best, how, best_key = None, "", None
+            key = f"{info['id']}:{sid}"
+            for source, pool in (("name", match.get(key, [])), ("tier", by_tier.get(key, [])), ("content", by_content.get(key, []))):
+                for c in pool:
+                    pkg = idx.get(c[3])
+                    if not pkg or (cur and c[3] == cur[3]):
+                        continue
+                    f = facts(pkg) if "files" in pkg else None
+                    # Must replace the default slot of this hero, like the app expects.
+                    if not f or not f["codes"] or (codes and not set(f["codes"]) & codes) or (f["slots"] and "" not in f["slots"]):
+                        continue
+                    if source == "tier" and now[0] and now[1] != "old":   # weak name evidence: require shared content
+                        mine = {x[2] for x in idx[cur[3]]["files"]}; theirs = {x[2] for x in pkg["files"]}
+                        if len(mine & theirs) < 0.25 * len(mine):
+                            continue
+                    v = judge(pkg, "skin", codes, foreign)
+                    key_ = (v[0], *pref(c))
+                    if v[0] and (not best or key_ > best_key):
+                        best, how, best_key = (c, v), source, key_
+            if best and best[1][0] >= now[0] + (SWITCH_MARGIN if now[0] else 1):
+                if d is None:
+                    d = {"skinInfo": sid}; h.setdefault("defaultSkins", []).append(d)
+                changes.append((label, now[0], best[1][0], f"{best[0][0]}/{best[0][1]}", how,
+                                "added" if not now[0] else "upgraded"))
+                use(d, *best); stats["added" if not now[0] else "upgraded"] += 1
+            elif now[0]:
+                use(d, cur, now)
+            else:
+                if d is not None:
+                    gone.append((label, "; ".join(now[2]), d.get("sc", ""))); d["sc"] = ""
+                stats["skins without a package"] += 1
+        for g in h.get("skinToSkin") or []:
+            for s in list(g):
+                loc = locate(s.get("sc")); v = judge(idx.get(loc[3]) if loc else None, "s2s", codes, foreign, hint(loc, info["name"]))
+                if v[0]: use(s, loc, v)
+                else:
+                    gone.append((f"{info['name']} / {names.get(s['skinInfo'], '?')} (skin-to-skin)", "; ".join(v[2]), s.get("sc", "")))
+                    g.remove(s)
+
+    lists = {}
+    for l in LISTS:
+        items = load(CATALOG / f"{l}.json")
+        for c in list(items):
+            if not c.get("sc"):
+                continue
+            loc = locate(c["sc"]); v = judge(idx.get(loc[3]) if loc else None, l)
+            if v[0]: use(c, loc, v)
+            else:
+                gone.append((f"{l}: {c.get('title')}", "; ".join(v[2]), c["sc"])); items.remove(c)
+        lists[l] = items
+    # The app calls this list "newly" and expects title/img; the original file uses skin fields.
+    by_skin = defaultdict(list)
+    for h in heroes:
+        sc = {d["skinInfo"]: d.get("sc", "") for d in h.get("defaultSkins") or []}
+        for s in h["skins"]:
+            by_skin[s["name"].lower()].append((s.get("image", ""), sc.get(s["id"], "")))
+    newly = []
+    for s in lists.pop("newly-added-skin"):
+        hit = next((x for x in by_skin.get(s["name"].lower(), []) if x[1]), None)
+        if hit: newly.append({"title": s["name"], "img": s.get("image") or hit[0], "sc": hit[1]})
+    lists["newly"] = newly
+
+    health = Counter(p["health"] for p in packages.values())
+    now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat()
+    clean_images(heroes); clean_images(lists)
+    cat = {"schema": 1, "generated": now, "heroes": heroes, "lists": lists, "packages": packages}
+    out = ROOT / "dist" / "catalog.json.gz"; out.parent.mkdir(exist_ok=True)
+    out.write_bytes(gzip.compress(json.dumps(cat, ensure_ascii=False, separators=(",", ":")).encode(), 9, mtime=0))
+    sel = {p["blob"]: {"url": u, "size": p["size"]} for u, p in packages.items()}
+    n_primary = len(sel)
+    save(DATA / "selection.json", sel, indent=0)
+
+    total = sum(v["size"] for v in sel.values())
+    L = ["# Curation report", "", f"Generated {now} by `tools/curate.py`.", "",
+         "Scores come from archive contents and dates. They are not in-game tests.", "",
+         f"- Selected packages: **{n_primary}** unique files, {total / 1e9:.1f} GB, {sum(bool(p.get('alt')) for p in packages.values())} with a second source",
+         f"- Complete {health['good']}, partial {health['partial']}, older build {health['old']}",
+         f"- Skins filled from new sources: **{stats['added']}**; upgraded: **{stats['upgraded']}**; still without a package: {stats['skins without a package']}",
+         f"- Entries removed as broken or wrong: {len(gone)}", "", "## Changed packages", "",
+         "| Skin | Change | Score | New source | Matched by |", "|---|---|---|---|---|"]
+    L += [f"| {a} | {t} | {b} → {c} | {s} | {m} |" for a, b, c, s, m, t in sorted(changes)]
+    L += ["", "## Removed", "", "| Entry | Reason | Old link |", "|---|---|---|"]
+    L += [f"| {a} | {b} | {c or '-'} |" for a, b, c in gone]
+    flagged = [(u, p) for u, p in packages.items() if p["notes"] and p["health"] != "old"]
+    L += ["", "## Kept with warnings", "", "| Package | Warning |", "|---|---|"]
+    L += [f"| {'/'.join(urllib.parse.unquote(u).split('/')[3:5] + [u.rsplit('/', 1)[-1]])} | {'; '.join(p['notes'])} |" for u, p in flagged]
+    (ROOT / "REPORT.md").write_text("\n".join(L) + "\n", encoding="utf-8")
+    print("\n".join(L[6:10])); print(len(flagged), "kept with warnings;", out.stat().st_size // 1024, "KB catalog; newly", len(newly))
+
+if __name__ == "__main__":
+    main()
