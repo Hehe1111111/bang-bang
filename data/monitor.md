@@ -6,8 +6,109 @@
 ## Restored repositories (0)
 
 
-## New repositories (0)
+## New repositories (432)
 
+- AgungWanda2209/SKIN-ML
+- Cyypogi/mga-bagong-skin
+- Danieltvgarcia/ALDOUS
+- Danieltvgarcia/ALDOUS1
+- Danieltvgarcia/ALUCARD1
+- Danieltvgarcia/ANIME-SKINS-ML
+- Danieltvgarcia/ANIMEEE
+- Danieltvgarcia/ARGUS1
+- Danieltvgarcia/AURORA1
+- Danieltvgarcia/AldoSU2
+- Danieltvgarcia/Aldoggggggs
+- Danieltvgarcia/Aldous-stun1
+- Danieltvgarcia/Alldorone-aldoggggg
+- Danieltvgarcia/Analog
+- Danieltvgarcia/Arkkkktyyyy-CUSTOMIZE-SKIN-ML
+- Danieltvgarcia/BADANG1
+- Danieltvgarcia/BANE1
+- Danieltvgarcia/BAXIA1
+- Danieltvgarcia/BENEDETTA1
+- Danieltvgarcia/BRODY1
+- Danieltvgarcia/Badang-zodiac-90
+- Danieltvgarcia/Balmond1
+- Danieltvgarcia/Blood-serpent-fannny
+- Danieltvgarcia/CHOU1
+- Danieltvgarcia/CHOxNaruto
+- Danieltvgarcia/CUSTOM-VIEW-IMG-MLBB
+- Danieltvgarcia/Chou-Golden-wigns
+- Danieltvgarcia/Chou-Might-guy
+- Danieltvgarcia/Chou-ipyo
+- Danieltvgarcia/Chou-naruto
+- Danieltvgarcia/Dyrotb1
+- Danieltvgarcia/EMITES1
+- Danieltvgarcia/EUDORA1
+- Danieltvgarcia/Esmeralda1
+- Danieltvgarcia/FANNY1
+- Danieltvgarcia/FRANCO1
+- Danieltvgarcia/FREYA1
+- Danieltvgarcia/Fanny
+- Danieltvgarcia/Fanny-as-angela
+- Danieltvgarcia/Fanny-as-spider-man
+- Danieltvgarcia/Fanny-golden-wings
+- Danieltvgarcia/Fanny-inferno-power
+- Danieltvgarcia/Fanny-mikasa
+- Danieltvgarcia/Fanny-red-lightning
+- Danieltvgarcia/Fanny-stun
+- Danieltvgarcia/Fanny-venom
+- Danieltvgarcia/Fanny-zodiac
+- Danieltvgarcia/Fanny-zodiac-v2
+- Danieltvgarcia/GROCK1
+- Danieltvgarcia/GUSION1
+- Danieltvgarcia/Gatotkaca1
+- Danieltvgarcia/Guinevere1
+- Danieltvgarcia/Gusion-hisoka
+- Danieltvgarcia/HARLEY1
+- Danieltvgarcia/HELCURT1
+- Danieltvgarcia/Harith1
+- Danieltvgarcia/ImageMLV
+- Danieltvgarcia/Imagesvript
+- Danieltvgarcia/JOHNSON1
+- Danieltvgarcia/JayTro
+- Danieltvgarcia/KHALLED1
+- Danieltvgarcia/Khufra1
+- Danieltvgarcia/LAYLA1
+- Danieltvgarcia/LDOGGGA
+- Danieltvgarcia/LEOMORD1
+- Danieltvgarcia/LING1
+- Danieltvgarcia/LUOYI1
+- Danieltvgarcia/Load123
+- Danieltvgarcia/ML-GROUP-OF-SKIN-CUSTOM
+- Danieltvgarcia/MLBBSKINFREE11
+- Danieltvgarcia/MapHack140
+- Danieltvgarcia/Ml-ScriptV.1
+- Danieltvgarcia/MlWithreni
+- Danieltvgarcia/Mlbb-script-all
+- Danieltvgarcia/Naruto-chou
+- Danieltvgarcia/Newkald
+- Danieltvgarcia/PHARSA1
+- Danieltvgarcia/Paquito1
+- Danieltvgarcia/ROGER1
+- Danieltvgarcia/Rank-booster
+- Danieltvgarcia/Recall1
+- Danieltvgarcia/Red-chou
+- Danieltvgarcia/S1
+- Danieltvgarcia/SELENA1
+- Danieltvgarcia/Script-by-hero-X-official
+- Danieltvgarcia/Sun-fairy-fanny
+- Danieltvgarcia/TRASFORMERv1
+- Danieltvgarcia/TTIGREAL1
+- Danieltvgarcia/Uranus1
+- Danieltvgarcia/VALIR1
+- Danieltvgarcia/Vale
+- Danieltvgarcia/X-borg1
+- Danieltvgarcia/Yve1
+- Danieltvgarcia/ZILONG1
+- Danieltvgarcia/beatrix1
+- Danieltvgarcia/plsste
+- Danieltvgarcia/scc78
+- E-Balagurusamy/AnalogControllerImages
+- Frnmza/ASSASSIN-SKIN
+- Frnmza/MARKSMAN-SKIN
+- … and 332 more
 
 ## Broken links in use (0)
 
@@ -15,7 +116,108 @@
 ## Changed at the source (0)
 
 
-## New packages (0)
+## New packages (12241)
 
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/sele star to aspi.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/sele nor to aspi.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/sele elite to aspi.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/sele aspi.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/obsidia star to aspi.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/obsidia nor to aspi.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/obsidia aspi.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/saber old star to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/saber nor to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/saber n star to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/saber legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/saber elite to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/gord star to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/gord s to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/gord nor to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/gord legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/frey ol star to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/frey nor to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/frey n star to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/frey legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/frey elite to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/fan xmas to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/fan valin to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/fan sum to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/fan star to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/fan s to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/fan legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/fan lb to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/fan imperial to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/fan el to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/alu star to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/alu sp to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/alu s to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/alu nor to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/alu legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/alu empire to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/alpha star to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/alpha spe to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/alpha s to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/alpha nor to legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/legend/alpha legend.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/lance star to hero.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/lance nor to hero.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/lance hero.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/lance elite to hero.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/hero/bruno star to hero.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/hero/bruno hero.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/hero/bruno elite van to hero.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/hero/bruno elite st to hero.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/hero/bruno dj to hero.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/granger kaito.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/anime/popol x subway.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/sep/anime/lance zenitsu.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/Nov/valir dadira.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/Nov/lukas madara.zip`
+- 2026-12-10 `missnapokita/bisaya/sauce/file/2026/Nov/argus orutsimaru.zip`
+- 2026-12-06 `Lioxmenthol/SC-UNLOCK-TRAIL-2025/VIOLET SPEAR 1MAR.zip`
+- 2026-12-06 `Lioxmenthol/SC-UNLOCK-TRAIL-2025/TRAIL VALIR LEGEND 1MAR.zip`
+- 2026-12-06 `Lioxmenthol/SC-UNLOCK-TRAIL-2025/TRAIL SABER LEGEND 1MAR.zip`
+- 2026-12-06 `Lioxmenthol/SC-UNLOCK-TRAIL-2025/TRAIL MIYA LEGEND 1MAR.zip`
+- 2026-12-06 `Lioxmenthol/SC-UNLOCK-TRAIL-2025/TRAIL LUNOX LEGEND 1MAR.zip`
+- 2026-12-06 `Lioxmenthol/SC-UNLOCK-TRAIL-2025/TRAIL IRON HOUND 1MAR.zip`
+- 2026-12-06 `Lioxmenthol/SC-UNLOCK-TRAIL-2025/TRAIL GUSION LEGEND 1MAR.zip`
+- 2026-12-06 `Lioxmenthol/SC-UNLOCK-TRAIL-2025/TRAIL GORD LEGEND 1MAR.zip`
+- 2026-12-06 `Lioxmenthol/SC-UNLOCK-TRAIL-2025/TRAIL FRANCO LEGEND 1MAR.zip`
+- 2026-12-06 `Lioxmenthol/SC-UNLOCK-TRAIL-2025/TRAIL EDITH STARLIGHT 1MAR.zip`
+- 2026-12-06 `Lioxmenthol/SC-UNLOCK-TRAIL-2025/TRAIL ALU LEGEND 1MAR.zip`
+- 2026-12-06 `Lioxmenthol/SC-UNLOCK-TRAIL-2025/LAKUKAN PERBAIKAN KONTEN.zip`
+- 2026-12-06 `Lioxmenthol/SC-UNLOCK-TRAIL-2025/BACKUP TRAIL.zip`
+- 2026-12-01 `WG170320/Resources-/Mj Skin.zip`
+- 2026-12-01 `WG170320/Resources-/Custom Gord X IronMan.zip`
+- 2026-12-01 `WG170320/Resources-/Custom Chou X Flash.zip`
+- 2026-11-29 `Mexi23/nov_2026/bane_def_MrCrab.zip`
+- 2026-10-06 `missnapokita/exclu/Burat/burat/zilong okarun.zip`
+- 2026-10-06 `missnapokita/exclu/Burat/burat/dy boruto.zip`
+- 2026-10-06 `missnapokita/exclu/Burat/burat/argus vergil.zip`
+- 2026-10-06 `missnapokita/exclu/Burat/burat/argus aizen.zip`
+- 2026-09-14 `missnapokita/sep26/paq star to st.zip`
+- 2026-09-14 `missnapokita/sep26/paq st.zip`
+- 2026-09-14 `missnapokita/sep26/paq spe to st.zip`
+- 2026-09-14 `missnapokita/sep26/paq spe mpl to st.zip`
+- 2026-09-14 `missnapokita/sep26/paq nor to st.zip`
+- 2026-09-14 `missnapokita/sep26/paq man to st.zip`
+- 2026-09-14 `missnapokita/sep26/guin star to st.zip`
+- 2026-09-14 `missnapokita/sep26/guin st.zip`
+- 2026-09-14 `missnapokita/sep26/guin spe to st.zip`
+- 2026-09-14 `missnapokita/sep26/guin sakura to st.zip`
+- 2026-09-14 `missnapokita/sep26/guin nor to st.zip`
+- 2026-09-14 `missnapokita/sep26/guin luck to st.zip`
+- 2026-09-14 `missnapokita/sep26/guin elite to st.zip`
+- 2026-09-14 `missnapokita/sep26/dy star to st.zip`
+- 2026-09-14 `missnapokita/sep26/dy st.zip`
+- 2026-09-14 `missnapokita/sep26/dy nor to st.zip`
+- 2026-09-14 `missnapokita/anime_aug26/sep_26/skin/yss kazuma soto.zip`
+- 2026-09-14 `missnapokita/anime_aug26/sep_26/skin/terizla mario.zip`
+- 2026-09-14 `missnapokita/anime_aug26/sep_26/skin/sun sasuke.zip`
+- 2026-09-14 `missnapokita/anime_aug26/sep_26/skin/sun kakashi.zip`
+- 2026-09-14 `missnapokita/anime_aug26/sep_26/skin/ruby mori calliope.zip`
+- 2026-09-14 `missnapokita/anime_aug26/sep_26/skin/paquito naruto.zip`
+- 2026-09-14 `missnapokita/anime_aug26/sep_26/skin/obsidia blazing.zip`
+- … and 12141 more
 
 To adopt new or changed files, run the **Update catalog** workflow.
