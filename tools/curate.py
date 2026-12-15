@@ -336,6 +336,20 @@ def main():
         packages[x["url"]] = {"size": x["size"], "blob": x["sha"], "files": x["files"], "score": 100,
                               "built": x["built"], "health": "good", "notes": ["built from the game's own files"]}
 
+    # Community/fan-made skins, kept apart from the official list (the app shows them on a Custom tab).
+    # See data/custom_skins.json. Each one replaces the hero's default slot, like a dumped skin.
+    for x in load(DATA / "custom_skins.json", []):
+        h = by_id.get(x.get("hero"))
+        if not h or not x.get("url") or not x.get("name"):
+            continue
+        h.setdefault("customSkins", []).append({
+            "name": x["name"], "author": x.get("author", ""), "note": x.get("note", ""),
+            "image": x.get("image", ""), "sc": x["url"],
+        })
+        packages[x["url"]] = {"size": x["size"], "blob": x["sha"], "files": x["files"], "score": 100,
+                              "built": x.get("built", ""), "health": "good",
+                              "notes": ["custom skin: " + (x.get("author") or "community")]}
+
     lists = {}
     for l in LISTS:
         items = load(CATALOG / f"{l}.json")

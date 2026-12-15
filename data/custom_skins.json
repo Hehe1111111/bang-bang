@@ -1,0 +1,14 @@
+[
+ {
+  "hero": 47,
+  "name": "Soul Vessel",
+  "author": "Community",
+  "note": "Fan-made Granger look: red-and-black oni armour with the Soul Vessel card art.",
+  "image": "https://raw.githubusercontent.com/Hehe1111111/bang-bang/main/data/custom/granger_soul_vessel.jpg",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/custom_mike_soul_vessel.zip",
+  "size": 18222104,
+  "sha": "8d17ef352016fe97f61e112a5569581c20671224",
+  "files": 74,
+  "built": "2026-12-15"
+ }
+]

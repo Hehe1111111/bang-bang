@@ -55,6 +55,7 @@ class Tools(unittest.TestCase):
         links = [d["sc"] for h in cat["heroes"] for d in h.get("defaultSkins") or [] if d["sc"]]
         links += [s["sc"] for h in cat["heroes"] for g in h.get("skinToSkin") or [] for s in g]
         links += [c["sc"] for l in cat["lists"].values() for c in l if c.get("sc")]
+        links += [c["sc"] for h in cat["heroes"] for c in h.get("customSkins") or [] if c.get("sc")]
         self.assertGreater(len(links), 1300)
         for l in links:
             p = cat["packages"][l]

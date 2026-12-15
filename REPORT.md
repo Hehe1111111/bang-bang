@@ -1,11 +1,11 @@
 # Curation report
 
-Generated 2026-12-15T04:57:49+00:00 by `tools/curate.py`.
+Generated 2026-12-15T09:19:43+00:00 by `tools/curate.py`.
 
 Scores come from archive contents and dates. They are not in-game tests.
 
-- Selected packages: **1390** unique files, 11.9 GB, 117 with a second source
-- Complete 1180, partial 44, older build 166
+- Selected packages: **1391** unique files, 12.0 GB, 117 with a second source
+- Complete 1181, partial 44, older build 166
 - Skins filled from new sources: **187**; upgraded: **553**; still without a package: 165
 - Entries removed as broken or wrong: 7
 
@@ -834,6 +834,7 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Hehe1111111/bang-bang/zhuxin_01.zip | built from the game's own files |
 | Hehe1111111/bang-bang/rider_06.zip | built from the game's own files |
 | Hehe1111111/bang-bang/mike_12.zip | built from the game's own files |
+| Hehe1111111/bang-bang/custom_mike_soul_vessel.zip | custom skin: Community |
 | RyuDevGFX/version2/m6-glory-trail.zip | overwrites game manifest files |
 | SourceBMT95/Recal/BACKUP%20RECALL.zip | overwrites game manifest files |
 | RyuDevGFX/version2/kinshin-recall.zip | overwrites game manifest files |

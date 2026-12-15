@@ -304,8 +304,8 @@
   "skin": 2,
   "name": "Irithel / Silver Cyclone",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/rider_01.zip",
-  "size": 3312435,
-  "sha": "7b3237f5d48f97acdb2e6c9b1a3eadf024ad8903",
+  "size": 3312891,
+  "sha": "d60102445f09d1f27c6df06ff4376fc7020580ad",
   "files": 5,
   "built": "2026-12-15"
  },
@@ -634,8 +634,8 @@
   "skin": 7,
   "name": "Irithel",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/rider_06.zip",
-  "size": 12580951,
-  "sha": "4aec425758e07a3914c5f99848510cf19ea83bb6",
+  "size": 12582617,
+  "sha": "2d7a14ddad8f08a59b37bec38d7fc2f4ca9cb828",
   "files": 81,
   "built": "2026-12-15"
  },
@@ -644,8 +644,8 @@
   "skin": 12,
   "name": "Granger",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/mike_12.zip",
-  "size": 20178809,
-  "sha": "3b374c1064e54a4b7342669695685cacba7e544e",
+  "size": 20181384,
+  "sha": "4afc538c725acda7933a3632b4e5a41cb90595c9",
   "files": 86,
   "built": "2026-12-15"
  }
