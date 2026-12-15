@@ -1,13 +1,13 @@
 # Curation report
 
-Generated 2026-12-15T03:16:45+00:00 by `tools/curate.py`.
+Generated 2026-12-15T03:19:46+00:00 by `tools/curate.py`.
 
 Scores come from archive contents and dates. They are not in-game tests.
 
-- Selected packages: **2120** unique files, 22.1 GB, 117 with a second source
-- Complete 1911, partial 46, older build 166
+- Selected packages: **1390** unique files, 11.9 GB, 117 with a second source
+- Complete 1180, partial 44, older build 166
 - Skins filled from new sources: **187**; upgraded: **553**; still without a package: 165
-- Entries removed as broken or wrong: 23
+- Entries removed as broken or wrong: 7
 
 ## Changed packages
 
@@ -698,25 +698,9 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Edith / Celestial Safeguard | not found | https://github.com/imoba/SC_updateSkin/raw/main/BASIC%20SKIN%20EDITH%20(PHYLAX).zip |
 | Fredrinn / Rogue Appraiser | contains a different hero: franco | https://github.com/RyuDevGFX/version2/raw/main/Version_3.5/SKIN_UPDATE/franco-legends.zip |
 | Gatotkaca / Iron Steel | contains a different hero: feiden | https://github.com/RyuDevGFX/version2/raw/main/Version_3.5/SKIN_UPDATE/fredrin-sparkle.zip |
-| Grock / Ancient Totem (skin-to-skin) | contains a different hero: feiden | https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/fredrinn/renegade-backup.zip |
-| Grock / Castle Guard (skin-to-skin) | contains a different hero: feiden | https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/fredrinn/renegade-backup.zip |
-| Grock / Grave Guardian (skin-to-skin) | contains a different hero: feiden | https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/fredrinn/renegade-backup.zip |
-| Hanabi / Fiery Moth (skin-to-skin) | contains a different hero: feiden | https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/fredrinn/renegade-backup.zip |
-| Hanabi / Resplendent Iris (skin-to-skin) | contains a different hero: feiden | https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/fredrinn/renegade-backup.zip |
-| Hanabi / Viper (skin-to-skin) | contains a different hero: feiden | https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/fredrinn/renegade-backup.zip |
-| Hanzo / Insidous Tutor (skin-to-skin) | contains a different hero: zeo | https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/SKIN_TO_SKIN/ling/ling-fiera-dance-restore.zip |
-| Hanzo / Undead King (skin-to-skin) | contains a different hero: zeo | https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/SKIN_TO_SKIN/ling/ling-fiera-dance-restore.zip |
-| Irithel / Nightarrow (skin-to-skin) | contains a different hero: feiden | https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/fredrinn/renegade-backup.zip |
-| Ixia / Shifting Sand (skin-to-skin) | contains a different hero: feiden | https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/fredrinn/renegade-backup.zip |
-| Joy / Royal Protector (skin-to-skin) | contains a different hero: moshushi | https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/harley/naughty-joker-backup.zip |
 | Kalea / Surging Wave | contains a different hero: aulus | https://github.com/XXXRAINIER09/All-Version-Ryumoto-Patcher/raw/main/v38/UpcomingSkins/Aulus%20Backup%20%5B%20NEW%20%5D.zip |
-| Kalea / Shimmering Waves (skin-to-skin) | contains a different hero: mechwarrior | https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/jawhead/foo-quarter-backup.zip |
-| Karrie / Rising Star (skin-to-skin) | contains a different hero: feiden | https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/fredrinn/renegade-backup.zip |
-| Karrie / Wheel of Justice (skin-to-skin) | contains a different hero: feiden | https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/fredrinn/renegade-backup.zip |
 | Phoveus / Shadow of Dread | contains a different hero: nana, nanabianshen | https://github.com/RyuDevGFX/version2/raw/main/Version_3.4/SKIN_UPDATED/nana_mistbender.zip |
 | Thamuz / Lord of Wraith | contains a different hero: leomord, leomordhores | https://github.com/pleaset/FIGTHER/raw/main/67.zip |
-| Zhuxin / Emberwisp Mystic (skin-to-skin) | contains a different hero: jufa | https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/novaria/novaria-backup.zip |
-| Zhuxin / Ethereal Serenity (skin-to-skin) | contains a different hero: jufa | https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/novaria/novaria-backup.zip |
 | respawn: Bren Esport | not found | https://github.com/XXXRAINIER09/new-update-emote/raw/main/Bren%20spawn.zip |
 
 ## Kept with warnings
@@ -724,44 +708,30 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Package | Warning |
 |---|---|
 | RyuDevGFX/updated-skin-v2/aldous-oni-kabuto.zip | overwrites game manifest files |
-| RyuDevGFX/skin-to-skin-v2/dove-to-string.zip | stray files: mini_patch |
-| RyuDevGFX/skin-to-skin-v2/reactor-to-rune.zip | overwrites shared game files |
-| RyuDevGFX/skin-to-skin-v2/aurora-backup.zip | contains a different hero: eudora (file name says otherwise) |
 | RyuDevGFX/updated-skin-v2/badang-backup-updated.zip | no skill effects |
 | tin0521/ff/badang_ironfists.zip | no skill effects |
-| RyuDevGFX/version2/iron-fist-to-leo.zip | overwrites shared game files |
 | RyuDevGFX/version2/Balmond_razor_edge.zip | stray files: astclnpack |
 | RyuDevGFX/UpdatedSkins/Balmond%20Ghouls%20Fury.zip | overwrites shared game files |
 | RyuDevGFX/updated-skin-v2/bane-mr-crabs.zip | overwrites game manifest files |
 | tin0521/mm/beatrix_xfactor.zip | no skill effects |
 | RyuDevGFX/updated-skin-v2/bruno-the-purifier.zip | overwrites game manifest files |
-| RyuDevGFX/version2/best-dj-backup.zip | overwrites shared game files |
 | RyuDevGFX/version2/cecilion-vessells-of-glutony.zip | stray files: grock-titanic-illusion.legends.jpg |
 | Hiro161123/Fighter/BASIC%20SKIN%20CICI.zip | no skill effects |
 | tin0521/marksman/claude_basic.zip | no skill effects |
 | RyuDevGFX/version2/clint-crimson-blast.zip | contains a different hero: beilanita (file name says otherwise) |
 | tin0521/mge/cyclops_exorcist.zip | no skill effects |
 | tin0521/supp/diggie_pigeoneer.zip | no skill effects |
-| RyuDevGFX/version2/scalebore-to-naraka.zip | overwrites game manifest files |
-| RyuDevGFX/version2/scalebore-to-orichi.zip | overwrites game manifest files |
-| RyuDevGFX/version2/scalebore-to-venum.zip | overwrites game manifest files |
 | tin0521/tank/esme_basic.zip | no skill effects |
 | tin0521/mage/faramis_basic.zip | no skill effects |
 | tin0521/tnk/franco_masterchef.zip | no skill effects |
 | BANGMAMET1995/SC_TANK2021/FRANCO%20SKIN%20FREE%20TOP%20UP.zip | no skill effects; built 2021-06 |
 | tin0521/fighter/fredrinn_basic.zip | no skill effects |
-| RyuDevGFX/version2/renegade-to-sparkle.zip | no hero model |
-| RyuDevGFX/version2/dark-rouse-to-galactic.zip | stray files: mini_patch |
 | tin0521/marksman/granger_basic.zip | no skill effects |
-| RyuDevGFX/version2/granger-backup.zip | stray files: mini_patch |
-| RyuDevGFX/version2/hell-bringer-to-exorcist.zip | stray files: mini_patch |
 | RyuDevGFX/updated-skin-v2/grock-collosus-of-light.zip | overwrites game manifest files |
 | tin0521/assassin/gusion_basic.zip | no skill effects |
 | RyuDevGFX/version2/gusion-kof.zip | overwrites game manifest files |
 | RyuDevGFX/version2/hanabi-golden-month.zip | contains a different hero: baozhafashi, hulu (file name says otherwise) |
-| RyuDevGFX/version2/resplendent-to-vessel.zip | overwrites game manifest files |
 | Cyypogi/Ass2/Harley%20Special%20Pulsar%20Prodigy.zip | overwrites shared game files |
-| RyuDevGFX/version2/hayabusa-space-time-backup.zip | overwrites game manifest files |
 | tin0521/assn/joy_felineranger.zip | no skill effects |
 | Mexi23/New-jujustu-updated/Julian%20NEW%20JUJUSTU%20SKIN.zip | overwrites shared game files |
 | tin0521/fighter/khaleed_basic.zip | no skill effects |
@@ -769,19 +739,10 @@ Scores come from archive contents and dates. They are not in-game tests.
 | tin0521/dec2025/layla_valentines.zip | overwrites game manifest files |
 | RyuDevGFX/V53/layla-blueSpectre-revamp.zip | no skill effects |
 | WarlitoTools2024/Marksman/Layla%20Normal%20Classic%20Malefic%20Gunner.zip | no skill effects |
-| RyuDevGFX/version2/bunny-to-hikari.zip | overwrites game manifest files |
-| RyuDevGFX/version2/canon-to-hikari.zip | overwrites game manifest files |
-| RyuDevGFX/version2/green-to-hikari.zip | overwrites game manifest files |
 | tin0521/marksman/lesley_basic.zip | no skill effects |
 | azizboy2007/TANK-SCEIPT-SHIROO/LOLITA%20ELITE.zip | no skill effects |
 | RyuDevGFX/version2/lukas%20basic%20skin.zip | no skill effects |
-| RyuDevGFX/skin-to-skin-v2/bloody-to-butterfly.zip | no skill effects |
 | tin0521/mage/louyi_basic.zip | no skill effects |
-| RyuDevGFX/skin-to-skin-v2/dawning-to-elysium.zip | overwrites shared game files |
-| RyuDevGFX/skin-to-skin-v2/dawning-to-oracle.zip | overwrites shared game files |
-| RyuDevGFX/skin-to-skin-v2/siren-to-oracle.zip | overwrites shared game files |
-| RyuDevGFX/skin-to-skin-v2/tenko-to-oracle.zip | overwrites shared game files |
-| RyuDevGFX/version2/tyrant-backup.zip | overwrites game manifest files |
 | tin0521/fighter/masha_basic.zip | no skill effects |
 | tin0521/support/mathilda_basic.zip | no skill effects |
 | pleaset/FIGTHER/51.zip | no skill effects; built 2021-05 |
@@ -795,7 +756,6 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Cyypogi/Mage/Pharsa%20Indigo%20Aviatrix.zip | no skill effects |
 | RyuDevGFX/UpdatedSkins/Phoveus%20Horror%20Bringer.zip | no skill effects |
 | tin0521/mm/popol_hunting.zip | no skill effects |
-| RyuDevGFX/version2/hidden-orchid-to-mecha.zip | overwrites shared game files |
 | RyuDevGFX/UpdatedSkins/Saber%20Silver%20Edge.zip | no skill effects |
 | RyuDevGFX/updated-skin-v2/suyou-frostblade-duelist.zip | overwrites game manifest files |
 | RyuDevGFX/version2/souyu%20basic%20skin.zip | no skill effects |
@@ -804,17 +764,11 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Mexi23/april2024/vale_basic.zip | no skill effects |
 | RyuDevGFX/updated-skin-v2/valentina-jewel-of-envy.zip | overwrites game manifest files |
 | XXXRAINIER09/anime/Valentina%20normal.zip | no skill effects; built 2021-11 |
-| RyuDevGFX/skin-to-skin-v2/pale-to-pheonix.zip | overwrites shared game files |
-| RyuDevGFX/skin-to-skin-v2/curse-to-twisted.zip | overwrites game manifest files |
-| RyuDevGFX/skin-to-skin-v2/lucent-to-twisted.zip | overwrites game manifest files |
 | Cyypogi/Marksman/Wanwan%20Normal.zip | no skill effects |
 | BANGMAMET1995/UPDATE-23/LAMA%20X%20BORG%20NORMAL%20SKIN.zip | no skill effects; built 2020-08 |
-| RyuDevGFX/version2/bluestorm-to-bumblebee.zip | overwrites game manifest files |
 | tin0521/mage/xavier_basic.zip | no skill effects |
 | BANGMAMET1995/SC_FIGHTER2021/ELITE%20PAINTED%201%F0%9F%94%B9Argenta%20warior.zip | no skill effects; built 2021-04 |
 | RyuDevGFX/version2/zilong-changban.zip | overwrites game manifest files |
-| RyuDevGFX/version2/zilong-elite-paladin.zip | overwrites game manifest files |
-| RyuDevGFX/version2/zilong-elite-changbanpo.zip | overwrites game manifest files |
 | Hehe1111111/bang-bang/xiongmao_06.zip | built from the game's own files |
 | Hehe1111111/bang-bang/jubi_01.zip | built from the game's own files |
 | Hehe1111111/bang-bang/alucard_02.zip | built from the game's own files |

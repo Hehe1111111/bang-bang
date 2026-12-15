@@ -309,6 +309,10 @@ def main():
                 if d is not None:
                     gone.append((label, "; ".join(now[2]), d.get("sc", ""))); d["sc"] = ""
                 stats["skins without a package"] += 1
+        # Skin-to-skin only where a skin has no default package (none today): no extra downloads otherwise.
+        dflt = {d["skinInfo"] for d in h.get("defaultSkins") or [] if d.get("sc")}
+        h["skinToSkin"] = [[g[0], *[s for s in g[1:] if s["skinInfo"] not in dflt]] for g in h.get("skinToSkin") or [] if g]
+        h["skinToSkin"] = [g for g in h["skinToSkin"] if len(g) > 1]
         for g in h.get("skinToSkin") or []:
             for s in list(g):
                 loc = locate(s.get("sc")); v = judge(idx.get(loc[3]) if loc else None, "s2s", codes, foreign, hint(loc, info["name"]))

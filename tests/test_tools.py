@@ -55,7 +55,7 @@ class Tools(unittest.TestCase):
         links = [d["sc"] for h in cat["heroes"] for d in h.get("defaultSkins") or [] if d["sc"]]
         links += [s["sc"] for h in cat["heroes"] for g in h.get("skinToSkin") or [] for s in g]
         links += [c["sc"] for l in cat["lists"].values() for c in l if c.get("sc")]
-        self.assertGreater(len(links), 1900)
+        self.assertGreater(len(links), 1300)
         for l in links:
             p = cat["packages"][l]
             self.assertRegex(p["blob"], "^[0-9a-f]{40}$"); self.assertNotEqual(p["health"], "missing")
