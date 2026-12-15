@@ -1,12 +1,12 @@
 # Curation report
 
-Generated 2026-12-14T19:19:12+00:00 by `tools/curate.py`.
+Generated 2026-12-15T03:16:45+00:00 by `tools/curate.py`.
 
 Scores come from archive contents and dates. They are not in-game tests.
 
-- Selected packages: **2055** unique files, 21.8 GB, 117 with a second source
-- Complete 1846, partial 46, older build 166
-- Skins filled from new sources: **124**; upgraded: **553**; still without a package: 165
+- Selected packages: **2120** unique files, 22.1 GB, 117 with a second source
+- Complete 1911, partial 46, older build 166
+- Skins filled from new sources: **187**; upgraded: **553**; still without a package: 165
 - Entries removed as broken or wrong: 23
 
 ## Changed packages
@@ -815,6 +815,71 @@ Scores come from archive contents and dates. They are not in-game tests.
 | RyuDevGFX/version2/zilong-changban.zip | overwrites game manifest files |
 | RyuDevGFX/version2/zilong-elite-paladin.zip | overwrites game manifest files |
 | RyuDevGFX/version2/zilong-elite-changbanpo.zip | overwrites game manifest files |
+| Hehe1111111/bang-bang/xiongmao_06.zip | built from the game's own files |
+| Hehe1111111/bang-bang/jubi_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/alucard_02.zip | built from the game's own files |
+| Hehe1111111/bang-bang/angela_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/atelasi_06.zip | built from the game's own files |
+| Hehe1111111/bang-bang/atelasi_07.zip | built from the game's own files |
+| Hehe1111111/bang-bang/aurora_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/aurora_08.zip | built from the game's own files |
+| Hehe1111111/bang-bang/badang_08.zip | built from the game's own files |
+| Hehe1111111/bang-bang/xuanwu_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/xuanwu_04.zip | built from the game's own files |
+| Hehe1111111/bang-bang/xuanwu_03.zip | built from the game's own files |
+| Hehe1111111/bang-bang/newshuren_06.zip | built from the game's own files |
+| Hehe1111111/bang-bang/change_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/claude_04.zip | built from the game's own files |
+| Hehe1111111/bang-bang/cowboy_05.zip | built from the game's own files |
+| Hehe1111111/bang-bang/cowboy_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/xinghunfashi_05.zip | built from the game's own files |
+| Hehe1111111/bang-bang/digger_05.zip | built from the game's own files |
+| Hehe1111111/bang-bang/gregory_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/gregory_03.zip | built from the game's own files |
+| Hehe1111111/bang-bang/alchemist_05.zip | built from the game's own files |
+| Hehe1111111/bang-bang/alchemist_06.zip | built from the game's own files |
+| Hehe1111111/bang-bang/freya_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/gloo_04.zip | built from the game's own files |
+| Hehe1111111/bang-bang/mage_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/lanbote_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/moshushi_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/ninja_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/hylos_07.zip | built from the game's own files |
+| Hehe1111111/bang-bang/rider_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/mechwarrior_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/johnson_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/kadita_03.zip | built from the game's own files |
+| Hehe1111111/bang-bang/birdman_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/birdman_05.zip | built from the game's own files |
+| Hehe1111111/bang-bang/pofa_08.zip | built from the game's own files |
+| Hehe1111111/bang-bang/munaiyi_08.zip | built from the game's own files |
+| Hehe1111111/bang-bang/jimmy_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/nextlolita_04.zip | built from the game's own files |
+| Hehe1111111/bang-bang/nextlolita_07.zip | built from the game's own files |
+| Hehe1111111/bang-bang/balancemagic_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/asura_09.zip | built from the game's own files |
+| Hehe1111111/bang-bang/madierda_04.zip | built from the game's own files |
+| Hehe1111111/bang-bang/nana_02.zip | built from the game's own files |
+| Hehe1111111/bang-bang/nana_06.zip | built from the game's own files |
+| Hehe1111111/bang-bang/entropy_08.zip | built from the game's own files |
+| Hehe1111111/bang-bang/jufa_04.zip | built from the game's own files |
+| Hehe1111111/bang-bang/fasha_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/fasha_04.zip | built from the game's own files |
+| Hehe1111111/bang-bang/angel_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/angel_05.zip | built from the game's own files |
+| Hehe1111111/bang-bang/werewolf_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/xiaohongmao_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/wukong_05.zip | built from the game's own files |
+| Hehe1111111/bang-bang/snow_05.zip | built from the game's own files |
+| Hehe1111111/bang-bang/fashutanke_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/newfiremagic_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/lee_08.zip | built from the game's own files |
+| Hehe1111111/bang-bang/huatufashi_03.zip | built from the game's own files |
+| Hehe1111111/bang-bang/zhask_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/zhask_07.zip | built from the game's own files |
+| Hehe1111111/bang-bang/zhuxin_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/rider_06.zip | built from the game's own files |
+| Hehe1111111/bang-bang/mike_12.zip | built from the game's own files |
 | RyuDevGFX/version2/m6-glory-trail.zip | overwrites game manifest files |
 | SourceBMT95/Recal/BACKUP%20RECALL.zip | overwrites game manifest files |
 | RyuDevGFX/version2/kinshin-recall.zip | overwrites game manifest files |

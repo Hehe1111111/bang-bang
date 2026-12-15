@@ -317,6 +317,21 @@ def main():
                     gone.append((f"{info['name']} / {names.get(s['skinInfo'], '?')} (skin-to-skin)", "; ".join(v[2]), s.get("sc", "")))
                     g.remove(s)
 
+    # Packages built from the game's own files (release "dumps"): complete and fixed for default inject, so
+    # they fill missing skins and replace weaker copies. See data/dumps.json.
+    by_id = {h["heroInfo"]["id"]: h for h in heroes}
+    for x in load(DATA / "dumps.json", []):
+        h = by_id.get(x["hero"])
+        if not h or x["skin"] not in {s["id"] for s in h["skins"]}:
+            continue
+        d = next((d for d in h.get("defaultSkins") or [] if d["skinInfo"] == x["skin"]), None)
+        if d is None:
+            d = {"skinInfo": x["skin"]}; h.setdefault("defaultSkins", []).append(d)
+            stats["added"] += 1
+        d["sc"] = x["url"]
+        packages[x["url"]] = {"size": x["size"], "blob": x["sha"], "files": x["files"], "score": 100,
+                              "built": x["built"], "health": "good", "notes": ["built from the game's own files"]}
+
     lists = {}
     for l in LISTS:
         items = load(CATALOG / f"{l}.json")

@@ -59,7 +59,7 @@ class Tools(unittest.TestCase):
         for l in links:
             p = cat["packages"][l]
             self.assertRegex(p["blob"], "^[0-9a-f]{40}$"); self.assertNotEqual(p["health"], "missing")
-            self.assertRegex(l, r"^https://raw\.githubusercontent\.com/[^/]+/[^/]+/[0-9a-f]{40}/")
+            self.assertRegex(l, r"^(https://raw\.githubusercontent\.com/[^/]+/[^/]+/[0-9a-f]{40}/|https://github\.com/Hehe1111111/bang-bang/releases/download/dumps/)")
         self.assertNotIn("luminadata", json.dumps(cat))
 
 

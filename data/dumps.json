@@ -1,0 +1,652 @@
+[
+ {
+  "hero": 2,
+  "skin": 7,
+  "name": "Akai / Street Enforcer",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/xiongmao_06.zip",
+  "size": 3772023,
+  "sha": "76714b9ca40612eb684e43863ccfebab35940a10",
+  "files": 50,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 3,
+  "skin": 2,
+  "name": "Aldous / Red Mantle",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/jubi_01.zip",
+  "size": 2775273,
+  "sha": "3f3f0089d13beb7bf42173b55d7e23da8caf1128",
+  "files": 4,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 6,
+  "skin": 3,
+  "name": "Alucard / Fiery Inferno",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/alucard_02.zip",
+  "size": 1799783,
+  "sha": "1210f4786242a260db3d72dd804d1816b1b59682",
+  "files": 3,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 7,
+  "skin": 2,
+  "name": "Angela / Dove&Love",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/angela_01.zip",
+  "size": 3908350,
+  "sha": "8f502108a899060025ff486b14ea568f8ae5dd67",
+  "files": 4,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 10,
+  "skin": 7,
+  "name": "Atlas / Sunken Curse",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/atelasi_06.zip",
+  "size": 10286502,
+  "sha": "227d5ca3205e342d12a568e8d573bbc8f1ccde5d",
+  "files": 83,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 10,
+  "skin": 8,
+  "name": "Atlas / Maelstrom Lurker",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/atelasi_07.zip",
+  "size": 6377902,
+  "sha": "a03e462beac992d629df029ee083026a2687b3aa",
+  "files": 84,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 12,
+  "skin": 2,
+  "name": "Aurora / Nature's Throne",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/aurora_01.zip",
+  "size": 3811582,
+  "sha": "535f4271276b6951d1490f60ba6160c92a20bf7b",
+  "files": 3,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 12,
+  "skin": 9,
+  "name": "Aurora / Emerald Luminary",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/aurora_08.zip",
+  "size": 2810197,
+  "sha": "809cef1e65e08a195d7135b3ca43c254c41f3753",
+  "files": 3,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 13,
+  "skin": 9,
+  "name": "Badang / Quantum Commando",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/badang_08.zip",
+  "size": 7636922,
+  "sha": "25c454b950be56e9660b31f4fafcd24aab01ea95",
+  "files": 56,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 17,
+  "skin": 2,
+  "name": "Baxia / Wild Totem",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/xuanwu_01.zip",
+  "size": 1456882,
+  "sha": "c809106763871d77a17897c895b8edb9ae42a196",
+  "files": 11,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 17,
+  "skin": 5,
+  "name": "Baxia / Black Tortoise",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/xuanwu_04.zip",
+  "size": 2713618,
+  "sha": "90ca1da3bb5bb3c228a37b12a24a7c7037942aa9",
+  "files": 52,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 17,
+  "skin": 8,
+  "name": "Baxia / Ba-rista",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/xuanwu_03.zip",
+  "size": 2636697,
+  "sha": "4e27e8fb6a7135ca3332bd3d5977b0517a54730f",
+  "files": 51,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 19,
+  "skin": 7,
+  "name": "Belerick / Smouldering Fortress",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/newshuren_06.zip",
+  "size": 5821824,
+  "sha": "e102f2c76238729e4a1d776e12eb9284d04c6572",
+  "files": 37,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 25,
+  "skin": 2,
+  "name": "Chang'e / Moonstruck",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/change_01.zip",
+  "size": 2361769,
+  "sha": "fef0615001aefa7c5fc7cd94f4ee9dad5b28bd0b",
+  "files": 4,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 29,
+  "skin": 13,
+  "name": "Claude / Summer Chill",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/claude_04.zip",
+  "size": 5088932,
+  "sha": "5b940e935f2570f93f0628c78c64b10f2c4fbb1e",
+  "files": 5,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 30,
+  "skin": 6,
+  "name": "Clint / Witch Hunter",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/cowboy_05.zip",
+  "size": 3506241,
+  "sha": "beb1e64c254c10bded345ec675446903dc1c8734",
+  "files": 5,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 30,
+  "skin": 13,
+  "name": "Clint / Summer Blast",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/cowboy_01.zip",
+  "size": 4002801,
+  "sha": "24b05db5485d9832b0b7e4bcd48abc88c750f9e4",
+  "files": 5,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 31,
+  "skin": 6,
+  "name": "Cyclops / Zombie Bambino",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/xinghunfashi_05.zip",
+  "size": 2929685,
+  "sha": "7c56bcdf89442f276871887ddbc0988cd0758ef3",
+  "files": 5,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 32,
+  "skin": 6,
+  "name": "Diggie / Underwood Steward",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/digger_05.zip",
+  "size": 3743529,
+  "sha": "62d7ef70d3692b496bb7b351c6d419756fedd86c",
+  "files": 37,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 36,
+  "skin": 2,
+  "name": "Estes / Holy Priest",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/gregory_01.zip",
+  "size": 3292291,
+  "sha": "bfbff5c6e882904db41d4df8f4479aa003119e7a",
+  "files": 8,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 36,
+  "skin": 4,
+  "name": "Estes / White Crane",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/gregory_03.zip",
+  "size": 2991832,
+  "sha": "99c5c674ca5584a9b9aeabf0e12456c338ea1b9d",
+  "files": 42,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 39,
+  "skin": 7,
+  "name": "Faramis / Enigmatic Wayfarer",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/alchemist_05.zip",
+  "size": 4219872,
+  "sha": "5951c7b5da2072d09c76600cc04daa81a174f9ff",
+  "files": 5,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 39,
+  "skin": 8,
+  "name": "Faramis / Starseer Bishop",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/alchemist_06.zip",
+  "size": 5384874,
+  "sha": "1a39fed9ca78599e119c8f585ced57fe6a95d0da",
+  "files": 5,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 43,
+  "skin": 2,
+  "name": "Freya / Dark Rose",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/freya_01.zip",
+  "size": 4900907,
+  "sha": "afbc426c55bf740723d29566ab35f845b3774692",
+  "files": 4,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 45,
+  "skin": 5,
+  "name": "Gloo / Abominable Snowgloo",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/gloo_04.zip",
+  "size": 4433847,
+  "sha": "a36ef2aaedf0c8489f8002ee9edb3aa747eb43ab",
+  "files": 86,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 46,
+  "skin": 2,
+  "name": "Gord / Professor of Hell",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/mage_01.zip",
+  "size": 2171849,
+  "sha": "426f54a3f6a14a3d11f3d2272b57b95dba82c4ee",
+  "files": 4,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 53,
+  "skin": 2,
+  "name": "Harith / Savannah Cat",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/lanbote_01.zip",
+  "size": 1033048,
+  "sha": "18ab6a675f163dec254926b91424911b9498d7e7",
+  "files": 4,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 54,
+  "skin": 2,
+  "name": "Harley / Naughty Joker",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/moshushi_01.zip",
+  "size": 1297289,
+  "sha": "facb66acbcd3be647e6af9822349fc461ca7cd2b",
+  "files": 6,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 55,
+  "skin": 2,
+  "name": "Hayabusa / Spacetime Shadow",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/ninja_01.zip",
+  "size": 1674382,
+  "sha": "0d2e091704adc72730fa58c72c512c89fa1bacb5",
+  "files": 4,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 58,
+  "skin": 7,
+  "name": "Hylos / Lord of the Tundra",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/hylos_07.zip",
+  "size": 10647832,
+  "sha": "dcfd627e809a45d7862e90777f27ac09f705a53e",
+  "files": 12,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 59,
+  "skin": 2,
+  "name": "Irithel / Silver Cyclone",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/rider_01.zip",
+  "size": 3277648,
+  "sha": "5234852311bac0858c49f21cd70a049cdfa5bf53",
+  "files": 4,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 61,
+  "skin": 2,
+  "name": "Jawhead / Girl Scout",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/mechwarrior_01.zip",
+  "size": 3238077,
+  "sha": "61b4fef897e5be1c983a6dc192ed56ca8e9909a5",
+  "files": 4,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 62,
+  "skin": 2,
+  "name": "Johnson / Fire Chief",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/johnson_01.zip",
+  "size": 2803653,
+  "sha": "f07a3cf45161dcc629646d34d66b4ee92076c1b9",
+  "files": 4,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 65,
+  "skin": 7,
+  "name": "Kadita / Anthem of Tides",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/kadita_03.zip",
+  "size": 5753925,
+  "sha": "bb300286eeda05372e0e64f97f83f6978cb21fd3",
+  "files": 50,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 67,
+  "skin": 2,
+  "name": "Kaja / Commandment",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/birdman_01.zip",
+  "size": 2775618,
+  "sha": "44735b5c82cc175d1d7fdf28117ed185eaa6008f",
+  "files": 4,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 67,
+  "skin": 6,
+  "name": "Kaja / Crow Magician",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/birdman_05.zip",
+  "size": 5838408,
+  "sha": "824757f7a9b8700fd5702a0808022c39b025a009",
+  "files": 76,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 69,
+  "skin": 9,
+  "name": "Karina / Blood Moon",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/pofa_08.zip",
+  "size": 1961232,
+  "sha": "2b1944d48d9dca7fb996efca0fad56c21289e52a",
+  "files": 4,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 72,
+  "skin": 9,
+  "name": "Khufra / Count of Curses",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/munaiyi_08.zip",
+  "size": 3821491,
+  "sha": "e9e23e4addee7bd6a75e37cd37dbe7a37275834d",
+  "files": 55,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 73,
+  "skin": 2,
+  "name": "Kimmy / Steam Researcher",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/jimmy_01.zip",
+  "size": 3144787,
+  "sha": "a602246bf64ec9ab01862977ff6b0198ea9c788f",
+  "files": 4,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 80,
+  "skin": 5,
+  "name": "Lolita / Special Op",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/nextlolita_04.zip",
+  "size": 1744063,
+  "sha": "ee5d05b71c1458d8391f56b45fdc47578577450e",
+  "files": 5,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 80,
+  "skin": 7,
+  "name": "Lolita / Astro Mallet",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/nextlolita_07.zip",
+  "size": 4236316,
+  "sha": "29b1a9c0c0a1d3ea2390431cdaf1133d4bf20d7e",
+  "files": 66,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 82,
+  "skin": 2,
+  "name": "Lunox / Bloody Mary",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/balancemagic_01.zip",
+  "size": 2257786,
+  "sha": "be9b2e6a3b0be6b3ee29db1442eb694c62dfdf1f",
+  "files": 4,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 86,
+  "skin": 10,
+  "name": "Martis / Warlord King",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/asura_09.zip",
+  "size": 6799120,
+  "sha": "14c39ca99dcefb82a24796040be46fdcec147098",
+  "files": 47,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 88,
+  "skin": 6,
+  "name": "Mathilda / Arcane Verdict",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/madierda_04.zip",
+  "size": 6420756,
+  "sha": "4836b11a1c6adcd0737f25fe7e6c730515644593",
+  "files": 112,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 94,
+  "skin": 3,
+  "name": "Nana / Graveyard Party",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/nana_02.zip",
+  "size": 2415823,
+  "sha": "2358b03d85902e71e204c811da2ded63094f5584",
+  "files": 7,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 94,
+  "skin": 12,
+  "name": "Nana / Summer Fun",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/nana_06.zip",
+  "size": 2900099,
+  "sha": "dac52b6a3b7ca4f993c931316172e14230ba512a",
+  "files": 8,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 96,
+  "skin": 9,
+  "name": "Natan / Tempus Admiral",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/entropy_08.zip",
+  "size": 6624130,
+  "sha": "bef3988ebc79d81685eacbf3a96ffeac92648e19",
+  "files": 106,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 98,
+  "skin": 5,
+  "name": "Novaria / Lunar Scion",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/jufa_04.zip",
+  "size": 4410155,
+  "sha": "b67e0f71a0fa73eaad5b3629871cd2f1a0545df6",
+  "files": 5,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 102,
+  "skin": 3,
+  "name": "Pharsa / Wings of Heaven",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/fasha_01.zip",
+  "size": 3093301,
+  "sha": "355c216708cd3c46f7e953219690c030f3f7c0f3",
+  "files": 8,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 102,
+  "skin": 6,
+  "name": "Pharsa / Enchanting Witch",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/fasha_04.zip",
+  "size": 5012680,
+  "sha": "0cf0f8d251fb40c4a408671659ed81b6c2f6b300",
+  "files": 54,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 105,
+  "skin": 2,
+  "name": "Rafaela / Fertility Goddess",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/angel_01.zip",
+  "size": 1057789,
+  "sha": "edd93a351903aef1f43aa78101aa408d1be4a968",
+  "files": 3,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 105,
+  "skin": 6,
+  "name": "Rafaela / Star Chaser",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/angel_05.zip",
+  "size": 2768398,
+  "sha": "3490ab080d6f7f0058099f0257378d67687aa99a",
+  "files": 56,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 106,
+  "skin": 2,
+  "name": "Roger / Dark Gent",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/werewolf_01.zip",
+  "size": 2414512,
+  "sha": "e5226562db76c715402c9e580939f31a48468c01",
+  "files": 4,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 107,
+  "skin": 2,
+  "name": "Ruby / Cat Girl",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/xiaohongmao_01.zip",
+  "size": 2317966,
+  "sha": "d72a2bdfb0590fd93d62b98e6fb0ec3f7d9dc008",
+  "files": 6,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 112,
+  "skin": 6,
+  "name": "Sun / Celestial Outlaw",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/wukong_05.zip",
+  "size": 2306956,
+  "sha": "ae903a866914f70e6b3449d4eba8d3a16efa6c76",
+  "files": 4,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 116,
+  "skin": 10,
+  "name": "Tigreal / Steel Guardian",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/snow_05.zip",
+  "size": 2375390,
+  "sha": "278bcddfeb5ae40054489297e11001a758ce1d82",
+  "files": 3,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 117,
+  "skin": 2,
+  "name": "Uranus / Ancient Soul",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/fashutanke_01.zip",
+  "size": 1099189,
+  "sha": "7a9f7b4cc0aeefb07b37c9b2cc92905d4aab9bcc",
+  "files": 4,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 120,
+  "skin": 2,
+  "name": "Valir / Pale Flame",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/newfiremagic_01.zip",
+  "size": 1857354,
+  "sha": "79b5c30234c86e6d08eaf4d88c00e43a21b146a0",
+  "files": 4,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 125,
+  "skin": 9,
+  "name": "Yi Sun-shin / Wavebreaker",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/lee_08.zip",
+  "size": 4752098,
+  "sha": "d3fce2e8a93e87791e7ce402579ef681ff67e5df",
+  "files": 7,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 128,
+  "skin": 5,
+  "name": "Yve / Flame Lotus",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/huatufashi_03.zip",
+  "size": 4504637,
+  "sha": "6f1969f248fea23aa9bf91a92ebceb8bdc521e72",
+  "files": 65,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 130,
+  "skin": 2,
+  "name": "Zhask / Crystallized Predator",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/zhask_01.zip",
+  "size": 2489494,
+  "sha": "b0a21882425618c20ffd7769bb7d7fd06df62a8c",
+  "files": 13,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 130,
+  "skin": 7,
+  "name": "Zhask / Icespawn Scourge",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/zhask_07.zip",
+  "size": 3721896,
+  "sha": "0fa9e4899d6a3be3cdcd4c635bcd969925336777",
+  "files": 77,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 131,
+  "skin": 2,
+  "name": "Zhuxin / Ethereal Serenity",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/zhuxin_01.zip",
+  "size": 2933828,
+  "sha": "0e890793cfc39efc672ff3a90de6b1637500be6b",
+  "files": 4,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 59,
+  "skin": 7,
+  "name": "Irithel",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/rider_06.zip",
+  "size": 12490651,
+  "sha": "8f62fbf7845868ce152efb0d4c31333b9302d449",
+  "files": 80,
+  "built": "2026-12-15"
+ },
+ {
+  "hero": 47,
+  "skin": 12,
+  "name": "Granger",
+  "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/mike_12.zip",
+  "size": 20059987,
+  "sha": "0e0e4c24ed76dd36bcd92c67df80247197f5da26",
+  "files": 85,
+  "built": "2026-12-15"
+ }
+]
