@@ -614,8 +614,8 @@
   "skin": 7,
   "name": "Zhask / Icespawn Scourge",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/zhask_07.zip",
-  "size": 3757384,
-  "sha": "52007ed934f16ddf34799f4d7f65a179ba9fadb7",
+  "size": 3756424,
+  "sha": "bed766ecb2737569491b7488de8fa13f17b213b0",
   "files": 78,
   "built": "2026-12-15"
  },
@@ -624,8 +624,8 @@
   "skin": 2,
   "name": "Zhuxin / Ethereal Serenity",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/dumps/zhuxin_01.zip",
-  "size": 2965701,
-  "sha": "2ecb2cd96f8375aa4fb4916092030e2a8ce7e3c2",
+  "size": 2966764,
+  "sha": "54b49fa6d8cdff71d8d5fe6d4956a2aa72aa63d6",
   "files": 5,
   "built": "2026-12-15"
  },
