@@ -1,6 +1,6 @@
 # Curation report
 
-Generated 2026-12-16T13:52:00+00:00 by `tools/curate.py`.
+Generated 2026-12-16T14:06:55+00:00 by `tools/curate.py`.
 
 Scores come from archive contents and dates. They are not in-game tests.
 
