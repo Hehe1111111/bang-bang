@@ -1,12 +1,12 @@
 # Curation report
 
-Generated 2026-12-15T22:02:38+00:00 by `tools/curate.py`.
+Generated 2026-12-16T02:24:24+00:00 by `tools/curate.py`.
 
 Scores come from archive contents and dates. They are not in-game tests.
 
-- Selected packages: **1390** unique files, 11.9 GB, 131 with a second source
-- Complete 1180, partial 44, older build 166
-- Skins filled from new sources: **188**; upgraded: **555**; still without a package: 164
+- Selected packages: **1390** unique files, 11.9 GB, 133 with a second source
+- Complete 1179, partial 44, older build 167
+- Skins filled from new sources: **187**; upgraded: **554**; still without a package: 165
 - Entries removed as broken or wrong: 7
 
 ## Changed packages
@@ -139,7 +139,6 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Cecilion / Phantom Count | upgraded | 68 → 84 | tin0521/mge/cecilion_phantom.zip | content |
 | Cecilion / Stargazer | upgraded | 68 → 100 | missnapokita/Hok/skin/cecilion heino.zip | content |
 | Cecilion / The Illusionist | upgraded | 58 → 79 | tin0521/mge/cecilion_theillusion.zip | content |
-| Cecilion / Wisteria Count | upgraded | 58 → 76 | Mornwish/SKIN-ANIME/CECILION/cecilion x suguru geto Jujutsu Kaisen.zip | content |
 | Chang'e / Crimson Moon | upgraded | 53 → 79 | tin0521/mge/changE_crimson.zip | content |
 | Chang'e / Floral Elfo | added | 0 → 81 | WarlitoTools2024/Mage/Chang'e Special.zip | tier |
 | Chang'e / Lunar Magic | upgraded | 68 → 86 | missnapokita/June-2024-C/change epic lunar.zip | fuller copy, 30 more parts |
@@ -199,10 +198,10 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Esmeralda / Blazing Shadow | upgraded | 76 → 94 | azizboy2007/ZongHubSCRIPT/J10 ESMERALDA BLAZING NEW.zip | content |
 | Esmeralda / Cleopatra | upgraded | 53 → 79 | tin0521/mge/esme_cleopatra.zip | content |
 | Esmeralda / Lady Thief | upgraded | 53 → 79 | tin0521/mge/esme_lady.zip | content |
-| Esmeralda / Light Envoy | upgraded | 68 → 78 | JTOYT/Mage-file-/Esme collector.zip | fuller copy, 56 more parts |
+| Esmeralda / Light Envoy | upgraded | 68 → 78 | ifbal/Skins/Mage/Esmeralda/Light Envoy.zip | fuller copy, 55 more parts |
 | Esmeralda / Poison Vine | upgraded | 63 → 89 | tin0521/mge/esme_poison.zip | content |
 | Esmeralda / Ruddy Dusk | added | 0 → 56 | tin0521/tank/esme_basic.zip | content |
-| Esmeralda / The Foreseer | upgraded | 68 → 78 | HexagonJ/mage/Esmeralda default to hero.zip | fuller copy, 44 more parts |
+| Esmeralda / The Foreseer | upgraded | 68 → 84 | tin0521/mge/esme_dawning.zip | content |
 | Estes / Blacklist International | upgraded | 63 → 86 | missnapokita/June-2024-E-F/estes champion.zip | tier |
 | Estes / Crow Bishop | upgraded | 48 → 86 | Mexi23/new-skins/estes_special.zip | tier |
 | Estes / Galaxy Dominator | upgraded | 65 → 86 | missnapokita/June-2024-E-F/estes epic.zip | content |
@@ -266,9 +265,8 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Granger / Bardic Whisper | added | 0 → 56 | tin0521/marksman/granger_basic.zip | content |
 | Granger / Exorcist Granger | upgraded | 76 → 100 | azizboy2007/imissyou/granger exorcist white hair.zip | name |
 | Granger / Hellbringer | added | 0 → 84 | tin0521/mm/granger_create.zip | content |
-| Grock / Castle Guard | upgraded | 53 → 94 | Mornwish/PAINTED-SKIN/GROCK/Painted Skin Gorok Elite.zip | fuller copy, 29 more parts |
+| Grock / Castle Guard | upgraded | 53 → 79 | tin0521/tnk/grock_castle.zip | content |
 | Grock / V.E.N.O.M. Monitor Lizard | upgraded | 68 → 86 | missnapokita/June-2024-E-F/grock venom.zip | fuller copy, 29 more parts |
-| Grock / Wasteland Maniac | added | 0 → 94 | Mornwish/PAINTED-SKIN/GROCK/Painted Skin Gorok Elite.zip | content |
 | Guinevere / Amethyst Dance | upgraded | 58 → 86 | missnapokita/June-2024-E-F/guin special amet.zip | content |
 | Guinevere / Elegant Butterfly | added | 0 → 94 | azizboy2007/KAIZERUSDSKTOP2026/P1 GUINEVERE EPIC NEW.zip | content |
 | Guinevere / Fleur de Bleau | added | 0 → 81 | tin0521/s2ss/guinevere_basic_amethyst.zip | content |
@@ -314,7 +312,7 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Harley / Starcaster | upgraded | 53 → 94 | tin0521/mge/harley_starcaster.zip | name |
 | Harley / V E.N.O.M. Octopus | upgraded | 78 → 94 | tin0521/mge/harley_venom.zip | content |
 | Hayabusa / Biological Weapon | upgraded | 63 → 86 | missnapokita/Updated-Skin/Hayabusa Starlight.zip | content |
-| Hayabusa / Crimson Shadow | upgraded | 76 → 94 | Mornwish/SKIN-ANIME/HAYABUSA/Backup Hayabusa.zip | fuller copy, 42 more parts |
+| Hayabusa / Crimson Shadow | upgraded | 76 → 86 | ifbal/Skins/Backup/Hayabusa1239.zip | fuller copy, 42 more parts |
 | Hayabusa / Experiment 21 | upgraded | 68 → 84 | tin0521/assn/hayabusa_experiment.zip | content |
 | Hayabusa / Future Enforcer | added | 0 → 79 | tin0521/assn/hayabusa_futureenforcer.zip | content |
 | Hayabusa / Shadow of Obscurity | upgraded | 68 → 86 | missnapokita/Updated-Skin/Hayabusa Shadow Of Security.zip | content |
@@ -434,7 +432,7 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Leomord / Shadow Knight | upgraded | 68 → 86 | missnapokita/June2024-K-L-M/leo abyss.zip | content |
 | Leomord / Triumph - Eagle | upgraded | 53 → 79 | tin0521/ff/leomord_triumph.zip | content |
 | Lesley / Cheergunner | upgraded | 58 → 86 | missnapokita/June2024-K-L-M/lesley special.zip | tier |
-| Lesley / Dangerous Love | upgraded | 58 → 94 | Mornwish/PAINTED-SKIN/LESLEY/Lesley Valentine Painted Skin.zip | content |
+| Lesley / Dangerous Love | upgraded | 58 → 86 | missnapokita/June2024-K-L-M/lesley valine.zip | content |
 | Lesley / Deadeye Spectre | upgraded | 86 → 86 | missnapokita/June2024-K-L-M/lesley apirants.zip | fuller copy, 1 more parts |
 | Lesley / Deadly Sniper | upgraded | 68 → 86 | ifbal/Skins/Backup/Lesley9593.zip | content |
 | Lesley / Falcon Mistress | upgraded | 68 → 86 | missnapokita/June2024-K-L-M/lesley collector.zip | content |
@@ -652,7 +650,7 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Wanwan / Darting Star | added | 0 → 48 | Cyypogi/Marksman/Wanwan Normal.zip | content |
 | Wanwan / E-girl | upgraded | 94 → 86 | missnapokita/June2024-W-X-Y/wan mpl.zip | fuller copy, 11 more parts |
 | Wanwan / M-World Wanwan | upgraded | 78 → 86 | missnapokita/June2024-W-X-Y/wan mworld.zip | fuller copy, 4 more parts |
-| Wanwan / Shoujo Commander | upgraded | 63 → 94 | Mornwish/PAINTED-SKIN/WAN WAN/Painted Skin Wan Wan Elite.zip | content |
+| Wanwan / Shoujo Commander | upgraded | 63 → 89 | tin0521/mm/wanwan_shoujo.zip | content |
 | X.Borg / Blue Storm | added | 0 → 38 | BANGMAMET1995/UPDATE-23/LAMA X BORG NORMAL SKIN.zip | content |
 | X.Borg / Bumblebee | upgraded | 68 → 90 | Lioxmenthol/Auto/uploads/X-Borg/1790609702606_XBORG TRANSFORMERS.zip | content |
 | X.Borg / Firaga Armor | upgraded | 68 → 84 | tin0521/ff/xborg_backup.zip | fuller copy, 1 more parts |
