@@ -89,9 +89,11 @@ def clean_images(o):
             o[i] = clean_url(v) if isinstance(v, str) and v.startswith("http") else clean_images(v)
     return o
 
-def previous_packages():
+def previous_packages(catalog_name):
     """(repo lower, path) -> (pinned url, package record) from the catalog published last time."""
-    f = ROOT / "dist" / "catalog.json.gz"
+    f = ROOT / "dist" / catalog_name
+    if not f.exists():
+        f = ROOT / "dist" / "catalog.json.gz"
     out = {}
     if f.exists():
         for url, rec in json.loads(gzip.decompress(f.read_bytes())).get("packages", {}).items():
@@ -136,7 +138,9 @@ def judge(pkg, kind, hero_codes=None, foreign=frozenset(), hint=""):
     if year and year < 2023: notes.append(f"built {built}")
     return max(1, content + age), "partial" if partial else "old" if year and year < 2023 else "good", notes
 
-def main():
+def main(v2=False):
+    catalog_name = "catalog-v2.json.gz" if v2 else "catalog.json.gz"
+    dumps_name = "dumps-v2.json" if v2 else "dumps.json"
     src, idx = load(DATA / "sources.json"), load_index()
     low = {r.lower(): r for r in src}
     dead = load(DATA / "dead_urls.json", {})   # "repo/path" that failed the last URL check (see verify_urls.py)
@@ -152,13 +156,15 @@ def main():
     match, by_tier = load(DATA / "matches.json", {}), load(DATA / "matches_tier.json", {})
     by_content = load(DATA / "matches_content.json", {})
     heroes = load(CATALOG / "heroes.json")
+    dumps = {(x["hero"], x["skin"]): x for x in load(DATA / dumps_name, [])}
+    used_dumps = []
     art = load(DATA / "artwork.json", {})
     focus = load(DATA / "art_focus.json", {})   # {art file: where the face is, 0 left .. 1 right}; new art stays centred
     for h in heroes:
         h["heroInfo"]["art"] = art.get(h["heroInfo"]["name"]) or ""
         h["heroInfo"]["artFocus"] = focus.get(h["heroInfo"]["art"].split("/revision/")[0].rsplit("/", 1)[-1], 0.5)
 
-    prev = previous_packages()
+    prev = previous_packages(catalog_name)
 
     def pref(c):
         """Tie-break between equal candidates: the same file in 2+ owners' repos, then a repo pushed in 2025-2026."""
@@ -271,6 +277,18 @@ def main():
                 if (c := locate(d.get("sc"))) and idx.get(c[3], {}).get("files")}
         for sid, name in names.items():
             label = f"{info['name']} / {name}"; d = links.get(sid)
+            if x := dumps.get((hid, sid)):
+                if d is None:
+                    d = {"skinInfo": sid}
+                    h.setdefault("defaultSkins", []).append(d)
+                    stats["added"] += 1
+                d["sc"] = x["url"]
+                packages[x["url"]] = {
+                    "size": x["size"], "blob": x["sha"], "files": x["files"], "score": 100,
+                    "built": x["built"], "health": "good", "notes": ["built from the game's own files"],
+                }
+                used_dumps.append(x)
+                continue
             cur = locate(d and d.get("sc")); now = judge(idx.get(cur[3]) if cur else None, "skin", codes, foreign, hint(cur, info["name"]))
             best, how, best_key = None, "", None
             key = f"{info['id']}:{sid}"
@@ -321,20 +339,7 @@ def main():
                     gone.append((f"{info['name']} / {names.get(s['skinInfo'], '?')} (skin-to-skin)", "; ".join(v[2]), s.get("sc", "")))
                     g.remove(s)
 
-    # Packages built from the game's own files (release "dumps"): complete and fixed for default inject, so
-    # they fill missing skins and replace weaker copies. See data/dumps.json.
     by_id = {h["heroInfo"]["id"]: h for h in heroes}
-    for x in load(DATA / "dumps.json", []):
-        h = by_id.get(x["hero"])
-        if not h or x["skin"] not in {s["id"] for s in h["skins"]}:
-            continue
-        d = next((d for d in h.get("defaultSkins") or [] if d["skinInfo"] == x["skin"]), None)
-        if d is None:
-            d = {"skinInfo": x["skin"]}; h.setdefault("defaultSkins", []).append(d)
-            stats["added"] += 1
-        d["sc"] = x["url"]
-        packages[x["url"]] = {"size": x["size"], "blob": x["sha"], "files": x["files"], "score": 100,
-                              "built": x["built"], "health": "good", "notes": ["built from the game's own files"]}
 
     # Community/fan-made skins, kept apart from the official list (the app shows them on a Custom tab).
     # See data/custom_skins.json. Each one replaces the hero's default slot, like a dumped skin.
@@ -377,11 +382,12 @@ def main():
     now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat()
     clean_images(heroes); clean_images(lists)
     cat = {"schema": 1, "generated": now, "heroes": heroes, "lists": lists, "packages": packages}
-    out = ROOT / "dist" / "catalog.json.gz"; out.parent.mkdir(exist_ok=True)
+    out = ROOT / "dist" / catalog_name; out.parent.mkdir(exist_ok=True)
     out.write_bytes(gzip.compress(json.dumps(cat, ensure_ascii=False, separators=(",", ":")).encode(), 9, mtime=0))
     sel = {p["blob"]: {"url": u, "size": p["size"]} for u, p in packages.items()}
+    sel.update({x["sha"]: {"url": x["url"], "size": x["size"]} for x in used_dumps})
     n_primary = len(sel)
-    save(DATA / "selection.json", sel, indent=0)
+    save(DATA / ("selection-v2.json" if v2 else "selection.json"), sel, indent=0)
 
     total = sum(v["size"] for v in sel.values())
     L = ["# Curation report", "", f"Generated {now} by `tools/curate.py`.", "",
@@ -397,8 +403,8 @@ def main():
     flagged = [(u, p) for u, p in packages.items() if p["notes"] and p["health"] != "old"]
     L += ["", "## Kept with warnings", "", "| Package | Warning |", "|---|---|"]
     L += [f"| {'/'.join(urllib.parse.unquote(u).split('/')[3:5] + [u.rsplit('/', 1)[-1]])} | {'; '.join(p['notes'])} |" for u, p in flagged]
-    (ROOT / "REPORT.md").write_text("\n".join(L) + "\n", encoding="utf-8")
+    (ROOT / ("REPORT-v2.md" if v2 else "REPORT.md")).write_text("\n".join(L) + "\n", encoding="utf-8")
     print("\n".join(L[6:10])); print(len(flagged), "kept with warnings;", out.stat().st_size // 1024, "KB catalog; newly", len(newly))
 
 if __name__ == "__main__":
-    main()
+    main(v2="--v2" in sys.argv[1:])

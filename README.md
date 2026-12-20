@@ -1,8 +1,10 @@
-# Bang Bang
+# Bang Bang skins
 
-The Bang Bang app and the skin list it reads. Download the APK from [Releases](../../releases/latest) and install it: no account, token or login.
+The skins and the skin list the Bang Bang app reads. The app and its APKs are in [bang-bang-app](https://github.com/Hehe1111111/bang-bang-app/releases).
 
-- `dist/catalog.json.gz`: the list the app reads. It holds links, not skin files. Every link points at a public source repo, is pinned to a commit and carries a checksum. `alt` lists up to 2 other repos with the identical file.
+- Releases `skins-1`, `skins-2`, `skins-3`: skins built from the current game files. `dumps` holds the older builds for app 1.0.2 and older.
+- `dist/catalog-v2.json.gz`: the list app 1.0.3 and newer reads.
+- `dist/catalog.json.gz`: the list for app 1.0.2 and older. It holds links, not skin files. Every link points at a public source repo, is pinned to a commit and carries a checksum. `alt` lists up to 2 other repos with the identical file.
 - `REPORT.md`: what was selected, upgraded, removed or flagged, and why.
 - `data/`: source index and the latest source check (`data/monitor.md`).
 

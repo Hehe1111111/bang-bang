@@ -1,4 +1,4 @@
-import gzip, io, json, sys, unittest, zipfile
+import gzip, io, json, os, sys, unittest, zipfile
 from pathlib import Path
 from unittest import mock
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
@@ -51,7 +51,8 @@ class Tools(unittest.TestCase):
         self.assertGreater(curate.judge(pkg(FULL), "skin", {"aamon"}, {"nana"})[0], 0)
 
     def test_catalog_is_consistent(self):
-        cat = json.loads(gzip.decompress((common.ROOT / "dist/catalog.json.gz").read_bytes()))
+        catalog = os.environ.get("BANG_BANG_TEST_CATALOG", "catalog.json.gz")
+        cat = json.loads(gzip.decompress((common.ROOT / "dist" / catalog).read_bytes()))
         links = [d["sc"] for h in cat["heroes"] for d in h.get("defaultSkins") or [] if d["sc"]]
         links += [s["sc"] for h in cat["heroes"] for g in h.get("skinToSkin") or [] for s in g]
         links += [c["sc"] for l in cat["lists"].values() for c in l if c.get("sc")]
@@ -60,7 +61,8 @@ class Tools(unittest.TestCase):
         for l in links:
             p = cat["packages"][l]
             self.assertRegex(p["blob"], "^[0-9a-f]{40}$"); self.assertNotEqual(p["health"], "missing")
-            self.assertRegex(l, r"^(https://raw\.githubusercontent\.com/[^/]+/[^/]+/[0-9a-f]{40}/|https://github\.com/Hehe1111111/bang-bang/releases/download/dumps/)")
+            tags = r"skins-[123]|dumps" if catalog == "catalog-v2.json.gz" else "dumps"
+            self.assertRegex(l, rf"^(https://raw\.githubusercontent\.com/[^/]+/[^/]+/[0-9a-f]{{40}}/|https://github\.com/Hehe1111111/bang-bang/releases/download/(?:{tags})/)")
         self.assertNotIn("luminadata", json.dumps(cat))
 
 

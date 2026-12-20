@@ -437,7 +437,7 @@
         "id": 1
       },
       {
-        "name": "Oni kabuto",
+        "name": "Oni Kabuto",
         "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/aldous-oni-kabuto.jpg",
         "type": "Annual Starlight Skin",
         "id": 12
@@ -653,7 +653,7 @@
         "id": 3
       },
       {
-        "name": "Wizardy Teacher",
+        "name": "Wizardry Teacher",
         "image": "https://liquipedia.net/commons/images/thumb/3/3e/Alice_Wizardy_Teacher_Skin.jpg/475px-Alice_Wizardy_Teacher_Skin.jpg",
         "type": "Epic Skin",
         "id": 4
@@ -665,7 +665,7 @@
         "id": 5
       },
       {
-        "name": "Steam Glidere",
+        "name": "Steam Glider",
         "image": "https://liquipedia.net/commons/images/thumb/1/19/Alice_Steam_Glidere_Skin.jpg/475px-Alice_Steam_Glidere_Skin.jpg",
         "type": "Starlight Skin",
         "id": 6
@@ -840,7 +840,7 @@
         "id": 1
       },
       {
-        "name": "Edict of Sand",
+        "name": "Edict of the Sands",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5b/Alpha_%28Edict_of_the_Sands%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Epic Skin",
         "id": 2
@@ -892,6 +892,12 @@
         "image": "https://liquipedia.net/commons/images/thumb/b/b9/Alpha_Revenant_of_Roses_Skin.jpg/475px-Alpha_Revenant_of_Roses_Skin.jpg",
         "type": "Legend Skin",
         "id": 10
+      },
+      {
+        "name": "Nazar Sentinel",
+        "image": "https://raw.githubusercontent.com/Hehe1111111/bang-bang/main/data/cards/warrior_10.jpg",
+        "type": "Default Skin",
+        "id": 11
       }
     ],
     "skinToSkin": [
@@ -1116,7 +1122,7 @@
         "id": 9
       },
       {
-        "name": "Obi-wan Kenobi",
+        "name": "Obi-Wan Kenobi",
         "image": "https://liquipedia.net/commons/images/thumb/c/cf/Alucard_Obi-wan_Kenobi_Skin.jpg/475px-Alucard_Obi-wan_Kenobi_Skin.jpg",
         "type": "Star Wars Skin",
         "id": 10
@@ -1254,7 +1260,7 @@
         "id": 1
       },
       {
-        "name": "Dove&Love",
+        "name": "Dove & Love",
         "image": "https://liquipedia.net/commons/images/thumb/7/79/Angela_Dove%26Love_Skin.jpg/475px-Angela_Dove%26Love_Skin.jpg",
         "type": "Basic Skin",
         "id": 2
@@ -2326,7 +2332,7 @@
         "id": 7
       },
       {
-        "name": "Badang Steel Arm",
+        "name": "Steel Arms",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/39/Badang_Steel_Arms.png/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 8
@@ -2659,7 +2665,7 @@
         "id": 1
       },
       {
-        "name": "Mr. Crabs",
+        "name": "Mr. Krabs",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/6a/Bane_%28Mr._Krabs%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "SpongeBob Skin",
         "id": 8
@@ -2695,7 +2701,7 @@
         "id": 6
       },
       {
-        "name": "Lord Scalding Seas",
+        "name": "Lord of Scalding Seas",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/ff/Bane_Lord_of_Scalding_Seas.png/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 7
@@ -3563,6 +3569,12 @@
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a6/Benedetta_%28Vessel_of_Pride%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 9
+      },
+      {
+        "name": "Street Thrasher",
+        "image": "https://raw.githubusercontent.com/Hehe1111111/bang-bang/main/data/cards/beilanita_02.jpg",
+        "type": "Default Skin",
+        "id": 10
       }
     ],
     "defaultSkins": [
@@ -3718,7 +3730,7 @@
         "id": 7
       },
       {
-        "name": "Neobeast",
+        "name": "Neobeast Brody",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/83/Brody_%28Neobeast_Brody%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 8
@@ -3917,7 +3929,7 @@
         "id": 8
       },
       {
-        "name": "Neymar Jr.",
+        "name": "Neymar Jr",
         "image": "https://liquipedia.net/commons/images/thumb/c/c0/Bruno_Neymar_Jr._Skin.jpg/475px-Bruno_Neymar_Jr._Skin.jpg",
         "type": "Neymar Jr Skin",
         "id": 9
@@ -4255,10 +4267,16 @@
         "id": 7
       },
       {
-        "name": "Vessels of Gluttony",
+        "name": "Vessel of Gluttony",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/21/Cecilion_%28Vessel_of_Gluttony%29.png/revision/latest/scale-to-width-down/1000",
         "type": "Collector Skin",
         "id": 8
+      },
+      {
+        "name": "Plumed Sage",
+        "image": "https://raw.githubusercontent.com/Hehe1111111/bang-bang/main/data/cards/couplemage_09.jpg",
+        "type": "Default Skin",
+        "id": 9
       }
     ],
     "skinToSkin": [
@@ -4846,13 +4864,13 @@
         "id": 9
       },
       {
-        "name": "Dragon Siryu",
+        "name": "Dragon Shiryu",
         "image": "https://liquipedia.net/commons/images/thumb/6/62/Chou_Dragon_Siryu_Skin.jpg/475px-Chou_Dragon_Siryu_Skin.jpg",
         "type": "Saint Seiya Skin",
         "id": 10
       },
       {
-        "name": "Libra Siryu",
+        "name": "Libra Shiryu",
         "image": "https://liquipedia.net/commons/images/thumb/f/f8/Chou_Libra_Siryu_Skin.jpg/475px-Chou_Libra_Siryu_Skin.jpg",
         "type": "Saint Seiya Skin",
         "id": 11
@@ -5073,6 +5091,12 @@
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/df/Cici_%28Circus_Glamour%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "New Skin",
         "id": 6
+      },
+      {
+        "name": "P.ACE Cici",
+        "image": "https://raw.githubusercontent.com/Hehe1111111/bang-bang/main/data/cards/cici_03.jpg",
+        "type": "Default Skin",
+        "id": 7
       }
     ],
     "skinToSkin": [
@@ -5712,7 +5736,7 @@
         "id": 9
       },
       {
-        "name": "Sponge Bob",
+        "name": "SpongeBob",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/2b/Cyclops_SpongeBob.png/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 10
@@ -5932,6 +5956,28 @@
   },
   {
     "heroInfo": {
+      "id": 134,
+      "name": "Dori"
+    },
+    "skins": [
+      {
+        "name": "Shepherd of Smiles",
+        "image": "",
+        "type": "Default Skin",
+        "id": 1
+      },
+      {
+        "name": "Seabreeze Whimsy",
+        "image": "https://raw.githubusercontent.com/Hehe1111111/bang-bang/main/data/cards/dori_01.jpg",
+        "type": "Default Skin",
+        "id": 2
+      }
+    ],
+    "defaultSkins": [],
+    "skinToSkin": []
+  },
+  {
+    "heroInfo": {
       "id": 33,
       "name": "Dyrroth",
       "portraitIcon": "https://raw.githubusercontent.com/RyuDevGFX/version2/main/Version_3.13/IMG/hero_icons/Dyrroth.png",
@@ -6002,7 +6048,7 @@
         "id": 8
       },
       {
-        "name": "Guile",
+        "name": "Guile (Outfit 2)",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/ad/Dyrroth_%28Guile%29.png/revision/latest/scale-to-width-down/1000",
         "type": "Street Fighter Skin (Outfit 2 Unfinished)",
         "id": 9
@@ -6782,6 +6828,24 @@
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/9c/Eudora_Midnight%27s_Allure.png/revision/latest/scale-to-width-down/1000",
         "type": "New Skin",
         "id": 9
+      },
+      {
+        "name": "Lightning Magister",
+        "image": "https://raw.githubusercontent.com/Hehe1111111/bang-bang/main/data/cards/eudora_01.jpg",
+        "type": "Default Skin",
+        "id": 10
+      },
+      {
+        "name": "Dragon of Azure Water",
+        "image": "https://raw.githubusercontent.com/Hehe1111111/bang-bang/main/data/cards/eudora_08.jpg",
+        "type": "Default Skin",
+        "id": 11
+      },
+      {
+        "name": "Lightning's Advent",
+        "image": "https://raw.githubusercontent.com/Hehe1111111/bang-bang/main/data/cards/eudora_10.jpg",
+        "type": "Default Skin",
+        "id": 12
       }
     ],
     "skinToSkin": [
@@ -7013,7 +7077,7 @@
         "id": 12
       },
       {
-        "name": "P.ACE",
+        "name": "P.ACE Fanny",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/18/Fanny_%28P.ACE_Fanny%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "ACE Skin",
         "id": 13
@@ -7550,7 +7614,7 @@
         "id": 13
       },
       {
-        "name": "Captain Lost",
+        "name": "Captain of the Lost",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/15/Franco_Captain_of_the_Lost.png/revision/latest/scale-to-width-down/1000",
         "type": "Special Skin",
         "id": 2
@@ -7779,7 +7843,7 @@
         "id": 4
       },
       {
-        "name": "Sparkle Fredrinn",
+        "name": "SPARKLE Fredrinn",
         "image": "https://liquipedia.net/commons/images/thumb/f/f1/Fredrinn_Sparkle_Fredrinn_Skin.jpg/475px-Fredrinn_Sparkle_Fredrinn_Skin.jpg",
         "type": "Sparkle Skin",
         "id": 5
@@ -8010,7 +8074,7 @@
         "id": 9
       },
       {
-        "name": "Galatic Vanquisher",
+        "name": "Galactic Vanquisher",
         "image": "https://liquipedia.net/commons/images/thumb/5/58/Freya_Galatic_Vanquisher.png/475px-Freya_Galatic_Vanquisher.png",
         "type": "Legend Skin",
         "id": 10
@@ -8193,6 +8257,12 @@
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/56/Gatotkaca_%28Nutcracker_Duke%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Painted Skin",
         "id": 8
+      },
+      {
+        "name": "Solar Spark",
+        "image": "https://raw.githubusercontent.com/Hehe1111111/bang-bang/main/data/cards/gatot_08.jpg",
+        "type": "Default Skin",
+        "id": 9
       }
     ],
     "skinToSkin": [
@@ -8692,7 +8762,7 @@
         "id": 12
       },
       {
-        "name": "Thunder Ascendants",
+        "name": "Thunder Ascendant",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/7d/Granger_%28Thunder_Ascendant%29.png/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 13
@@ -8909,7 +8979,7 @@
         "id": 1
       },
       {
-        "name": "Colosus of Light",
+        "name": "Colossus of Light",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/21/Grock_%28Colossus_of_Light%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Finals MVP Skin",
         "id": 9
@@ -9337,7 +9407,7 @@
         "id": 1
       },
       {
-        "name": "Minato Kamikaze",
+        "name": "Minato Namikaze",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/76/Gusion_%28Minato_Namikaze%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Naruto Skin",
         "id": 2
@@ -9843,7 +9913,7 @@
         "id": 3
       },
       {
-        "name": "Insidous Tutor",
+        "name": "Insidious Tutor",
         "image": "https://liquipedia.net/commons/images/thumb/5/59/Hanzo_Insidous_Tutor_Skin.jpg/475px-Hanzo_Insidous_Tutor_Skin.jpg",
         "type": "Special Skin",
         "id": 4
@@ -10016,7 +10086,7 @@
         "id": 8
       },
       {
-        "name": "Kilua",
+        "name": "Killua",
         "image": "https://liquipedia.net/commons/images/thumb/0/05/Harith_Kilua_Skin.jpg/475px-Harith_Kilua_Skin.jpg",
         "type": "Hunter Skin",
         "id": 9
@@ -10247,7 +10317,7 @@
         "id": 5
       },
       {
-        "name": "V E.N.O.M. Octopus",
+        "name": "V.E.N.O.M. Octopus",
         "image": "https://liquipedia.net/commons/images/thumb/3/38/Harley_V_E.N.O.M._Octopus_Skin.jpg/475px-Harley_V_E.N.O.M._Octopus_Skin.jpg",
         "type": "Epic Skin",
         "id": 6
@@ -10418,7 +10488,7 @@
         "id": 1
       },
       {
-        "name": "Kitsune Shadow",
+        "name": "Kitsune's Shadow",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d6/Hayabusa_%28Kitsune%27s_Shadow%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Starlight Skin",
         "id": 12
@@ -10472,7 +10542,7 @@
         "id": 9
       },
       {
-        "name": "Exorcist",
+        "name": "Exorcist Hayabusa",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d1/Hayabusa_%28Exorcist_Hayabusa%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Exorcist Skin",
         "id": 10
@@ -10838,6 +10908,47 @@
         "sc": "https://github.com/SourceBMT95/NEWTANK/raw/main/HILDA%20SPECIAL.zip"
       }
     ]
+  },
+  {
+    "heroInfo": {
+      "id": 133,
+      "name": "Hirara",
+      "portraitIcon": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_16_1235_1/100_71224844b111f09367df00e4f9b97753.png",
+      "price": "",
+      "lane": "",
+      "role": "",
+      "specialty": "ChaseFinisher",
+      "quote": "",
+      "releaseDate": "",
+      "baseStats": {
+        "hp": "",
+        "mana": "",
+        "physicalAttack": "",
+        "physicalDefense": "",
+        "movementSpeed": ""
+      }
+    },
+    "skill": {
+      "skillCount": 0,
+      "skillType": [],
+      "skillInfo": []
+    },
+    "skins": [
+      {
+        "name": "Fallen Scarlet",
+        "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/0e/Hirara_%28Fallen_Scarlet%29.jpg/revision/latest/scale-to-width-down/1000",
+        "type": "Default Skin",
+        "id": 1
+      },
+      {
+        "name": "Gilded Embers",
+        "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/15/Hirara_%28Gilded_Embers%29.jpg/revision/latest/scale-to-width-down/1000",
+        "type": "New Skin",
+        "id": 2
+      }
+    ],
+    "skinToSkin": [],
+    "defaultSkins": []
   },
   {
     "heroInfo": {
@@ -11241,7 +11352,7 @@
         "id": 3
       },
       {
-        "name": "Invoker Command",
+        "name": "Invoker's Command",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/00/Ixia_%28Invoker%27s_Command%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 4
@@ -11410,7 +11521,7 @@
         "id": 8
       },
       {
-        "name": "Victory Leader",
+        "name": "Victory Loader",
         "image": "https://liquipedia.net/commons/images/thumb/5/58/Jawhead_S33_Skin.jpg/475px-Jawhead_S33_Skin.jpg",
         "type": "Seasonal Skin",
         "id": 9
@@ -11804,7 +11915,7 @@
         "id": 4
       },
       {
-        "name": "Onic PH",
+        "name": "ONIC PH",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/36/Joy_%28Onic_PH%29.jpg.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 5
@@ -11976,7 +12087,7 @@
         "id": 4
       },
       {
-        "name": "Kurupika",
+        "name": "Kurapika",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/4d/Julian_%28Kurapika%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Hunter Skin",
         "id": 5
@@ -12352,7 +12463,7 @@
         "id": 8
       },
       {
-        "name": "Beyond The Clouds Kagura",
+        "name": "Beyond the Clouds Kagura",
         "image": "https://liquipedia.net/commons/images/thumb/4/41/Kagura_Beyond_the_Clouds_Kagura_Skin.jpg/475px-Kagura_Beyond_the_Clouds_Kagura_Skin.jpg",
         "type": "Beyond The Clouds Skin",
         "id": 9
@@ -13060,7 +13171,7 @@
         "id": 6
       },
       {
-        "name": "Gill-Girl",
+        "name": "Gill-girl",
         "image": "https://liquipedia.net/commons/images/thumb/c/cf/Karrie_Gill-Girl_Skin.jpg/475px-Karrie_Gill-Girl_Skin.jpg",
         "type": "Epic Skin",
         "id": 7
@@ -13084,7 +13195,7 @@
         "id": 10
       },
       {
-        "name": "Breath of Nakara",
+        "name": "Breath of Naraka",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/85/Karrie_%28Breath_of_Naraka%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 11
@@ -13420,7 +13531,7 @@
         "id": 7
       },
       {
-        "name": "Curse Scroll",
+        "name": "Cursed Scroll",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/6a/Khufra_%28Cursed_Scroll%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 8
@@ -13652,7 +13763,7 @@
         "id": 6
       },
       {
-        "name": "FO Jet Trooper",
+        "name": "First Order Jet Trooper",
         "image": "https://liquipedia.net/commons/images/thumb/7/79/Kimmy_FO_Jet_Trooper_Skin.jpg/475px-Kimmy_FO_Jet_Trooper_Skin.jpg",
         "type": "Star Wars Skin",
         "id": 7
@@ -14248,7 +14359,7 @@
         "id": 4
       },
       {
-        "name": "Blue Spectre",
+        "name": "Blue Specter",
         "image": "https://liquipedia.net/commons/images/thumb/4/4f/Layla_Blue_Spectre_Skin.jpg/475px-Layla_Blue_Spectre_Skin.jpg",
         "type": "Basic Skin",
         "id": 5
@@ -14935,7 +15046,7 @@
         "id": 9
       },
       {
-        "name": "Neobeast",
+        "name": "Neobeast Ling",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/22/Ling_%28Neobeast_Ling%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 10
@@ -15604,7 +15715,7 @@
         "id": 1
       },
       {
-        "name": "Ying-yang Mage",
+        "name": "Yin-yang Mage",
         "image": "https://liquipedia.net/commons/images/thumb/d/d2/Luo_Yi_Ying-yang_Mage_Skin.jpg/475px-Luo_Yi_Ying-yang_Mage_Skin.jpg",
         "type": "Basic Skin",
         "id": 2
@@ -17682,7 +17793,7 @@
         "id": 9
       },
       {
-        "name": "Mistbender",
+        "name": "Mistbender Nana",
         "image": "https://liquipedia.net/commons/images/thumb/1/16/Nana_Mistbender_Nana_Skin.jpg/475px-Nana_Mistbender_Nana_Skin.jpg",
         "type": "Mistbenders Skin",
         "id": 10
@@ -17933,7 +18044,7 @@
         "id": 8
       },
       {
-        "name": "Natalia Soul Huntress",
+        "name": "Soul Huntress",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/bb/Natalia_%28Soul_Huntress%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 9
@@ -18416,6 +18527,12 @@
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/4a/Novaria_%28Aqua_Glaze%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "New Skin",
         "id": 7
+      },
+      {
+        "name": "Void Star",
+        "image": "https://raw.githubusercontent.com/Hehe1111111/bang-bang/main/data/cards/jufa_01.jpg",
+        "type": "Default Skin",
+        "id": 8
       }
     ],
     "skinToSkin": [
@@ -18927,16 +19044,22 @@
         "id": 8
       },
       {
-        "name": "Fist of Light",
+        "name": "Fists of Light",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/55/Paquito_%28Fist_of_Light%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 9
       },
       {
-        "name": "Demon Tech Striker",
+        "name": "Demontech Striker",
         "image": "https://via.placeholder.com/475x270.png?text=New+Skin",
         "type": "Updated Skin",
         "id": 10
+      },
+      {
+        "name": "Golden Fist",
+        "image": "https://raw.githubusercontent.com/Hehe1111111/bang-bang/main/data/cards/pakuite_04.jpg",
+        "type": "Default Skin",
+        "id": 13
       }
     ],
     "skinToSkin": [
@@ -19096,7 +19219,7 @@
         "id": 1
       },
       {
-        "name": "Seasworn",
+        "name": "Seasworn Oracle",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/cb/Pharsa_%28Seasworn_Seeker%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "All Star Skin",
         "id": 2
@@ -19156,7 +19279,7 @@
         "id": 11
       },
       {
-        "name": "Neobeast",
+        "name": "Neobeast Pharsa",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c1/Pharsa_%28Neobeast_Pharsa%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 12
@@ -19492,7 +19615,7 @@
         "id": 3
       },
       {
-        "name": "Soundwave and Ravage",
+        "name": "Soundwave & Ravage",
         "image": "https://liquipedia.net/commons/images/thumb/b/b0/Popol_and_Kupa_Soundwave_and_Ravage_Skin.jpg/475px-Popol_and_Kupa_Soundwave_and_Ravage_Skin.jpg",
         "type": "Transformers Skin",
         "id": 4
@@ -19851,7 +19974,7 @@
         "id": 2
       },
       {
-        "name": "Dr. Beast",
+        "name": "Dr Beast",
         "image": "https://liquipedia.net/commons/images/thumb/d/dc/Roger_Dr._Beast_Skin.jpg/475px-Roger_Dr._Beast_Skin.jpg",
         "type": "Epic Skin",
         "id": 3
@@ -19863,7 +19986,7 @@
         "id": 4
       },
       {
-        "name": "Phantom Pirate",
+        "name": "Phantom Hunter",
         "image": "https://liquipedia.net/commons/images/thumb/a/a4/Roger_Phantom_Pirate_Skin.jpg/475px-Roger_Phantom_Pirate_Skin.jpg",
         "type": "Epic Skin",
         "id": 5
@@ -19893,7 +20016,7 @@
         "id": 9
       },
       {
-        "name": "Invoker Restraint",
+        "name": "Invoker's Restraint",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e0/Roger_%28Invoker%27s_Restraint%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 10
@@ -20072,7 +20195,7 @@
         "id": 6
       },
       {
-        "name": "Mecha Maiden Skin",
+        "name": "Mecha Maiden",
         "image": "https://liquipedia.net/commons/images/thumb/7/7a/Ruby_Mecha_Maiden_Skin.jpg/475px-Ruby_Mecha_Maiden_Skin.jpg",
         "type": "The Aspirants Skin",
         "id": 7
@@ -20425,7 +20548,7 @@
         "id": 1
       },
       {
-        "name": "Silverbolt",
+        "name": "Silverbolt Raiko",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/0d/Selena_%28Silverbolt_Raiko%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "The Aspirants Skin",
         "id": 12
@@ -20485,7 +20608,7 @@
         "id": 10
       },
       {
-        "name": "Curse of Cinders",
+        "name": "Curse of Cinder",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/03/Selena_%28Curse_of_Cinder%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 11
@@ -20925,7 +21048,7 @@
         "id": 1
       },
       {
-        "name": "Sun Celestial Rebel",
+        "name": "Celestial Rebel",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f5/Sun_%28Celestial_Rebel%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Collector Skin",
         "id": 10
@@ -21257,13 +21380,13 @@
         "id": 5
       },
       {
-        "name": "Flames of Judgement",
+        "name": "Flames of Judgment",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8f/Terizla_%28Flames_of_Judgement%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 6
       },
       {
-        "name": "Soul Blight Tyrant",
+        "name": "Soulblight Tyrant",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/72/Terizla_%28Soulblight_Tyrant%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 7
@@ -21460,7 +21583,7 @@
         "id": 6
       },
       {
-        "name": "Annihilator",
+        "name": "The Annihilator",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/3d/Thamuz_%28The_Annihilator%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 7
@@ -22286,7 +22409,7 @@
         "id": 5
       },
       {
-        "name": "Dark nexus",
+        "name": "Dark Nexus",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/67/Valentina_%28Dark_Nexus%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 6
@@ -22714,13 +22837,13 @@
         "id": 5
       },
       {
-        "name": "The Sum Empress",
+        "name": "The Sun Empress",
         "image": "https://liquipedia.net/commons/images/thumb/1/1a/Vexana_The_Sum_Empress_Skin.jpg/475px-Vexana_The_Sum_Empress_Skin.jpg",
         "type": "Collector Skin",
         "id": 6
       },
       {
-        "name": "Twisted Fairytale Zenith",
+        "name": "Twisted Fairytale",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/92/Vexana_%28Twisted_Fairytale%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 7
@@ -22732,7 +22855,7 @@
         "id": 8
       },
       {
-        "name": "Eternal Vow",
+        "name": "Eternal Vows",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/24/Vexana_Eternal_Vow.png/revision/latest/scale-to-width-down/1000",
         "type": "New Skin",
         "id": 9
@@ -23114,13 +23237,13 @@
         "id": 6
       },
       {
-        "name": "Pecados",
+        "name": "Pecados Rioter",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/93/X.Borg_%28Pecados_Rioter%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 7
       },
       {
-        "name": "Invokers Frame",
+        "name": "Invoker's Flame",
         "image": "https://liquipedia.net/commons/images/thumb/a/ad/X.Borg_Bumblebee_Skin.jpg/475px-X.Borg_Bumblebee_Skin.jpg",
         "type": "Updated Skin",
         "id": 8
@@ -23277,7 +23400,7 @@
         "id": 5
       },
       {
-        "name": "Sun born Monarch",
+        "name": "Sunborn Monarch",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/ae/Xavier_%28Sunborn_Monarch%29.png/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 6
@@ -24596,46 +24719,5 @@
         "sc": "https://github.com/Hiro161123/Fighter/raw/main/ZILONG%20LUNARFEST.zip"
       }
     ]
-  },
-  {
-    "heroInfo": {
-      "id": 133,
-      "name": "Hirara",
-      "portraitIcon": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_16_1235_1/100_71224844b111f09367df00e4f9b97753.png",
-      "price": "",
-      "lane": "",
-      "role": "",
-      "specialty": "ChaseFinisher",
-      "quote": "",
-      "releaseDate": "",
-      "baseStats": {
-        "hp": "",
-        "mana": "",
-        "physicalAttack": "",
-        "physicalDefense": "",
-        "movementSpeed": ""
-      }
-    },
-    "skill": {
-      "skillCount": 0,
-      "skillType": [],
-      "skillInfo": []
-    },
-    "skins": [
-      {
-        "name": "Fallen Scarlet",
-        "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/0e/Hirara_%28Fallen_Scarlet%29.jpg/revision/latest/scale-to-width-down/1000",
-        "type": "Default Skin",
-        "id": 1
-      },
-      {
-        "name": "Gilded Embers",
-        "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/15/Hirara_%28Gilded_Embers%29.jpg/revision/latest/scale-to-width-down/1000",
-        "type": "New Skin",
-        "id": 2
-      }
-    ],
-    "skinToSkin": [],
-    "defaultSkins": []
   }
 ]
