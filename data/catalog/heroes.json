@@ -5962,7 +5962,7 @@
     "skins": [
       {
         "name": "Shepherd of Smiles",
-        "image": "",
+        "image": "https://raw.githubusercontent.com/Hehe1111111/bang-bang/main/data/cards/dori_00.jpg",
         "type": "Default Skin",
         "id": 1
       },

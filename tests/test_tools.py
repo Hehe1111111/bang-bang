@@ -61,7 +61,7 @@ class Tools(unittest.TestCase):
         for l in links:
             p = cat["packages"][l]
             self.assertRegex(p["blob"], "^[0-9a-f]{40}$"); self.assertNotEqual(p["health"], "missing")
-            tags = r"skins-[123]|dumps" if catalog == "catalog-v2.json.gz" else "dumps"
+            tags = r"skins-[1-6]|dumps" if catalog == "catalog-v2.json.gz" else "dumps"
             self.assertRegex(l, rf"^(https://raw\.githubusercontent\.com/[^/]+/[^/]+/[0-9a-f]{{40}}/|https://github\.com/Hehe1111111/bang-bang/releases/download/(?:{tags})/)")
         self.assertNotIn("luminadata", json.dumps(cat))
 

@@ -1,10 +1,10 @@
 # Curation report
 
-Generated 2026-12-20T19:44:43+00:00 by `tools/curate.py`.
+Generated 2026-12-21T14:54:53+00:00 by `tools/curate.py`.
 
 Scores come from archive contents and dates. They are not in-game tests.
 
-- Selected packages: **1445** unique files, 8.5 GB, 36 with a second source
+- Selected packages: **1445** unique files, 8.9 GB, 36 with a second source
 - Complete 1298, partial 3, older build 144
 - Skins filled from new sources: **217**; upgraded: **70**; still without a package: 58
 - Entries removed as broken or wrong: 5
