@@ -1,12 +1,12 @@
 # Curation report
 
-Generated 2026-12-16T15:19:46+00:00 by `tools/curate.py`.
+Generated 2026-12-22T09:23:15+00:00 by `tools/curate.py`.
 
 Scores come from archive contents and dates. They are not in-game tests.
 
-- Selected packages: **1390** unique files, 11.9 GB, 133 with a second source
-- Complete 1179, partial 44, older build 167
-- Skins filled from new sources: **187**; upgraded: **554**; still without a package: 165
+- Selected packages: **1391** unique files, 12.0 GB, 133 with a second source
+- Complete 1181, partial 44, older build 166
+- Skins filled from new sources: **190**; upgraded: **555**; still without a package: 114
 - Entries removed as broken or wrong: 7
 
 ## Changed packages
@@ -35,8 +35,8 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Alice / Jade Empress | upgraded | 68 → 84 | ifbal/Skins/Mage/Alice/Jade Empress.zip | name |
 | Alice / Queen of Blood | upgraded | 68 → 86 | ifbal/Skins/Backup/Alice6472.zip | content |
 | Alice / Spirit Woman | added | 0 → 67 | ifbal/Skins/Mage/Alice/Spirit Woman.zip | name |
-| Alice / Steam Glidere | upgraded | 41 → 77 | ifbal/Skins/Mage/Alice/Steam Glider.zip | content |
-| Alice / Wizardy Teacher | upgraded | 65 → 81 | tin0521/mge/alice_wizardry.zip | content |
+| Alice / Steam Glider | upgraded | 41 → 77 | ifbal/Skins/Mage/Alice/Steam Glider.zip | name |
+| Alice / Wizardry Teacher | upgraded | 65 → 100 | RyuDevGFX/version2/Version_3.12/SKIN_UPCOMING/alice-wizardry-teacher.zip | name |
 | Alpha / Blade of Enmity | upgraded | 68 → 86 | Lioxmenthol/Sc-Fighter-2024/alphaori.zip | content |
 | Alpha / Crimson Warrior | upgraded | 63 → 79 | tin0521/ff/alpha_crimsonwarrior.zip | content |
 | Alpha / General Void | upgraded | 68 → 84 | azizboy2007/ZongHubSCRIPT/ALPHA ABYSS.zip | tier |
@@ -46,9 +46,9 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Alucard / Empire Agent | added | 0 → 69 | Cyypogi/Ass2/Alucard Empire Agent.zip | name |
 | Alucard / Lightborn - Striker | upgraded | 66 → 82 | tin0521/ff/alucard_lightborn.zip | tier |
 | Alucard / Lone Hero | added | 0 → 76 | Cyypogi/Ass2/Alucard Normal.zip | content |
-| Alucard / Obi-wan Kenobi | upgraded | 78 → 94 | tin0521/ff/alucard_starwars.zip | content |
+| Alucard / Obi-Wan Kenobi | upgraded | 78 → 94 | tin0521/ff/alucard_starwars.zip | content |
 | Alucard / Obsidian Blade | upgraded | 100 → 100 | Mexi23/April_2026/alucard_def_legend.zip | fuller copy, 4 more parts |
-| Alucard / Romantic Fantasy | added | 0 → 86 | Lioxmenthol/Sc-Fighter-2024/alucardvalentine.zip | fuller copy, 41 more parts |
+| Alucard / Romantic Fantasy | added | 0 → 78 | lanz132/FIGHTER-/ALUCARD VALENTINE.zip | name |
 | Alucard / Viscount | upgraded | 51 → 94 | tin0521/ff/alucard_viscount.zip | name |
 | Angela / Avatar of Time | upgraded | 78 → 94 | tin0521/supp/angela_avatar.zip | content |
 | Angela / Bunnylove | upgraded | 68 → 86 | Lioxmenthol/Sc-Support-2024/angelaori.zip | content |
@@ -84,7 +84,7 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Balmond / Infernal Warlord | upgraded | 72 → 88 | tin0521/ff/balmond_infernalwarrior.zip | content |
 | Balmond / Power Source | added | 0 → 40 | RyuDevGFX/DefaultSkinsGFX/Fighter/Balmond Power Source.zip | name |
 | Balmond / Razor Edge | upgraded | 85 → 100 | Mexi23/Aug_2026/balmond_def_collectorT.zip | content |
-| Balmond / Savage Hunter | upgraded | 40 → 66 | tin0521/ff/balmond_savagehunter.zip | content |
+| Balmond / Savage Hunter | upgraded | 40 → 66 | tin0521/ff/balmond_ghoulsfury.zip | content |
 | Balmond / Savage Pointguard | upgraded | 40 → 66 | tin0521/ff/balmond_savagepointguard.zip | content |
 | Bane / Deep Sea Monster | upgraded | 46 → 61 | tin0521/fighter/bane_basic.zip | content |
 | Bane / Warlord | upgraded | 53 → 79 | tin0521/dec2025/bane_s11.zip | content |
@@ -110,7 +110,7 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Belerick / Tiger's Claw | upgraded | 41 → 67 | tin0521/tnk/belerick_tigersclaw.zip | content |
 | Belerick / Torch Guardian | upgraded | 53 → 79 | tin0521/tnk/belerick_torch.zip | content |
 | Benedetta / Death Oath | upgraded | 68 → 86 | Cyypogi/Ass2/Benedetta Collector.zip | fuller copy, 5 more parts |
-| Benedetta / Honor Blade | added | 0 → 79 | tin0521/assn/benedetta_honorblade.zip | content |
+| Benedetta / Honor Blade | added | 0 → 71 | WarlitoTools2024/Fighter/Benedetta Normal.zip | content |
 | Benedetta / Moonblade | upgraded | 68 → 86 | Cyypogi/Ass2/Benedetta Special.zip | tier |
 | Benedetta / Panigale V4S Rider | upgraded | 78 → 86 | Lioxmenthol/Sc-Assassin-2024/BenedettaRider.zip | fuller copy, 2 more parts |
 | Benedetta / Quantum Edge | upgraded | 86 → 86 | missnapokita/June-2024-B-C-D/benedetta mpl.zip | fuller copy, 4 more parts |
@@ -118,14 +118,15 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Benedetta / Street Blow | upgraded | 68 → 86 | Cyypogi/Ass2/Benedetta Starlight.zip | tier |
 | Brody / Lethal Fang | upgraded | 68 → 94 | tin0521/mm/brody_lethal.zip | content |
 | Brody / Nameless Stray | upgraded | 53 → 79 | tin0521/mm/brody_nameless.zip | content |
-| Brody / Neobeast | upgraded | 94 → 94 | Mexi23/March_new/brody_neobeast.zip | fuller copy, 1 more parts |
+| Brody / Neobeast Brody | upgraded | 94 → 94 | Mexi23/March_new/brody_neobeast.zip | fuller copy, 1 more parts |
 | Brody / Ore-chemist | upgraded | 68 → 86 | missnapokita/June-2024-B-C-D/brody collector.zip | tier |
 | Brody / Quantum Grip | upgraded | 73 → 94 | tin0521/mm/brody_mpl.zip | tier |
 | Brody / S.T.U.N. Brody | upgraded | 68 → 84 | tin0521/mm/brody_stun.zip | content |
 | Bruno / Best DJ | upgraded | 68 → 86 | missnapokita/June-2024-B-C-D/bruno special.zip | content |
 | Bruno / Firebolt | upgraded | 68 → 86 | missnapokita/June-2024-B-C-D/bruno hero.zip | tier |
 | Bruno / Halo Striker | upgraded | 68 → 90 | Lioxmenthol/Auto2/uploads/Bruno/1793706402862_BRUNO HALO STRIKER.zip | name |
-| Bruno / Neymar Jr. | upgraded | 68 → 90 | Lioxmenthol/Auto2/uploads/Bruno/1793706566670_BRUNO NEYMAR JR.zip | name |
+| Bruno / Neymar Jr | upgraded | 68 → 90 | Lioxmenthol/Auto2/uploads/Bruno/1793706566670_BRUNO NEYMAR JR.zip | name |
+| Bruno / Street Football | upgraded | 67 → 83 | tin0521/mm/bruno_streetfootball.zip | content |
 | Bruno / The Falcon | upgraded | 68 → 94 | azizboy2007/ZongHubSCRIPT/J8 Bruno The Falcon(Special).zip | name |
 | Bruno / The Protector | upgraded | 68 → 86 | missnapokita/June-2024-B-C-D/bruno backup.zip | fuller copy, 43 more parts |
 | Bruno / Urban Hype | upgraded | 78 → 94 | tin0521/mm/bruno_streethype.zip | content |
@@ -139,6 +140,7 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Cecilion / Phantom Count | upgraded | 68 → 84 | tin0521/mge/cecilion_phantom.zip | content |
 | Cecilion / Stargazer | upgraded | 68 → 100 | missnapokita/Hok/skin/cecilion heino.zip | content |
 | Cecilion / The Illusionist | upgraded | 58 → 79 | tin0521/mge/cecilion_theillusion.zip | content |
+| Cecilion / Wisteria Count | upgraded | 58 → 76 | Mornwish/SKIN-ANIME/CECILION/cecilion x suguru geto Jujutsu Kaisen.zip | content |
 | Chang'e / Crimson Moon | upgraded | 53 → 79 | tin0521/mge/changE_crimson.zip | content |
 | Chang'e / Floral Elfo | added | 0 → 81 | WarlitoTools2024/Mage/Chang'e Special.zip | tier |
 | Chang'e / Lunar Magic | upgraded | 68 → 86 | missnapokita/June-2024-C/change epic lunar.zip | fuller copy, 30 more parts |
@@ -150,15 +152,17 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Chip / Badlands Hiatus | added | 0 → 86 | ifbal/Skins/Support/Chip/Badlands Hiatus.zip | name |
 | Chip / Phase Technician | upgraded | 76 → 89 | Lioxmenthol/SC-ASSASIN-2025/temp/AnehGamingOfficial-90g40cwc2o6g37ocrvqgiUPDATE CHIP ORI.zip-o01s8926qg9/AnehGamingOfficial.zip | content |
 | Chou / Dragon Boy | upgraded | 63 → 89 | tin0521/ff/chou_dragonboy.zip | content |
-| Chou / Dragon Siryu | upgraded | 78 → 94 | tin0521/ff/chou_dragonshiryu.zip | content |
+| Chou / Dragon Shiryu | upgraded | 78 → 94 | tin0521/ff/chou_dragonshiryu.zip | content |
 | Chou / ECHO | upgraded | 78 → 94 | tin0521/ff/chou_echo.zip | name |
 | Chou / Furious Tiger | upgraded | 68 → 68 | E-Balagurusamy/Skins/Chou Furious Tiger.zip | fuller copy, 1 more parts |
 | Chou / Go Ballistic | added | 0 → 86 | missnapokita/Choupapi/Chou Starlight.zip | tier |
 | Chou / King of Muay Thai | upgraded | 58 → 100 | RyuDevGFX/version2/Version_3.13/WEIRD_SKIN/chou-angela-summer.zip | content |
 | Chou / Kung-Fu Boy | upgraded | 68 → 84 | lanz132/FIGHTER/1.zip | content |
+| Chou / Libra Shiryu | upgraded | 68 → 94 | azizboy2007/ZHUB-DSKTOP-SCRPT/A1 Chou LibraShiryu.zip | content |
 | Chou / S.T.U.N. Chou | upgraded | 68 → 84 | tin0521/ff/chou_stun.zip | content |
 | Chou / Starforger's Glory | added | 0 → 58 | pleaset/Skin_Folder/GusElite_New.zip | content |
 | Chou / Thunderfist | upgraded | 68 → 84 | azizboy2007/KAIZERUSDSKTOP2026/CHIBI CHOU THUNDERFIST.zip | name |
+| Cici / P.ACE Cici | added | 0 → 94 | azizboy2007/ZongHubSCRIPT/A2 Cici P.ACE Default.zip | name |
 | Claude / Bad Bro | upgraded | 68 → 86 | missnapokita/June-2024-C/claude sanrio.zip | content |
 | Claude / Christmas Carnival | upgraded | 63 → 86 | Lioxmenthol/Sc-Marksman-2024/claudechristmas.zip | content |
 | Claude / Earth's Mightiest | upgraded | 53 → 94 | tin0521/mm/claude_earth.zip | content |
@@ -198,10 +202,10 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Esmeralda / Blazing Shadow | upgraded | 76 → 94 | azizboy2007/ZongHubSCRIPT/J10 ESMERALDA BLAZING NEW.zip | content |
 | Esmeralda / Cleopatra | upgraded | 53 → 79 | tin0521/mge/esme_cleopatra.zip | content |
 | Esmeralda / Lady Thief | upgraded | 53 → 79 | tin0521/mge/esme_lady.zip | content |
-| Esmeralda / Light Envoy | upgraded | 68 → 78 | ifbal/Skins/Mage/Esmeralda/Light Envoy.zip | fuller copy, 55 more parts |
+| Esmeralda / Light Envoy | upgraded | 68 → 78 | JTOYT/Mage-file-/Esme collector.zip | fuller copy, 56 more parts |
 | Esmeralda / Poison Vine | upgraded | 63 → 89 | tin0521/mge/esme_poison.zip | content |
-| Esmeralda / Ruddy Dusk | added | 0 → 56 | tin0521/tank/esme_basic.zip | content |
-| Esmeralda / The Foreseer | upgraded | 68 → 84 | tin0521/mge/esme_dawning.zip | content |
+| Esmeralda / Ruddy Dusk | added | 0 → 56 | Lioxmenthol/Sc-Mage-2024/EsmeraldaRuddyDusk.zip | content |
+| Esmeralda / The Foreseer | upgraded | 68 → 78 | HexagonJ/mage/Esmeralda default to hero.zip | fuller copy, 44 more parts |
 | Estes / Blacklist International | upgraded | 63 → 86 | missnapokita/June-2024-E-F/estes champion.zip | tier |
 | Estes / Crow Bishop | upgraded | 48 → 86 | Mexi23/new-skins/estes_special.zip | tier |
 | Estes / Galaxy Dominator | upgraded | 65 → 86 | missnapokita/June-2024-E-F/estes epic.zip | content |
@@ -212,7 +216,6 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Eudora / Cosmic Voyage | upgraded | 53 → 94 | tin0521/mge/eudora_cosmic.zip | content |
 | Eudora / Countess Scarlet | upgraded | 53 → 79 | tin0521/mge/eudora_s16.zip | content |
 | Eudora / Vivo Selfie Goddess | upgraded | 53 → 84 | tin0521/mge/eudora_vivo.zip | content |
-| Fanny / Blade Dancer | upgraded | 76 → 86 | ifbal/Skins/Backup/Fanny3258.zip | fuller copy, 20 more parts |
 | Fanny / Blade of Kibou | upgraded | 68 → 86 | Lioxmenthol/SC-ASSASIN-2025/UPDATE FANNY ASPIRANT 12FEB.zip | content |
 | Fanny / Campus Youth | upgraded | 38 → 63 | BANGMAMET1995/Update_22/FANNY ELITE.zip | content |
 | Fanny / Christmas Carnival | upgraded | 58 → 86 | missnapokita/June-2024-E-F/fanny xmas.zip | content |
@@ -227,7 +230,7 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Faramis / Royal Magus | upgraded | 58 → 86 | WarlitoTools2024/Support/Faramis Elite.zip | tier |
 | Faramis / Summer Sparks | upgraded | 68 → 86 | missnapokita/June-2024-E-F/faramis summer.zip | tier |
 | Floryn / Fluffy Dream | upgraded | 68 → 86 | Lioxmenthol/Sc-Support-2024/florynsanrio.zip | content |
-| Floryn / Paw Power | added | 0 → 80 | Mexi23/others_2026/floryn_elite.zip | tier |
+| Floryn / Paw Power | added | 0 → 84 | tin0521/supp/floryn_pawpower.zip | content |
 | Floryn / Springtide | upgraded | 53 → 79 | tin0521/supp/floryn_springtide.zip | name |
 | Franco / Apocalypse | upgraded | 43 → 69 | tin0521/tnk/franco_apocalypse.zip | name |
 | Franco / Frozen Warrior | upgraded | 68 → 83 | Lioxmenthol/SC-ASSASIN-2025/temp/AnehGamingOfficial-9227g39ppsmsgn4z02gk4sUPDATE B FRANCO 26MEI.zip-mp6yk3zazii/AnehGamingOfficial.zip | content |
@@ -239,7 +242,7 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Fredrinn / Jewel Connoisseur | added | 0 → 86 | Whocaresml123/otherskin/fredrinn_jewel_elite.zip | content |
 | Fredrinn / Neobeast Fredrinn | upgraded | 84 → 100 | azizboy2007/KAIZERUSDSKTOP2026/Fredrinn Bernar Bear.zip | content |
 | Fredrinn / Regal Renegade | upgraded | 38 → 56 | tin0521/fighter/fredrinn_basic.zip | content |
-| Fredrinn / Sparkle Fredrinn | upgraded | 94 → 94 | tin0521/dec2025/fredrinn_sparkle.zip | fuller copy, 1 more parts |
+| Fredrinn / SPARKLE Fredrinn | upgraded | 94 → 94 | tin0521/dec2025/fredrinn_sparkle.zip | fuller copy, 1 more parts |
 | Freya / Beach Sweetheart | upgraded | 50 → 86 | missnapokita/June-2024-E-F/freya summer.zip | tier |
 | Freya / Christmas Carnival | upgraded | 66 → 82 | tin0521/ff/freya_christmas.zip | tier |
 | Freya / Dragon Hunter | added | 0 → 100 | azizboy2007/KAIZERUSDSKTOP2026/FREYA STARLIGHT.zip | tier |
@@ -265,8 +268,9 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Granger / Bardic Whisper | added | 0 → 56 | tin0521/marksman/granger_basic.zip | content |
 | Granger / Exorcist Granger | upgraded | 76 → 100 | azizboy2007/imissyou/granger exorcist white hair.zip | name |
 | Granger / Hellbringer | added | 0 → 84 | tin0521/mm/granger_create.zip | content |
-| Grock / Castle Guard | upgraded | 53 → 79 | tin0521/tnk/grock_castle.zip | content |
+| Grock / Castle Guard | upgraded | 53 → 94 | Mornwish/PAINTED-SKIN/GROCK/Painted Skin Gorok Elite.zip | fuller copy, 29 more parts |
 | Grock / V.E.N.O.M. Monitor Lizard | upgraded | 68 → 86 | missnapokita/June-2024-E-F/grock venom.zip | fuller copy, 29 more parts |
+| Grock / Wasteland Maniac | added | 0 → 94 | Mornwish/PAINTED-SKIN/GROCK/Painted Skin Gorok Elite.zip | content |
 | Guinevere / Amethyst Dance | upgraded | 58 → 86 | missnapokita/June-2024-E-F/guin special amet.zip | content |
 | Guinevere / Elegant Butterfly | added | 0 → 94 | azizboy2007/KAIZERUSDSKTOP2026/P1 GUINEVERE EPIC NEW.zip | content |
 | Guinevere / Fleur de Bleau | added | 0 → 81 | tin0521/s2ss/guinevere_basic_amethyst.zip | content |
@@ -280,9 +284,10 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Gusion / Cyber Ops | upgraded | 68 → 86 | ifbal/Skins/Assassin/Gusion/Cyber Ops.zip | name |
 | Gusion / Dangerous Liaison | upgraded | 58 → 86 | Cyypogi/Ass2/Gusion Valentines.zip | content |
 | Gusion / Desert Spider | upgraded | 86 → 86 | Whocaresml123/newskin/gusion_star_dessert.zip | fuller copy, 3 more parts |
+| Gusion / Dimension Walker | upgraded | 76 → 90 | Lioxmenthol/Auto2/uploads/Gusion/1797523928823_GS 11.11.zip | content |
 | Gusion / Hairstylist | added | 0 → 79 | tin0521/assn/gusion_hairstylist.zip | name |
 | Gusion / Holy Blade | upgraded | 68 → 86 | ifbal/Skins/Backup/Gusion4392.zip | fuller copy, 46 more parts |
-| Gusion / Moonlight Sonata | added | 0 → 61 | tin0521/assassin/gusion_basic.zip | content |
+| Gusion / Moonlight Sonata | added | 0 → 69 | tin0521/assn/gusion_moonlightsonata.zip | content |
 | Gusion / Soul Revelation | upgraded | 68 → 86 | Cyypogi/Ass2/Gusion Epic.zip | tier |
 | Gusion / V.E.N.O.M. Emperor Scorpion | upgraded | 76 → 86 | Cyypogi/Ass2/Gusion Venom.zip | fuller copy, 49 more parts |
 | Hanabi / Chic Glamour | added | 0 → 100 | azizboy2007/imissyou/Hanabi Chic glamour.zip | name |
@@ -310,11 +315,11 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Harley / Referee | added | 0 → 89 | tin0521/mge/harley_referee.zip | name |
 | Harley / Royal Magister | added | 0 → 89 | tin0521/mge/harley_royal.zip | content |
 | Harley / Starcaster | upgraded | 53 → 94 | tin0521/mge/harley_starcaster.zip | name |
-| Harley / V E.N.O.M. Octopus | upgraded | 78 → 94 | tin0521/mge/harley_venom.zip | content |
+| Harley / V.E.N.O.M. Octopus | upgraded | 78 → 94 | tin0521/mge/harley_venom.zip | content |
 | Hayabusa / Biological Weapon | upgraded | 63 → 86 | missnapokita/Updated-Skin/Hayabusa Starlight.zip | content |
 | Hayabusa / Crimson Shadow | upgraded | 76 → 86 | ifbal/Skins/Backup/Hayabusa1239.zip | fuller copy, 42 more parts |
 | Hayabusa / Experiment 21 | upgraded | 68 → 84 | tin0521/assn/hayabusa_experiment.zip | content |
-| Hayabusa / Future Enforcer | added | 0 → 79 | tin0521/assn/hayabusa_futureenforcer.zip | content |
+| Hayabusa / Future Enforcer | added | 0 → 71 | Cyypogi/Ass2/Hayabusa Elite Future Enforcer.zip | name |
 | Hayabusa / Shadow of Obscurity | upgraded | 68 → 86 | missnapokita/Updated-Skin/Hayabusa Shadow Of Security.zip | content |
 | Hayabusa / Shura | upgraded | 78 → 94 | Lioxmenthol/SC-ASSASIN-2025/UPDATE HAYA HELL SHURA 13MAR.zip | content |
 | Hayabusa / Sushi Master | upgraded | 78 → 94 | tin0521/assn/hayabusa_sushimaster.zip | content |
@@ -336,7 +341,6 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Irithel / Astral Wanderer | upgraded | 64 → 80 | tin0521/mm/irithel_astral.zip | content |
 | Irithel / Hellfire | upgraded | 54 → 80 | tin0521/mm/irithel_hellfire.zip | name |
 | Irithel / Jungle Heart | upgraded | 68 → 86 | missnapokita/June2024-H-I-J/irithel backup.zip | fuller copy, 27 more parts |
-| Irithel / Monster SP Rider | upgraded | 68 → 86 | Lioxmenthol/Sc-Marksman-2024/IritjelRider.zip | content |
 | Irithel / Nightarrow | upgraded | 53 → 86 | SENSEIID/MARKSMAN-/IRITHEL STARLIGHT NEW.zip | content |
 | Irithel / Sagittarius | upgraded | 68 → 86 | missnapokita/June2024-H-I-J/irithel zoadiac.zip | fuller copy, 1 more parts |
 | Jawhead / Candy Bear | upgraded | 63 → 89 | tin0521/ff/jawhead_candybear.zip | content |
@@ -352,7 +356,7 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Johnson / Starblazer | upgraded | 68 → 84 | tin0521/tnk/johnson_starblazer.zip | name |
 | Johnson / Wreck King | upgraded | 76 → 94 | tin0521/tnk/johnson_wreckking.zip | content |
 | Joy / Exostar Scout | added | 0 → 86 | Cyypogi/Script/Joy New.zip | tier |
-| Joy / Feline Ranger | upgraded | 38 → 64 | tin0521/assn/joy_felineranger.zip | content |
+| Joy / Feline Ranger | upgraded | 38 → 56 | tin0521/assassin/joy_basic.zip | content |
 | Joy / Royal Protector | upgraded | 78 → 94 | tin0521/assn/joy_royalprotector.zip | content |
 | Julian / Meowkin Tracker | added | 0 → 63 | Mexi23/New-jujustu-updated/Julian NEW JUJUSTU SKIN.zip | content |
 | Julian / Scarlet Raven | upgraded | 68 → 81 | Lioxmenthol/Sc-Fighter-2024/julianori.zip | content |
@@ -363,7 +367,7 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Kadita / Ocean Goddess | upgraded | 53 → 76 | Lioxmenthol/Sc-Mage-2024/KaditaGoddess.zip | content |
 | Kadita / White Robin | upgraded | 53 → 79 | tin0521/mge/kadita_white.zip | content |
 | Kagura / Cherry Witch | upgraded | 58 → 94 | azizboy2007/ZHUB-DSKTOP-SCRPT/Kagura Special.zip | tier |
-| Kagura / Flower Season | added | 0 → 68 | Mexi23/Def_Sounds/kagura_default_epicmaiden.zip | content |
+| Kagura / Flower Season | added | 0 → 76 | tin0521/s2ss/kagura_basic_dragonmaiden.zip | content |
 | Kagura / Soryu Maiden | added | 0 → 68 | ifbal/Skins/Mage/Kagura/Soryu Maiden.zip | name |
 | Kaja / Horror Whiplash | upgraded | 53 → 79 | tin0521/ff/kaja_horror.zip | content |
 | Kaja / Inferno Taskmaster | upgraded | 68 → 86 | missnapokita/June2024-K-L-M/kaja epic inferno.zip | fuller copy, 2 more parts |
@@ -380,7 +384,7 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Karina / Spider Lily | added | 0 → 71 | Cyypogi/Ass2/Karina Elite Spider Lily.zip | name |
 | Karrie / Bladed Mantis | added | 0 → 75 | WarlitoTools2024/Marksman/Karrie Elite Bladed Mantis.zip | name |
 | Karrie / Dragon Queen | upgraded | 63 → 89 | tin0521/mm/karrie_dragonqueen.zip | content |
-| Karrie / Gill-Girl | upgraded | 62 → 86 | missnapokita/June2024-K-L-M/karrie epic gill.zip | content |
+| Karrie / Gill-girl | upgraded | 62 → 86 | missnapokita/June2024-K-L-M/karrie epic gill.zip | content |
 | Karrie / Hawkwatch | upgraded | 62 → 78 | tin0521/mm/karrie_hawkwatch.zip | name |
 | Karrie / Ice Talon | upgraded | 78 → 94 | tin0521/mm/karrie_icetalon.zip | content |
 | Karrie / Jester | upgraded | 63 → 81 | ifbal/Skins/Marksman/Karrie/Jester.zip | name |
@@ -432,7 +436,7 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Leomord / Shadow Knight | upgraded | 68 → 86 | missnapokita/June2024-K-L-M/leo abyss.zip | content |
 | Leomord / Triumph - Eagle | upgraded | 53 → 79 | tin0521/ff/leomord_triumph.zip | content |
 | Lesley / Cheergunner | upgraded | 58 → 86 | missnapokita/June2024-K-L-M/lesley special.zip | tier |
-| Lesley / Dangerous Love | upgraded | 58 → 86 | missnapokita/June2024-K-L-M/lesley valine.zip | content |
+| Lesley / Dangerous Love | upgraded | 58 → 94 | Mornwish/PAINTED-SKIN/LESLEY/Lesley Valentine Painted Skin.zip | content |
 | Lesley / Deadeye Spectre | upgraded | 86 → 86 | missnapokita/June2024-K-L-M/lesley apirants.zip | fuller copy, 1 more parts |
 | Lesley / Deadly Sniper | upgraded | 68 → 86 | ifbal/Skins/Backup/Lesley9593.zip | content |
 | Lesley / Falcon Mistress | upgraded | 68 → 86 | missnapokita/June2024-K-L-M/lesley collector.zip | content |
@@ -443,9 +447,9 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Lesley / Stellaris Ghost | upgraded | 68 → 86 | missnapokita/June2024-K-L-M/lesley epic.zip | fuller copy, 12 more parts |
 | Ling / Fiery Dance | added | 0 → 61 | WarlitoTools2024/Assassin/Ling Normal.zip | content |
 | Ling / Lord Shen | upgraded | 76 → 90 | Mexi23/others_2026/ling_kungfu.zip | content |
-| Ling / Neobeast | upgraded | 94 → 94 | Mexi23/March_new/ling_neobeast.zip | fuller copy, 1 more parts |
+| Ling / Neobeast Ling | upgraded | 94 → 94 | Mexi23/March_new/ling_neobeast.zip | fuller copy, 1 more parts |
 | Lolita / Angelic Fan | added | 0 → 68 | Cyypogi/Support/Lolita Special New.zip | content |
-| Lolita / Genki Slam | upgraded | 53 → 84 | tin0521/tnk/lolita_genkislam.zip | content |
+| Lolita / Genki Slam | upgraded | 53 → 76 | azizboy2007/ZongHubSCRIPT/Lolita Genki Slam.zip | name |
 | Lolita / Impish Trickster | upgraded | 53 → 84 | tin0521/tnk/lolita_halloween.zip | tier |
 | Lolita / Lion Dance | added | 0 → 76 | ifbal/Skins/Support/Lolita/Lion Dance.zip | name |
 | Lolita / Soldier in Training | upgraded | 38 → 56 | azizboy2007/TANK-SCEIPT-SHIROO/LOLITA ELITE.zip | tier |
@@ -462,7 +466,7 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Luo Yi / Siren Priestess | upgraded | 68 → 94 | tin0521/mge/louyi_siren.zip | content |
 | Luo Yi / Tenko | upgraded | 53 → 79 | tin0521/mge/louyi_tenko.zip | content |
 | Luo Yi / Yin-yang Geomancer | upgraded | 68 → 86 | Lioxmenthol/Sc-Mage-2024/luo yiori.zip | content |
-| Luo Yi / Ying-yang Mage | upgraded | 38 → 56 | tin0521/mage/louyi_basic.zip | content |
+| Luo Yi / Yin-yang Mage | upgraded | 38 → 56 | tin0521/mage/louyi_basic.zip | content |
 | Lylia / Dragon Charmer | upgraded | 72 → 90 | azizboy2007/TD2389ROP111/Lylia Collector.zip | tier |
 | Lylia / Future Star | upgraded | 58 → 89 | tin0521/mge/lylia_futurestar.zip | content |
 | Lylia / Haunted Doll | added | 0 → 76 | missnapokita/June2024-K-L-M/lylia halloween.zip | content |
@@ -501,7 +505,6 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Minsitthar / Sol Invictus | upgraded | 86 → 100 | azizboy2007/KAIZERUSDSKTOP2026/F1 MINSTHAR COLLECTOR.zip | content |
 | Miya / Burning Bow | upgraded | 53 → 79 | tin0521/mm/miya_burning.zip | content |
 | Miya / Captain Thorns | upgraded | 53 → 94 | tin0521/mm/miya_starlight.zip | tier |
-| Miya / Jungle Ranger | upgraded | 38 → 56 | Whocaresml123/fixed/miya_jungleranger.zip | content |
 | Miya / Moon Priestess | upgraded | 63 → 79 | tin0521/mm/miya_anniversary.zip | content |
 | Moskov / Blood Spear | upgraded | 68 → 84 | tin0521/neww/moscov_bloodspear.zip | content |
 | Moskov / Decapitator | upgraded | 63 → 76 | missnapokita/June2024-K-L-M/moskov elite.zip | fuller copy, 4 more parts |
@@ -536,7 +539,7 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Odette / Mermaid Princess | upgraded | 68 → 90 | missnapokita/Hok/skin/odette dolia.zip | content |
 | Odette / Sage of the Currents | upgraded | 68 → 86 | missnapokita/June2024-N-O-P/odette create.zip | tier |
 | Paquito / Blazing Tiger | upgraded | 68 → 86 | azizboy2007/ZXHub-F1/Paquito Collector.zip | content |
-| Paquito / Fist of Light | upgraded | 68 → 94 | tin0521/ff/pacquito_fistoflight.zip | content |
+| Paquito / Fists of Light | upgraded | 68 → 94 | tin0521/ff/pacquito_fistoflight.zip | content |
 | Paquito / Fulgent Punch | upgraded | 68 → 94 | tin0521/ff/pacquito_fulgent.zip | content |
 | Paquito / Manny Pacquiao | upgraded | 68 → 76 | missnapokita/June2024-N-O-P/paquito pakyaw.zip | fuller copy, 5 more parts |
 | Paquito / Terry Bogard | upgraded | 86 → 86 | azizboy2007/V43/PAQUITO KOF.zip | fuller copy, 7 more parts |
@@ -552,7 +555,7 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Pharsa / Wings of Vengeance | upgraded | 68 → 86 | ifbal/Skins/Backup/Pharsa1502.zip | content |
 | Popol and Kupa / Hunting Pals | upgraded | 38 → 64 | tin0521/mm/popol_hunting.zip | content |
 | Popol and Kupa / Iceland Companions | upgraded | 68 → 86 | Lioxmenthol/Sc-Marksman-2024/PopolkupaCompanions.zip | content |
-| Popol and Kupa / Soundwave and Ravage | upgraded | 68 → 86 | JhoweeMylab/Fix-Skins-July-26/Popol and Kupa Transformers.zip | tier |
+| Popol and Kupa / Soundwave & Ravage | upgraded | 68 → 86 | JhoweeMylab/Fix-Skins-July-26/Popol and Kupa Transformers.zip | tier |
 | Popol and Kupa / Spirit of the Brush | upgraded | 78 → 94 | tin0521/mm/popol_collector.zip | tier |
 | Popol and Kupa / Trouble Makers | upgraded | 68 → 94 | tin0521/mm/popol_trouble.zip | content |
 | Rafaela / Angelic Sonata | upgraded | 78 → 94 | tin0521/supp/rafaela_christmas.zip | tier |
@@ -563,17 +566,17 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Rafaela / Wings of Holiness | upgraded | 68 → 94 | JhoweeMylab/New-skin2025/Rafaela Lunar Fest - Default.zip | content |
 | Roger / Anubis | added | 0 → 89 | tin0521/ff/roger_anubis.zip | name |
 | Roger / Cyborg Werewolf | upgraded | 68 → 84 | tin0521/ff/roger_cyborgwerewolf.zip | content |
-| Roger / Dr. Beast | upgraded | 68 → 86 | WarlitoTools2024/Fighter/Roger Starlight.zip | fuller copy, 43 more parts |
+| Roger / Dr Beast | upgraded | 68 → 86 | WarlitoTools2024/Fighter/Roger Starlight.zip | fuller copy, 43 more parts |
 | Roger / Fiend Haunter | upgraded | 68 → 84 | azizboy2007/ZHUB-DSKTOP-SCRPT/ROGER PRIME.zip | tier |
 | Roger / Grimlock | upgraded | 68 → 86 | missnapokita/June2024-R-S-T/roger trans.zip | content |
-| Roger / Phantom Pirate | upgraded | 68 → 86 | azizboy2007/ZongHubSCRIPT/J8 Roger Phantom Pirate.zip | name |
+| Roger / Phantom Hunter | upgraded | 68 → 86 | Lioxmenthol/SC-FIGHTER-2025/UPDATE PHANTOM ROGER HUNTER 27APRIL.zip | name |
 | Roger / Phantom Ranger | upgraded | 53 → 94 | tin0521/ff/roger_m3.zip | tier |
 | Ruby / Crescent Dervish | upgraded | 94 → 94 | azizboy2007/ZongHubSCRIPT/RUBY CRESCENT DERVISH.zip | fuller copy, 5 more parts |
 | Ruby / Edelweiss | upgraded | 45 → 71 | tin0521/ff/ruby_edelweis.zip | content |
 | Ruby / Hidden Orchid Butterfly | upgraded | 44 → 70 | tin0521/ff/ruby_butterfly.zip | content |
 | Ruby / Lady Zombie | upgraded | 60 → 86 | missnapokita/June2024-R-S-T/ruby epic.zip | tier |
 | Ruby / Little Red Hood | upgraded | 70 → 86 | Lioxmenthol/Sc-Fighter-2024/rubyori.zip | content |
-| Ruby / Mecha Maiden Skin | upgraded | 61 → 94 | Lioxmenthol/SC-FIGHTER-2025/UPDATE RUBY ASPIRANT 8MAR.zip | content |
+| Ruby / Mecha Maiden | upgraded | 61 → 94 | Lioxmenthol/SC-FIGHTER-2025/UPDATE RUBY ASPIRANT 8MAR.zip | content |
 | Ruby / Neon Edge | upgraded | 94 → 94 | azizboy2007/ZongHubSCRIPT/RUBY NEON EDGE.zip | fuller copy, 5 more parts |
 | Ruby / Pirate Parrot | upgraded | 68 → 94 | tin0521/ff/ruby_pirateparrot.zip | content |
 | Ruby / Prismatic Plume | upgraded | 61 → 78 | lanz132/1.79/RUBY COLLECTOR.zip | fuller copy, 4 more parts |
@@ -610,7 +613,7 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Terizla / Flare | upgraded | 63 → 79 | tin0521/ff/terizla_flare.zip | name |
 | Terizla / Hammer Giant | upgraded | 73 → 90 | missnapokita/Hok/skin/terizla biron.zip | content |
 | Terizla / Rustwreck | added | 0 → 81 | WarlitoTools2024/Fighter/Terizla S22.zip | name |
-| Terizla / Soul Blight Tyrant | upgraded | 86 → 94 | azizboy2007/ZHUB-DSKTOP-SCRPT/TERIZLA COLLECTOR.zip | fuller copy, 1 more parts |
+| Terizla / Soulblight Tyrant | upgraded | 86 → 94 | azizboy2007/ZHUB-DSKTOP-SCRPT/TERIZLA COLLECTOR.zip | fuller copy, 1 more parts |
 | Thamuz / Abyssal Reaper | upgraded | 53 → 79 | tin0521/ff/thamuz_abyssal.zip | content |
 | Thamuz / Liquid Fire | upgraded | 42 → 71 | WarlitoTools2024/Fighter/Thamuz Elite.zip | tier |
 | Thamuz / Sanctified Flame | upgraded | 63 → 94 | azizboy2007/ZHUB-DSKTOP-SCRPT/THAMUZ STARLIGHT.zip | tier |
@@ -631,7 +634,7 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Vale / Kannagi | upgraded | 53 → 79 | tin0521/mge/vale_kanagi.zip | content |
 | Vale / Supernal Tempest | upgraded | 84 → 84 | tin0521/mge/vale_collector.zip | fuller copy, 1 more parts |
 | Valentina / Archmagister | upgraded | 94 → 89 | tin0521/mge/valentina_archmagister.zip | fuller copy, 13 more parts |
-| Valentina / Dark nexus | upgraded | 94 → 94 | tin0521/mge/valentina_msc.zip | fuller copy, 1 more parts |
+| Valentina / Dark Nexus | upgraded | 94 → 94 | tin0521/mge/valentina_msc.zip | fuller copy, 1 more parts |
 | Valir / Demonlord | upgraded | 68 → 84 | tin0521/mge/valir_collector.zip | tier |
 | Valir / Dictator | upgraded | 58 → 79 | tin0521/mge/valir_dictator.zip | name |
 | Valir / Draconic Flame | upgraded | 68 → 100 | azizboy2007/KAIZERUSDSKTOP2026/VALIR EPIC NEW.zip | content |
@@ -641,16 +644,17 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Valir / Shikigami Summoner | upgraded | 53 → 79 | tin0521/mge/valir_shikigami.zip | content |
 | Vexana / Circus Magician | upgraded | 58 → 84 | tin0521/mge/vexana_circus.zip | content |
 | Vexana / Cursed Shackle | upgraded | 58 → 84 | tin0521/mge/vexana_s12.zip | content |
+| Vexana / Eternal Vows | added | 0 → 95 | azizboy2007/imissyou/Vexana Eternal Vows.zip | name |
 | Vexana / Lucent Beacon | upgraded | 39 → 57 | tin0521/mage/vexana_basic.zip | content |
 | Vexana / Sanguine Rose | upgraded | 68 → 95 | missnapokita/march26/vexa epic.zip | content |
 | Vexana / Shimmer of Hope | upgraded | 68 → 76 | missnapokita/June2024-W-X-Y/vexana backup.zip | fuller copy, 2 more parts |
-| Vexana / The Sum Empress | upgraded | 78 → 94 | tin0521/mge/vexana_collector.zip | tier |
-| Vexana / Twisted Fairytale Zenith | upgraded | 76 → 76 | missnapokita/June2024-W-X-Y/vexana zenith.zip | fuller copy, 1 more parts |
+| Vexana / The Sun Empress | upgraded | 78 → 94 | tin0521/mge/vexana_collector.zip | tier |
+| Vexana / Twisted Fairytale | upgraded | 76 → 76 | missnapokita/June2024-W-X-Y/vexana zenith.zip | fuller copy, 1 more parts |
 | Wanwan / Agile Tiger | upgraded | 84 → 78 | lanz132/BACKUP/20.zip | fuller copy, 32 more parts |
 | Wanwan / Darting Star | added | 0 → 48 | Cyypogi/Marksman/Wanwan Normal.zip | content |
 | Wanwan / E-girl | upgraded | 94 → 86 | missnapokita/June2024-W-X-Y/wan mpl.zip | fuller copy, 11 more parts |
 | Wanwan / M-World Wanwan | upgraded | 78 → 86 | missnapokita/June2024-W-X-Y/wan mworld.zip | fuller copy, 4 more parts |
-| Wanwan / Shoujo Commander | upgraded | 63 → 89 | tin0521/mm/wanwan_shoujo.zip | content |
+| Wanwan / Shoujo Commander | upgraded | 63 → 94 | Mornwish/PAINTED-SKIN/WAN WAN/Painted Skin Wan Wan Elite.zip | content |
 | X.Borg / Blue Storm | added | 0 → 38 | BANGMAMET1995/UPDATE-23/LAMA X BORG NORMAL SKIN.zip | content |
 | X.Borg / Bumblebee | upgraded | 68 → 90 | Lioxmenthol/Auto/uploads/X-Borg/1790609702606_XBORG TRANSFORMERS.zip | content |
 | X.Borg / Firaga Armor | upgraded | 68 → 84 | tin0521/ff/xborg_backup.zip | fuller copy, 1 more parts |
@@ -708,70 +712,8 @@ Scores come from archive contents and dates. They are not in-game tests.
 
 | Package | Warning |
 |---|---|
-| RyuDevGFX/updated-skin-v2/aldous-oni-kabuto.zip | overwrites game manifest files |
-| RyuDevGFX/updated-skin-v2/badang-backup-updated.zip | no skill effects |
-| tin0521/ff/badang_ironfists.zip | no skill effects |
-| RyuDevGFX/version2/Balmond_razor_edge.zip | stray files: astclnpack |
-| RyuDevGFX/UpdatedSkins/Balmond%20Ghouls%20Fury.zip | overwrites shared game files |
-| RyuDevGFX/updated-skin-v2/bane-mr-crabs.zip | overwrites game manifest files |
-| tin0521/mm/beatrix_xfactor.zip | no skill effects |
-| RyuDevGFX/updated-skin-v2/bruno-the-purifier.zip | overwrites game manifest files |
-| RyuDevGFX/version2/cecilion-vessells-of-glutony.zip | stray files: grock-titanic-illusion.legends.jpg |
-| Hiro161123/Fighter/BASIC%20SKIN%20CICI.zip | no skill effects |
-| tin0521/marksman/claude_basic.zip | no skill effects |
-| RyuDevGFX/version2/clint-crimson-blast.zip | contains a different hero: beilanita (file name says otherwise) |
-| tin0521/mge/cyclops_exorcist.zip | no skill effects |
-| tin0521/supp/diggie_pigeoneer.zip | no skill effects |
-| tin0521/tank/esme_basic.zip | no skill effects |
-| tin0521/supp/faramis_darknecro.zip | no skill effects |
-| Mexi23/others_2026/floryn_elite.zip | overwrites game manifest files |
-| tin0521/tnk/franco_masterchef.zip | no skill effects |
-| BANGMAMET1995/SC_TANK2021/FRANCO%20SKIN%20FREE%20TOP%20UP.zip | no skill effects; built 2021-06 |
-| tin0521/fighter/fredrinn_basic.zip | no skill effects |
-| tin0521/marksman/granger_basic.zip | no skill effects |
-| RyuDevGFX/updated-skin-v2/grock-collosus-of-light.zip | overwrites game manifest files |
-| tin0521/assassin/gusion_basic.zip | no skill effects |
-| RyuDevGFX/version2/gusion-kof.zip | overwrites game manifest files |
-| RyuDevGFX/version2/hanabi-golden-month.zip | contains a different hero: baozhafashi, hulu (file name says otherwise) |
-| Cyypogi/Ass2/Harley%20Special%20Pulsar%20Prodigy.zip | overwrites shared game files |
-| tin0521/assn/joy_felineranger.zip | no skill effects |
-| Mexi23/New-jujustu-updated/Julian%20NEW%20JUJUSTU%20SKIN.zip | overwrites shared game files |
-| tin0521/fighter/khaleed_basic.zip | no skill effects |
-| RyuDevGFX/updated-skin-v2/lapu-aurora-gaming.zip | overwrites game manifest files |
-| tin0521/dec2025/layla_valentines.zip | overwrites game manifest files |
-| RyuDevGFX/V53/layla-blueSpectre-revamp.zip | no skill effects |
-| WarlitoTools2024/Marksman/Layla%20Normal%20Classic%20Malefic%20Gunner.zip | no skill effects |
-| tin0521/marksman/lesley_basic.zip | no skill effects |
-| azizboy2007/TANK-SCEIPT-SHIROO/LOLITA%20ELITE.zip | no skill effects |
-| RyuDevGFX/version2/lukas%20basic%20skin.zip | no skill effects |
-| tin0521/mage/louyi_basic.zip | no skill effects |
-| tin0521/fighter/masha_basic.zip | no skill effects |
-| tin0521/support/mathilda_basic.zip | no skill effects |
-| pleaset/FIGTHER/51.zip | no skill effects; built 2021-05 |
-| Whocaresml123/fixed/miya_jungleranger.zip | no skill effects |
-| Cyypogi/Support/Nana%20Elite%20Clockwork%20maid.zip | no skill effects |
-| RyuDevGFX/version2/nana-sundress.zip | contains a different hero: fanny (file name says otherwise) |
-| pleaset/1.28/NATAN%20BASIC.zip | no skill effects; built 2021-07 |
-| tin0521/assn/nolan_voidwalker.zip | no skill effects |
-| SourceBMT95/NEWASSASSIN/BASIC%20SKIN%20NOLAN.zip | no skill effects |
-| BANGMAMET1995/MAGE_ABC/ODETTE%20NORMAL%20SKIN.zip | no skill effects; built 2020-10 |
-| Cyypogi/Mage/Pharsa%20Indigo%20Aviatrix.zip | no skill effects |
-| RyuDevGFX/UpdatedSkins/Phoveus%20Horror%20Bringer.zip | no skill effects |
-| tin0521/mm/popol_hunting.zip | no skill effects |
-| RyuDevGFX/UpdatedSkins/Saber%20Silver%20Edge.zip | no skill effects |
-| RyuDevGFX/updated-skin-v2/suyou-frostblade-duelist.zip | overwrites game manifest files |
-| RyuDevGFX/version2/souyu%20basic%20skin.zip | no skill effects |
-| RyuDevGFX/UpdatedSkins/Terizla%20Abbys%20guard.zip | no skill effects |
-| tin0521/tnk/tigrel_darkguardian.zip | no skill effects |
-| Mexi23/april2024/vale_basic.zip | no skill effects |
-| RyuDevGFX/updated-skin-v2/valentina-jewel-of-envy.zip | overwrites game manifest files |
-| XXXRAINIER09/anime/Valentina%20normal.zip | no skill effects; built 2021-11 |
-| Cyypogi/Marksman/Wanwan%20Normal.zip | no skill effects |
-| BANGMAMET1995/UPDATE-23/LAMA%20X%20BORG%20NORMAL%20SKIN.zip | no skill effects; built 2020-08 |
-| tin0521/mage/xavier_basic.zip | no skill effects |
-| BANGMAMET1995/SC_FIGHTER2021/ELITE%20PAINTED%201%F0%9F%94%B9Argenta%20warior.zip | no skill effects; built 2021-04 |
-| RyuDevGFX/version2/zilong-changban.zip | overwrites game manifest files |
 | Hehe1111111/bang-bang/xiongmao_06.zip | built from the game's own files |
+| RyuDevGFX/updated-skin-v2/aldous-oni-kabuto.zip | overwrites game manifest files |
 | Hehe1111111/bang-bang/jubi_01.zip | built from the game's own files |
 | Hehe1111111/bang-bang/alucard_02.zip | built from the game's own files |
 | Hehe1111111/bang-bang/angela_01.zip | built from the game's own files |
@@ -779,63 +721,124 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Hehe1111111/bang-bang/atelasi_07.zip | built from the game's own files |
 | Hehe1111111/bang-bang/aurora_01.zip | built from the game's own files |
 | Hehe1111111/bang-bang/aurora_08.zip | built from the game's own files |
+| RyuDevGFX/updated-skin-v2/badang-backup-updated.zip | no skill effects |
+| tin0521/ff/badang_ironfists.zip | no skill effects |
 | Hehe1111111/bang-bang/badang_08.zip | built from the game's own files |
+| RyuDevGFX/version2/Balmond_razor_edge.zip | stray files: astclnpack |
+| RyuDevGFX/UpdatedSkins/Balmond%20Ghouls%20Fury.zip | overwrites shared game files |
+| RyuDevGFX/updated-skin-v2/bane-mr-crabs.zip | overwrites game manifest files |
 | Hehe1111111/bang-bang/xuanwu_01.zip | built from the game's own files |
 | Hehe1111111/bang-bang/xuanwu_04.zip | built from the game's own files |
 | Hehe1111111/bang-bang/xuanwu_03.zip | built from the game's own files |
+| tin0521/mm/beatrix_xfactor.zip | no skill effects |
 | Hehe1111111/bang-bang/newshuren_06.zip | built from the game's own files |
+| RyuDevGFX/updated-skin-v2/bruno-the-purifier.zip | overwrites game manifest files |
+| RyuDevGFX/version2/cecilion-vessells-of-glutony.zip | stray files: grock-titanic-illusion.legends.jpg |
 | Hehe1111111/bang-bang/change_01.zip | built from the game's own files |
+| Hiro161123/Fighter/BASIC%20SKIN%20CICI.zip | no skill effects |
+| tin0521/marksman/claude_basic.zip | no skill effects |
 | Hehe1111111/bang-bang/claude_04.zip | built from the game's own files |
 | Hehe1111111/bang-bang/cowboy_05.zip | built from the game's own files |
+| RyuDevGFX/version2/clint-crimson-blast.zip | contains a different hero: beilanita (file name says otherwise) |
 | Hehe1111111/bang-bang/cowboy_01.zip | built from the game's own files |
+| tin0521/mge/cyclops_exorcist.zip | no skill effects |
 | Hehe1111111/bang-bang/xinghunfashi_05.zip | built from the game's own files |
+| tin0521/supp/diggie_pigeoneer.zip | no skill effects |
 | Hehe1111111/bang-bang/digger_05.zip | built from the game's own files |
+| Lioxmenthol/Sc-Mage-2024/EsmeraldaRuddyDusk.zip | no skill effects |
 | Hehe1111111/bang-bang/gregory_01.zip | built from the game's own files |
 | Hehe1111111/bang-bang/gregory_03.zip | built from the game's own files |
+| tin0521/supp/faramis_darknecro.zip | no skill effects |
 | Hehe1111111/bang-bang/alchemist_05.zip | built from the game's own files |
 | Hehe1111111/bang-bang/alchemist_06.zip | built from the game's own files |
+| tin0521/tnk/franco_masterchef.zip | no skill effects |
+| BANGMAMET1995/SC_TANK2021/FRANCO%20SKIN%20FREE%20TOP%20UP.zip | no skill effects; built 2021-06 |
+| tin0521/fighter/fredrinn_basic.zip | no skill effects |
 | Hehe1111111/bang-bang/freya_01.zip | built from the game's own files |
 | Hehe1111111/bang-bang/gloo_04.zip | built from the game's own files |
 | Hehe1111111/bang-bang/mage_01.zip | built from the game's own files |
+| tin0521/marksman/granger_basic.zip | no skill effects |
+| Hehe1111111/bang-bang/mike_12.zip | built from the game's own files |
+| RyuDevGFX/updated-skin-v2/grock-collosus-of-light.zip | overwrites game manifest files |
+| tin0521/assn/gusion_moonlightsonata.zip | no skill effects |
+| RyuDevGFX/version2/gusion-kof.zip | overwrites game manifest files |
+| RyuDevGFX/version2/hanabi-golden-month.zip | contains a different hero: baozhafashi, hulu (file name says otherwise) |
 | Hehe1111111/bang-bang/lanbote_01.zip | built from the game's own files |
 | Hehe1111111/bang-bang/moshushi_01.zip | built from the game's own files |
+| Cyypogi/Ass2/Harley%20Special%20Pulsar%20Prodigy.zip | overwrites shared game files |
 | Hehe1111111/bang-bang/ninja_01.zip | built from the game's own files |
 | Hehe1111111/bang-bang/hylos_07.zip | built from the game's own files |
 | Hehe1111111/bang-bang/rider_01.zip | built from the game's own files |
+| Hehe1111111/bang-bang/rider_06.zip | built from the game's own files |
 | Hehe1111111/bang-bang/mechwarrior_01.zip | built from the game's own files |
 | Hehe1111111/bang-bang/johnson_01.zip | built from the game's own files |
+| tin0521/assassin/joy_basic.zip | no skill effects |
+| Mexi23/New-jujustu-updated/Julian%20NEW%20JUJUSTU%20SKIN.zip | overwrites shared game files |
 | Hehe1111111/bang-bang/kadita_03.zip | built from the game's own files |
 | Hehe1111111/bang-bang/birdman_01.zip | built from the game's own files |
 | Hehe1111111/bang-bang/birdman_05.zip | built from the game's own files |
 | Hehe1111111/bang-bang/pofa_08.zip | built from the game's own files |
+| tin0521/fighter/khaleed_basic.zip | no skill effects |
 | Hehe1111111/bang-bang/munaiyi_08.zip | built from the game's own files |
 | Hehe1111111/bang-bang/jimmy_01.zip | built from the game's own files |
+| RyuDevGFX/updated-skin-v2/lapu-aurora-gaming.zip | overwrites game manifest files |
+| tin0521/dec2025/layla_valentines.zip | overwrites game manifest files |
+| RyuDevGFX/V53/layla-blueSpectre-revamp.zip | no skill effects |
+| WarlitoTools2024/Marksman/Layla%20Normal%20Classic%20Malefic%20Gunner.zip | no skill effects |
+| tin0521/marksman/lesley_basic.zip | no skill effects |
+| azizboy2007/TANK-SCEIPT-SHIROO/LOLITA%20ELITE.zip | no skill effects |
 | Hehe1111111/bang-bang/nextlolita_04.zip | built from the game's own files |
 | Hehe1111111/bang-bang/nextlolita_07.zip | built from the game's own files |
+| RyuDevGFX/version2/lukas%20basic%20skin.zip | no skill effects |
 | Hehe1111111/bang-bang/balancemagic_01.zip | built from the game's own files |
+| tin0521/mage/louyi_basic.zip | no skill effects |
 | Hehe1111111/bang-bang/asura_09.zip | built from the game's own files |
+| tin0521/fighter/masha_basic.zip | no skill effects |
+| tin0521/support/mathilda_basic.zip | no skill effects |
 | Hehe1111111/bang-bang/madierda_04.zip | built from the game's own files |
+| pleaset/FIGTHER/51.zip | no skill effects; built 2021-05 |
+| XXXRAINIER09/part7/miya%20normal.zip | no skill effects; built 2021-11 |
+| Cyypogi/Support/Nana%20Elite%20Clockwork%20maid.zip | no skill effects |
 | Hehe1111111/bang-bang/nana_02.zip | built from the game's own files |
+| RyuDevGFX/version2/nana-sundress.zip | contains a different hero: fanny (file name says otherwise) |
 | Hehe1111111/bang-bang/nana_06.zip | built from the game's own files |
+| pleaset/1.28/NATAN%20BASIC.zip | no skill effects; built 2021-07 |
 | Hehe1111111/bang-bang/entropy_08.zip | built from the game's own files |
+| tin0521/assn/nolan_voidwalker.zip | no skill effects |
+| SourceBMT95/NEWASSASSIN/BASIC%20SKIN%20NOLAN.zip | no skill effects |
 | Hehe1111111/bang-bang/jufa_04.zip | built from the game's own files |
+| BANGMAMET1995/MAGE_ABC/ODETTE%20NORMAL%20SKIN.zip | no skill effects; built 2020-10 |
 | Hehe1111111/bang-bang/fasha_01.zip | built from the game's own files |
+| Cyypogi/Mage/Pharsa%20Indigo%20Aviatrix.zip | no skill effects |
 | Hehe1111111/bang-bang/fasha_04.zip | built from the game's own files |
+| RyuDevGFX/UpdatedSkins/Phoveus%20Horror%20Bringer.zip | no skill effects |
+| tin0521/mm/popol_hunting.zip | no skill effects |
 | Hehe1111111/bang-bang/angel_01.zip | built from the game's own files |
 | Hehe1111111/bang-bang/angel_05.zip | built from the game's own files |
 | Hehe1111111/bang-bang/werewolf_01.zip | built from the game's own files |
 | Hehe1111111/bang-bang/xiaohongmao_01.zip | built from the game's own files |
+| RyuDevGFX/UpdatedSkins/Saber%20Silver%20Edge.zip | no skill effects |
 | Hehe1111111/bang-bang/wukong_05.zip | built from the game's own files |
+| RyuDevGFX/updated-skin-v2/suyou-frostblade-duelist.zip | overwrites game manifest files |
+| RyuDevGFX/version2/souyu%20basic%20skin.zip | no skill effects |
+| RyuDevGFX/UpdatedSkins/Terizla%20Abbys%20guard.zip | no skill effects |
+| tin0521/tnk/tigrel_darkguardian.zip | no skill effects |
 | Hehe1111111/bang-bang/snow_05.zip | built from the game's own files |
 | Hehe1111111/bang-bang/fashutanke_01.zip | built from the game's own files |
+| Mexi23/april2024/vale_basic.zip | no skill effects |
+| RyuDevGFX/updated-skin-v2/valentina-jewel-of-envy.zip | overwrites game manifest files |
+| XXXRAINIER09/anime/Valentina%20normal.zip | no skill effects; built 2021-11 |
 | Hehe1111111/bang-bang/newfiremagic_01.zip | built from the game's own files |
+| Cyypogi/Marksman/Wanwan%20Normal.zip | no skill effects |
+| BANGMAMET1995/UPDATE-23/LAMA%20X%20BORG%20NORMAL%20SKIN.zip | no skill effects; built 2020-08 |
+| tin0521/mage/xavier_basic.zip | no skill effects |
 | Hehe1111111/bang-bang/lee_08.zip | built from the game's own files |
 | Hehe1111111/bang-bang/huatufashi_03.zip | built from the game's own files |
 | Hehe1111111/bang-bang/zhask_01.zip | built from the game's own files |
 | Hehe1111111/bang-bang/zhask_07.zip | built from the game's own files |
 | Hehe1111111/bang-bang/zhuxin_01.zip | built from the game's own files |
-| Hehe1111111/bang-bang/rider_06.zip | built from the game's own files |
-| Hehe1111111/bang-bang/mike_12.zip | built from the game's own files |
+| BANGMAMET1995/SC_FIGHTER2021/ELITE%20PAINTED%201%F0%9F%94%B9Argenta%20warior.zip | no skill effects; built 2021-04 |
+| RyuDevGFX/version2/zilong-changban.zip | overwrites game manifest files |
 | Hehe1111111/bang-bang/custom_mike_soul_vessel.zip | custom skin: Community |
 | RyuDevGFX/version2/m6-glory-trail.zip | overwrites game manifest files |
 | SourceBMT95/Recal/BACKUP%20RECALL.zip | overwrites game manifest files |

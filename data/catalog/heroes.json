@@ -5094,7 +5094,7 @@
       },
       {
         "name": "P.ACE Cici",
-        "image": "https://raw.githubusercontent.com/Hehe1111111/bang-bang/main/data/cards/cici_03.jpg",
+        "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/38/Cici_P.ACE_Cici.png/revision/latest/scale-to-width-down/1000",
         "type": "Default Skin",
         "id": 7
       }
@@ -5962,13 +5962,13 @@
     "skins": [
       {
         "name": "Shepherd of Smiles",
-        "image": "https://raw.githubusercontent.com/Hehe1111111/bang-bang/main/data/cards/dori_00.jpg",
+        "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8b/Dori_%28Shepherd_of_Smiles%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Default Skin",
         "id": 1
       },
       {
         "name": "Seabreeze Whimsy",
-        "image": "https://raw.githubusercontent.com/Hehe1111111/bang-bang/main/data/cards/dori_01.jpg",
+        "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/7d/Dori_%28Seabreeze_Whimsy%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Default Skin",
         "id": 2
       }
@@ -6831,7 +6831,7 @@
       },
       {
         "name": "Lightning Magister",
-        "image": "https://raw.githubusercontent.com/Hehe1111111/bang-bang/main/data/cards/eudora_01.jpg",
+        "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/94/Eudora_%28Lightning_Magister%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Default Skin",
         "id": 10
       },
@@ -8090,6 +8090,12 @@
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/ac/Freya_Sunforged_Resolve.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Painted Skin",
         "id": 14
+      },
+      {
+        "name": "Ethereal Blaze",
+        "image": "",
+        "type": "Painted Skin",
+        "id": 15
       }
     ],
     "skinToSkin": [
@@ -8260,7 +8266,7 @@
       },
       {
         "name": "Solar Spark",
-        "image": "https://raw.githubusercontent.com/Hehe1111111/bang-bang/main/data/cards/gatot_08.jpg",
+        "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8f/Gatotkaca_%28Solar_Spark%29.png/revision/latest/scale-to-width-down/1000",
         "type": "Default Skin",
         "id": 9
       }
@@ -12283,7 +12289,7 @@
       },
       {
         "name": "Katara",
-        "image": "",
+        "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b1/Kadita_%28Katara%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "New Skin",
         "id": 8
       }
@@ -15333,6 +15339,12 @@
         "image": "https://liquipedia.net/commons/images/thumb/5/55/Lukas_Naruto_Uzumaki_Skin.jpg/475px-Lukas_Naruto_Uzumaki_Skin.jpg",
         "type": "Naruto Shippuden",
         "id": 3
+      },
+      {
+        "name": "Starfury Reckoner",
+        "image": "",
+        "type": "Painted Skin",
+        "id": 5
       }
     ],
     "skinToSkin": [
@@ -16990,7 +17002,7 @@
       },
       {
         "name": "Defiled Lightwarden",
-        "image": "",
+        "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c9/Minotaur_%28Defiled_Lightwarden%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "New Skin",
         "id": 8
       }
@@ -19283,6 +19295,12 @@
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c1/Pharsa_%28Neobeast_Pharsa%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 12
+      },
+      {
+        "name": "Seasworn Seeker",
+        "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/cb/Pharsa_%28Seasworn_Seeker%29.jpg/revision/latest/scale-to-width-down/1000",
+        "type": "Painted Skin",
+        "id": 13
       }
     ],
     "skinToSkin": [
@@ -24652,7 +24670,7 @@
       },
       {
         "name": "Aang",
-        "image": "",
+        "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/00/Zilong_%28Aang%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "New Skin",
         "id": 14
       }
