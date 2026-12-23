@@ -2,7 +2,7 @@ import gzip, io, json, os, sys, unittest, zipfile
 from pathlib import Path
 from unittest import mock
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
-import common, curate, inspect_packages as ip, discover, guard, verify_urls, artwork, find_candidates, match_content as mc
+import common, curate, fixes, inspect_packages as ip, discover, guard, verify_urls, artwork, find_candidates, match_content as mc
 
 def pkg(files, built="2026-05", **k):
     return {"files": [[f, 10, "0"] for f in files], "built": built, "size": 1, **k}
@@ -181,6 +181,26 @@ File:Hero791-icon.png|Not A Skin
         new, pics = skins.plan([hero], {"Granger": self.PAGE})
         self.assertEqual([(n[1], n[3]) for n in new], [("Cosmic Finality", "New Skin"), ("Stormfire Ascendant", "Painted Skin")])
         self.assertEqual([p[1]["id"] for p in pics], [2])
+
+
+class Fixes(unittest.TestCase):
+    def test_corrections_survive_a_rebuild(self):
+        heroes = common.load(common.CATALOG / "heroes.json")
+        before = json.dumps(heroes, sort_keys=True)
+        fix = fixes.fixes()
+        self.assertEqual(before, json.dumps(fixes.apply(heroes, fix), sort_keys=True))
+        for h in heroes:
+            name = h["heroInfo"]["name"]
+            listed = {(s["id"], s["name"]) for s in h["skins"]}
+            self.assertFalse(listed & {(x["id"], x["name"]) for x in fix["remove"] if x["hero"] == name})
+
+    def test_a_removed_skin_takes_its_links(self):
+        hero = {"heroInfo": {"name": "A"}, "skins": [{"id": 1, "name": "Old"}, {"id": 2, "name": "New"}],
+                "defaultSkins": [{"skinInfo": 1, "sc": "x"}], "skinToSkin": []}
+        fix = {"remove": [{"hero": "A", "id": 1, "name": "Old"}]}
+        fixes.apply([hero], fix)
+        self.assertEqual([2, []], [hero["skins"][0]["id"], hero["defaultSkins"]])
+        self.assertEqual(["Old"], fixes.dropped_names("A", fix))
 
 
 if __name__ == "__main__":

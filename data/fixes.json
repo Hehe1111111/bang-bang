@@ -1,0 +1,2260 @@
+{
+ "remove": [
+  {
+   "hero": "Aldous",
+   "id": 11,
+   "name": "Realm Watcher",
+   "keep": 7,
+   "reason": "same skin listed twice (community package of a skin the game build covers)"
+  },
+  {
+   "hero": "Alice",
+   "id": 9,
+   "name": "Wizardy Teacher (Optimized)",
+   "keep": 4,
+   "reason": "same skin listed twice (community package of a skin the game build covers)"
+  },
+  {
+   "hero": "Barats",
+   "id": 6,
+   "name": "Scalding Predator",
+   "keep": 8,
+   "reason": "old version; the game now uses the revamped skin"
+  },
+  {
+   "hero": "Baxia",
+   "id": 4,
+   "name": "Ba-tender",
+   "keep": 8,
+   "reason": "old version; the game now uses the revamped skin"
+  },
+  {
+   "hero": "Benedetta",
+   "id": 3,
+   "name": "Street Blow",
+   "keep": 10,
+   "reason": "old version; the game now uses the revamped skin"
+  },
+  {
+   "hero": "Bruno",
+   "id": 10,
+   "name": "Urban Hype",
+   "keep": 7,
+   "reason": "same skin listed twice (community package of a skin the game build covers)"
+  },
+  {
+   "hero": "Cici",
+   "id": 4,
+   "name": "P.A.C.E",
+   "keep": 7,
+   "reason": "same skin listed twice (community package of a skin the game build covers)"
+  },
+  {
+   "hero": "Claude",
+   "id": 5,
+   "name": "Lifeguard",
+   "keep": 13,
+   "reason": "old version; the game now uses the revamped skin"
+  },
+  {
+   "hero": "Clint",
+   "id": 2,
+   "name": "Sun n Sand",
+   "keep": 13,
+   "reason": "old version; the game now uses the revamped skin"
+  },
+  {
+   "hero": "Esmeralda",
+   "id": 9,
+   "name": "Stellar Muse",
+   "keep": 10,
+   "reason": "same art and game slot; old name of the renamed skin"
+  },
+  {
+   "hero": "Eudora",
+   "id": 2,
+   "name": "Flame Red Lips",
+   "keep": 10,
+   "reason": "old version of the same game slot (inferred from matching outfit)"
+  },
+  {
+   "hero": "Fanny",
+   "id": 6,
+   "name": "Lifeguard",
+   "keep": 16,
+   "reason": "old version; the game now uses the revamped skin"
+  },
+  {
+   "hero": "Fanny",
+   "id": 15,
+   "name": "Skylark",
+   "keep": 4,
+   "reason": "same skin listed twice (community package of a skin the game build covers)"
+  },
+  {
+   "hero": "Faramis",
+   "id": 6,
+   "name": "Soul Binder",
+   "keep": 1,
+   "reason": "game default is named Soul Binder; kept entry renamed"
+  },
+  {
+   "hero": "Franco",
+   "id": 12,
+   "name": "Valhalla Ruler",
+   "keep": 7,
+   "reason": "same skin listed twice (community package of a skin the game build covers)"
+  },
+  {
+   "hero": "Harith",
+   "id": 10,
+   "name": "Starlight Harith",
+   "keep": 11,
+   "reason": "same art and game slot; old name of the renamed skin"
+  },
+  {
+   "hero": "Harley",
+   "id": 8,
+   "name": "Starcaster",
+   "keep": 10,
+   "reason": "same art and game slot; old name of the renamed skin"
+  },
+  {
+   "hero": "Joy",
+   "id": 4,
+   "name": "Hyperlight Runner",
+   "keep": 7,
+   "reason": "same art and game slot; old name of the renamed skin"
+  },
+  {
+   "hero": "Julian",
+   "id": 7,
+   "name": "Meowkin Hunter",
+   "keep": 8,
+   "reason": "same art and game slot; old name of the renamed skin"
+  },
+  {
+   "hero": "Leomord",
+   "id": 10,
+   "name": "Lunar Fest",
+   "keep": 11,
+   "reason": "same art and game slot; old name of the renamed skin"
+  },
+  {
+   "hero": "Lesley",
+   "id": 15,
+   "name": "Falcon Mistress",
+   "keep": 9,
+   "reason": "same skin listed twice (community package of a skin the game build covers)"
+  },
+  {
+   "hero": "Melissa",
+   "id": 4,
+   "name": "Cursewalker",
+   "keep": 7,
+   "reason": "old version; the game now uses the revamped skin"
+  },
+  {
+   "hero": "Minsitthar",
+   "id": 6,
+   "name": "Golden Gala",
+   "keep": 8,
+   "reason": "same art and game slot; old name of the renamed skin"
+  },
+  {
+   "hero": "Nana",
+   "id": 7,
+   "name": "Sundress",
+   "keep": 12,
+   "reason": "old version; the game now uses the revamped skin"
+  },
+  {
+   "hero": "Nolan",
+   "id": 5,
+   "name": "Voidewalker",
+   "keep": 2,
+   "reason": "typo duplicate with no image"
+  },
+  {
+   "hero": "Novaria",
+   "id": 2,
+   "name": "Dark Star",
+   "keep": 8,
+   "reason": "old version; the game now uses the revamped skin"
+  },
+  {
+   "hero": "Paquito",
+   "id": 5,
+   "name": "Fulgent Punch",
+   "keep": 13,
+   "reason": "old version; the game now uses the revamped skin"
+  },
+  {
+   "hero": "Phoveus",
+   "id": 2,
+   "name": "Horror Bringer",
+   "keep": 5,
+   "reason": "old version; the game now uses the revamped skin"
+  },
+  {
+   "hero": "Phoveus",
+   "id": 4,
+   "name": "Chains of Sin",
+   "keep": 1,
+   "reason": "game default is named Chains of Sin; kept entry renamed"
+  },
+  {
+   "hero": "Tigreal",
+   "id": 9,
+   "name": "Celestial Guardian",
+   "keep": 11,
+   "reason": "same art and game slot; old name of the renamed skin"
+  },
+  {
+   "hero": "Hanabi",
+   "id": 11,
+   "name": "Neon Glamour",
+   "keep": 13,
+   "reason": "same art and game slot; old name of the renamed skin"
+  },
+  {
+   "hero": "Hanabi",
+   "id": 12,
+   "name": "Golden Month",
+   "keep": 15,
+   "reason": "same art and game slot; old name of the renamed skin"
+  }
+ ],
+ "rename": [
+  {
+   "hero": "Faramis",
+   "id": 1,
+   "was": "The Alchemist",
+   "name": "Soul Binder"
+  },
+  {
+   "hero": "Phoveus",
+   "id": 1,
+   "was": "Shadow of Dread",
+   "name": "Chains of Sin"
+  }
+ ],
+ "image": [
+  {
+   "hero": "Benedetta",
+   "id": 10,
+   "url": "https://liquipedia.net/commons/images/thumb/9/9a/Benedetta_Street_Blow_Skin.jpg/475px-Benedetta_Street_Blow_Skin.jpg"
+  },
+  {
+   "hero": "Cici",
+   "id": 7,
+   "url": "https://static.wikia.nocookie.net/mobile-legends/images/3/38/Cici_P.ACE_Cici.png/revision/latest/scale-to-width-down/1000"
+  },
+  {
+   "hero": "Novaria",
+   "id": 8,
+   "url": "https://liquipedia.net/commons/images/thumb/b/b1/Novaria_Dark_Star_Skin.jpg/475px-Novaria_Dark_Star_Skin.jpg"
+  },
+  {
+   "hero": "Paquito",
+   "id": 13,
+   "url": "https://liquipedia.net/commons/images/thumb/b/be/Paquito_Fulgent_Punch_Skin.jpg/475px-Paquito_Fulgent_Punch_Skin.jpg"
+  },
+  {
+   "hero": "Faramis",
+   "id": 1,
+   "url": "https://static.wikia.nocookie.net/mobile-legends/images/5/57/Faramis_%28Soul_Binder%29.jpg/revision/latest/scale-to-width-down/1000"
+  },
+  {
+   "hero": "Phoveus",
+   "id": 1,
+   "url": "https://static.wikia.nocookie.net/mobile-legends/images/5/5c/Phoveus_Chains_of_Sin.png/revision/latest/scale-to-width-down/1000"
+  },
+  {
+   "hero": "Dori",
+   "id": 1,
+   "url": "https://static.wikia.nocookie.net/mobile-legends/images/8/8b/Dori_%28Shepherd_of_Smiles%29.jpg/revision/latest/scale-to-width-down/1000"
+  },
+  {
+   "hero": "Dori",
+   "id": 2,
+   "url": "https://static.wikia.nocookie.net/mobile-legends/images/7/7d/Dori_%28Seabreeze_Whimsy%29.jpg/revision/latest/scale-to-width-down/1000"
+  }
+ ],
+ "hero": {
+  "Aamon": {
+   "info": {
+    "baseStats": {
+     "hp": "2455",
+     "hpRegen": "8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "115",
+     "physicalDefense": "19",
+     "movementSpeed": "250"
+    },
+    "specialty": "Chase, Magic Damage"
+   }
+  },
+  "Akai": {
+   "info": {
+    "baseStats": {
+     "hp": "2560",
+     "hpRegen": "8.4",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "115",
+     "physicalDefense": "24",
+     "movementSpeed": "260"
+    },
+    "specialty": "Guard, Crowd Control"
+   }
+  },
+  "Aldous": {
+   "info": {
+    "baseStats": {
+     "hp": "2490",
+     "hpRegen": "9.8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "129",
+     "physicalDefense": "21",
+     "movementSpeed": "260"
+    },
+    "specialty": "Burst, Support"
+   }
+  },
+  "Alice": {
+   "info": {
+    "baseStats": {
+     "hp": "2452",
+     "hpRegen": "7.2",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "114",
+     "physicalDefense": "25",
+     "movementSpeed": "240"
+    },
+    "specialty": "Charge, Regen"
+   }
+  },
+  "Alpha": {
+   "info": {
+    "baseStats": {
+     "hp": "2468",
+     "hpRegen": "7.8",
+     "mana": "500",
+     "manaRegen": "6",
+     "physicalAttack": "121",
+     "physicalDefense": "25",
+     "movementSpeed": "260"
+    },
+    "specialty": "Charge, Damage"
+   }
+  },
+  "Alucard": {
+   "info": {
+    "baseStats": {
+     "hp": "2443",
+     "hpRegen": "7.8",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "123",
+     "physicalDefense": "21",
+     "movementSpeed": "260"
+    },
+    "specialty": "Chase, Damage"
+   }
+  },
+  "Angela": {
+   "info": {
+    "baseStats": {
+     "hp": "2300",
+     "hpRegen": "6.8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "115",
+     "physicalDefense": "15",
+     "movementSpeed": "240"
+    },
+    "specialty": "Guard, Support"
+   }
+  },
+  "Argus": {
+   "info": {
+    "baseStats": {
+     "hp": "2600",
+     "hpRegen": "8",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "120",
+     "physicalDefense": "21",
+     "movementSpeed": "260"
+    },
+    "specialty": "Charge, Burst"
+   }
+  },
+  "Arlott": {
+   "info": {
+    "baseStats": {
+     "hp": "2450",
+     "hpRegen": "8",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "120",
+     "physicalDefense": "21",
+     "movementSpeed": "260"
+    },
+    "specialty": "Charge, Burst"
+   }
+  },
+  "Atlas": {
+   "info": {
+    "baseStats": {
+     "hp": "2710",
+     "hpRegen": "8.4",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "135",
+     "physicalDefense": "21",
+     "movementSpeed": "240"
+    },
+    "specialty": "Crowd Control, Initiator"
+   }
+  },
+  "Aulus": {
+   "info": {
+    "baseStats": {
+     "hp": "2500",
+     "hpRegen": "10.2",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "90",
+     "physicalDefense": "20",
+     "movementSpeed": "250"
+    },
+    "specialty": "Damage, Charge"
+   }
+  },
+  "Aurora": {
+   "info": {
+    "baseStats": {
+     "hp": "2380",
+     "hpRegen": "6.8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "110",
+     "physicalDefense": "17",
+     "movementSpeed": "250"
+    },
+    "specialty": "Crowd Control, Poke"
+   }
+  },
+  "Badang": {
+   "info": {
+    "baseStats": {
+     "hp": "2530",
+     "hpRegen": "8",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "111",
+     "physicalDefense": "23",
+     "movementSpeed": "255"
+    },
+    "specialty": "Charge, Burst"
+   }
+  },
+  "Balmond": {
+   "info": {
+    "baseStats": {
+     "hp": "2558",
+     "hpRegen": "9.4",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "119",
+     "physicalDefense": "25",
+     "movementSpeed": "260"
+    },
+    "specialty": "Damage, Regen"
+   }
+  },
+  "Bane": {
+   "info": {
+    "baseStats": {
+     "hp": "2381",
+     "hpRegen": "8.4",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "117",
+     "physicalDefense": "23",
+     "movementSpeed": "260"
+    },
+    "specialty": "Push, Burst"
+   }
+  },
+  "Barats": {
+   "info": {
+    "baseStats": {
+     "hp": "2450",
+     "hpRegen": "8.8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "135",
+     "physicalDefense": "23",
+     "movementSpeed": "268"
+    },
+    "specialty": "Damage, Crowd Control"
+   }
+  },
+  "Baxia": {
+   "info": {
+    "baseStats": {
+     "hp": "2660",
+     "hpRegen": "8.4",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "125",
+     "physicalDefense": "23",
+     "movementSpeed": "240"
+    },
+    "specialty": "Support, Damage"
+   }
+  },
+  "Beatrix": {
+   "info": {
+    "baseStats": {
+     "hp": "2380",
+     "hpRegen": "7.2",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "115",
+     "physicalDefense": "18",
+     "movementSpeed": "245"
+    },
+    "specialty": "Finisher, Damage"
+   }
+  },
+  "Belerick": {
+   "info": {
+    "baseStats": {
+     "hp": "2460",
+     "hpRegen": "8.4",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "110",
+     "physicalDefense": "15",
+     "movementSpeed": "250"
+    },
+    "specialty": "Crowd Control, Regen"
+   }
+  },
+  "Benedetta": {
+   "info": {
+    "baseStats": {
+     "hp": "2410",
+     "hpRegen": "6.6",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "113",
+     "physicalDefense": "18",
+     "movementSpeed": "255"
+    },
+    "specialty": "Chase, Burst"
+   }
+  },
+  "Brody": {
+   "info": {
+    "baseStats": {
+     "hp": "2260",
+     "hpRegen": "7.2",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "105",
+     "physicalDefense": "16",
+     "movementSpeed": "250"
+    },
+    "specialty": "Burst, Finisher"
+   }
+  },
+  "Bruno": {
+   "info": {
+    "baseStats": {
+     "hp": "2320",
+     "hpRegen": "6",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "145",
+     "physicalDefense": "17",
+     "movementSpeed": "245"
+    },
+    "specialty": "Finisher, Burst"
+   }
+  },
+  "Carmilla": {
+   "info": {
+    "baseStats": {
+     "hp": "2419",
+     "hpRegen": "7.8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "126",
+     "physicalDefense": "25",
+     "movementSpeed": "255"
+    },
+    "specialty": "Crowd Control, Damage"
+   }
+  },
+  "Cecilion": {
+   "info": {
+    "baseStats": {
+     "hp": "2380",
+     "hpRegen": "6.8",
+     "mana": "700",
+     "manaRegen": "5.6",
+     "physicalAttack": "105",
+     "physicalDefense": "17",
+     "movementSpeed": "250"
+    },
+    "specialty": "Poke, Burst"
+   }
+  },
+  "Chang'e": {
+   "info": {
+    "baseStats": {
+     "hp": "2320",
+     "hpRegen": "6.8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "115",
+     "physicalDefense": "17",
+     "movementSpeed": "240"
+    },
+    "specialty": "Poke, Burst"
+   }
+  },
+  "Chip": {
+   "info": {
+    "baseStats": {
+     "hp": "2600",
+     "hpRegen": "8.4",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "112",
+     "physicalDefense": "20",
+     "movementSpeed": "260"
+    },
+    "specialty": "Support, Crowd Control"
+   }
+  },
+  "Chou": {
+   "info": {
+    "baseStats": {
+     "hp": "2530",
+     "hpRegen": "7.8",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "121",
+     "physicalDefense": "23",
+     "movementSpeed": "260"
+    },
+    "specialty": "Chase, Control"
+   }
+  },
+  "Cici": {
+   "info": {
+    "baseStats": {
+     "hp": "2431",
+     "hpRegen": "6",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "129",
+     "physicalDefense": "23",
+     "movementSpeed": "250"
+    },
+    "specialty": "Damage, Regen"
+   }
+  },
+  "Claude": {
+   "info": {
+    "baseStats": {
+     "hp": "2380",
+     "hpRegen": "8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "100",
+     "physicalDefense": "18",
+     "movementSpeed": "240"
+    },
+    "specialty": "Burst, Chase"
+   }
+  },
+  "Clint": {
+   "info": {
+    "baseStats": {
+     "hp": "2260",
+     "hpRegen": "7.2",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "120",
+     "physicalDefense": "16",
+     "movementSpeed": "245"
+    },
+    "specialty": "Finisher, Burst"
+   }
+  },
+  "Cyclops": {
+   "info": {
+    "baseStats": {
+     "hp": "2440",
+     "hpRegen": "7.6",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "112",
+     "physicalDefense": "18",
+     "movementSpeed": "240"
+    },
+    "specialty": "Poke, Control"
+   }
+  },
+  "Diggie": {
+   "info": {
+    "baseStats": {
+     "hp": "2468",
+     "hpRegen": "7.2",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "115",
+     "physicalDefense": "20",
+     "movementSpeed": "250"
+    },
+    "specialty": "Guard, Poke"
+   }
+  },
+  "Dori": {
+   "info": {
+    "baseStats": {
+     "hp": "2360",
+     "hpRegen": "7.6",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "112",
+     "physicalDefense": "17",
+     "movementSpeed": "245"
+    },
+    "specialty": "Poke, Control",
+    "price": "32000 599",
+    "lane": "Mid Lane",
+    "role": "Mage",
+    "releaseDate": "2026-12-16",
+    "quote": "\"The stage manager who waves her banner to protect her troupe and the smiles on every face.\"",
+    "portraitIcon": "https://static.wikia.nocookie.net/mobile-legends/images/b/b7/Hero1341-icon.png/revision/latest"
+   },
+   "skill": {
+    "skillCount": 4,
+    "skillType": [
+     "Passive",
+     "Skill 1",
+     "Skill 2",
+     "Ultimate"
+    ],
+    "skillInfo": [
+     {
+      "name": "Merry Mark",
+      "description": "Dori's skill damage applies a mark to targets for 4.5s. Hitting a marked enemy with a skill again detonates the mark, dealing 215 (+15*Hero Level) (+110% Total Magic Power) extra Magic Damage. Each time Dori casts a skill, she gains 30% Movement Speed for 1s.",
+      "icons": [
+       "https://liquipedia.net/commons/images/5/54/Dori_Merry_Mark.png"
+      ]
+     },
+     {
+      "name": "Timid Courage",
+      "description": "Dori gains a 300 (+150% Total Magic Power) shield for 3s, knocking back nearby enemies and dealing 250 (+80% Total Magic Power) Magic Damage.",
+      "icons": [
+       "https://liquipedia.net/commons/images/2/25/Dori_Timid_Courage.png"
+      ]
+     },
+     {
+      "name": "Banner Twirl",
+      "description": "After a short delay, Dori deals 300 (+120% Total Magic Power) Magic Damage to enemies in a ring around her, slowing them by 15% for 1.5s.",
+      "icons": [
+       "https://liquipedia.net/commons/images/4/4b/Dori_Banner_Twirl.png"
+      ]
+     },
+     {
+      "name": "Starlit Parade",
+      "description": "After a short delay, Dori deals 360 (+150% Total Magic Power) Magic Damage to enemies in a large ring area, stunning them for 1s.",
+      "icons": [
+       "https://liquipedia.net/commons/images/7/73/Dori_Starlit_Parade.png"
+      ]
+     }
+    ]
+   }
+  },
+  "Dyrroth": {
+   "info": {
+    "baseStats": {
+     "hp": "2580",
+     "hpRegen": "8.2",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "117",
+     "physicalDefense": "22",
+     "movementSpeed": "265"
+    },
+    "specialty": "Charge, Burst"
+   }
+  },
+  "Edith": {
+   "info": {
+    "baseStats": {
+     "hp": "2440",
+     "hpRegen": "9",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "110",
+     "physicalDefense": "17",
+     "movementSpeed": "255"
+    },
+    "specialty": "Control, Burst"
+   }
+  },
+  "Esmeralda": {
+   "info": {
+    "baseStats": {
+     "hp": "2660",
+     "hpRegen": "7.2",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "114",
+     "physicalDefense": "21",
+     "movementSpeed": "240"
+    },
+    "specialty": "Regen, Mixed Damage"
+   }
+  },
+  "Estes": {
+   "info": {
+    "baseStats": {
+     "hp": "2221",
+     "hpRegen": "7.2",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "120",
+     "physicalDefense": "13",
+     "movementSpeed": "240"
+    },
+    "specialty": "Regen, Guard"
+   }
+  },
+  "Eudora": {
+   "info": {
+    "baseStats": {
+     "hp": "2440",
+     "hpRegen": "7.6",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "112",
+     "physicalDefense": "18",
+     "movementSpeed": "250"
+    },
+    "specialty": "Control, Burst"
+   }
+  },
+  "Fanny": {
+   "info": {
+    "baseStats": {
+     "hp": "2267",
+     "hpRegen": "6.6",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "126",
+     "physicalDefense": "16",
+     "movementSpeed": "265"
+    },
+    "specialty": "Chase, Finisher"
+   }
+  },
+  "Faramis": {
+   "info": {
+    "baseStats": {
+     "hp": "2500",
+     "hpRegen": "6.8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "118",
+     "physicalDefense": "20",
+     "movementSpeed": "240"
+    },
+    "specialty": "Guard, Charge"
+   }
+  },
+  "Floryn": {
+   "info": {
+    "baseStats": {
+     "hp": "2280",
+     "hpRegen": "7.6",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "119",
+     "physicalDefense": "12",
+     "movementSpeed": "240"
+    },
+    "specialty": "Poke, Guard"
+   }
+  },
+  "Franco": {
+   "info": {
+    "baseStats": {
+     "hp": "2600",
+     "hpRegen": "9.2",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "116",
+     "physicalDefense": "25",
+     "movementSpeed": "260"
+    },
+    "specialty": "Initiator, Control"
+   }
+  },
+  "Fredrinn": {
+   "info": {
+    "baseStats": {
+     "hp": "2500",
+     "hpRegen": "6.4",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "125",
+     "physicalDefense": "20",
+     "movementSpeed": "260"
+    },
+    "specialty": "Damage, Chase"
+   }
+  },
+  "Freya": {
+   "info": {
+    "baseStats": {
+     "hp": "2550",
+     "hpRegen": "9.8",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "120",
+     "physicalDefense": "22",
+     "movementSpeed": "260"
+    },
+    "specialty": "Chase, Damage"
+   }
+  },
+  "Gatotkaca": {
+   "info": {
+    "baseStats": {
+     "hp": "2600",
+     "hpRegen": "8.4",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "128",
+     "physicalDefense": "15",
+     "movementSpeed": "260"
+    },
+    "specialty": "Crowd Control, Burst"
+   }
+  },
+  "Gloo": {
+   "info": {
+    "baseStats": {
+     "hp": "2710",
+     "hpRegen": "12.4",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "120",
+     "physicalDefense": "18",
+     "movementSpeed": "245"
+    },
+    "specialty": "Regen, Control"
+   }
+  },
+  "Gord": {
+   "info": {
+    "baseStats": {
+     "hp": "2380",
+     "hpRegen": "6.4",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "110",
+     "physicalDefense": "17",
+     "movementSpeed": "250"
+    },
+    "specialty": "Poke, Burst"
+   }
+  },
+  "Granger": {
+   "info": {
+    "baseStats": {
+     "hp": "2260",
+     "hpRegen": "5.4",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "116",
+     "physicalDefense": "15",
+     "movementSpeed": "240"
+    },
+    "specialty": "Burst, Finisher"
+   }
+  },
+  "Grock": {
+   "info": {
+    "baseStats": {
+     "hp": "2819",
+     "hpRegen": "8.4",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "135",
+     "physicalDefense": "21",
+     "movementSpeed": "260"
+    },
+    "specialty": "Crowd Control, Initiator"
+   }
+  },
+  "Guinevere": {
+   "info": {
+    "baseStats": {
+     "hp": "2350",
+     "hpRegen": "7.8",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "126",
+     "physicalDefense": "18",
+     "movementSpeed": "260"
+    },
+    "specialty": "Burst, Magic Damage"
+   }
+  },
+  "Gusion": {
+   "info": {
+    "baseStats": {
+     "hp": "2419",
+     "hpRegen": "7.8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "119",
+     "physicalDefense": "18",
+     "movementSpeed": "260"
+    },
+    "specialty": "Burst, Magic Damage"
+   }
+  },
+  "Hanabi": {
+   "info": {
+    "baseStats": {
+     "hp": "2260",
+     "hpRegen": "6",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "111",
+     "physicalDefense": "17",
+     "movementSpeed": "245"
+    },
+    "specialty": "Finisher, Damage"
+   }
+  },
+  "Hanzo": {
+   "info": {
+    "baseStats": {
+     "hp": "2594",
+     "hpRegen": "7",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "108",
+     "physicalDefense": "17",
+     "movementSpeed": "260"
+    },
+    "specialty": "Burst, Poke"
+   }
+  },
+  "Harith": {
+   "info": {
+    "baseStats": {
+     "hp": "2260",
+     "hpRegen": "7.2",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "115",
+     "physicalDefense": "17",
+     "movementSpeed": "240"
+    },
+    "specialty": "Chase, Damage"
+   }
+  },
+  "Harley": {
+   "info": {
+    "baseStats": {
+     "hp": "2380",
+     "hpRegen": "7.2",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "114",
+     "physicalDefense": "19",
+     "movementSpeed": "240"
+    },
+    "specialty": "Burst, Poke"
+   }
+  },
+  "Hayabusa": {
+   "info": {
+    "baseStats": {
+     "hp": "2270",
+     "hpRegen": "7.4",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "117",
+     "physicalDefense": "17",
+     "movementSpeed": "260"
+    },
+    "specialty": "Chase, Burst"
+   }
+  },
+  "Helcurt": {
+   "info": {
+    "baseStats": {
+     "hp": "2440",
+     "hpRegen": "7",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "121",
+     "physicalDefense": "17",
+     "movementSpeed": "255"
+    },
+    "specialty": "Push, Burst"
+   }
+  },
+  "Hilda": {
+   "info": {
+    "baseStats": {
+     "hp": "2680",
+     "hpRegen": "8.4",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "123",
+     "physicalDefense": "24",
+     "movementSpeed": "260"
+    },
+    "specialty": "Damage, Regen"
+   }
+  },
+  "Hirara": {
+   "info": {
+    "baseStats": {
+     "hp": "2440",
+     "hpRegen": "6.6",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "125",
+     "physicalDefense": "18",
+     "movementSpeed": "260"
+    },
+    "specialty": "Chase, Finisher",
+    "price": "32000 599",
+    "lane": "Jungle",
+    "role": "Assassin",
+    "releaseDate": "2026-06-17",
+    "quote": "\"Even the fullest bloom hails before the scattering petals.\"",
+    "portraitIcon": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_16_1235_1/100_71224844b111f09367df00e4f9b97753.png"
+   },
+   "skill": {
+    "skillCount": 5,
+    "skillType": [
+     "Passive",
+     "Skill 1",
+     "Skill 1 (combo)",
+     "Skill 2",
+     "Skill 2 (combo)"
+    ],
+    "skillInfo": [
+     {
+      "name": "Twin Fans: Ukifune",
+      "description": "Hirara has only two skills, representing her two weapons: Meisen-e and Kaerazu. Drag one skill onto the other to cast a combo skill. Hirara has 2 Crimson / Death Energy. Casting a combo skill consumes 1 Crimson / Death Energy. Energy recovery time is the same as the cooldown of Meisen-e. Consuming Energy interrupts the recovery process. Hirara only deals 30(+4*Hero Level)% damage to minions.",
+      "icons": [
+       "https://liquipedia.net/commons/images/d/dc/Hirara_Twin_Fans_Ukifune.png"
+      ]
+     },
+     {
+      "name": "Meisen-e",
+      "description": "Hirara rides the waves using Meisen-e, performing up to two joystick dashes (the first dash goes in her facing direction). She deals 150 (+50% Extra Physical Attack) Physical Damage to enemies hit.",
+      "icons": [
+       "https://liquipedia.net/commons/images/4/4b/Hirara_Meisen-e.png"
+      ]
+     },
+     {
+      "name": "Infernal Torrent",
+      "description": "Hirara enhances Meisen-e with the power of Kaerazu to cast a combo skill. After casting the first joystick dash of Meisen-e, she spins, dealing 2.5 times the Crimson Maple damage and immobilizing enemies for 0.8s.",
+      "icons": [
+       "https://liquipedia.net/commons/images/3/34/Hirara_Infernal_Torrent.png"
+      ]
+     },
+     {
+      "name": "Kaerazu",
+      "description": "Hirara uses Kaerazu to unleash the Crimson Maple, dealing 150 (+65% Extra Physical Attack) Physical Damage to enemies in a fan-shaped area. After a short delay, she deals damage again at the target location, dealing 2 times the initial Crimson Maple damage.",
+      "icons": [
+       "https://liquipedia.net/commons/images/9/91/Hirara_Kaerazu.png"
+      ]
+     },
+     {
+      "name": "Falling Maple",
+      "description": "Hirara enhances Kaerazu with the power of Meisen-e to cast a combo skill. She becomes untargetable and immobilized for up to 1s. After 0.6s, she deals 3 times Crimson Maple damage, and can then cast the second joystick dash of Meisen-e to end these states early.",
+      "icons": [
+       "https://liquipedia.net/commons/images/8/86/Hirara_Falling_Maple.png"
+      ]
+     }
+    ]
+   }
+  },
+  "Hylos": {
+   "info": {
+    "baseStats": {
+     "hp": "2700",
+     "hpRegen": "18.4",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "105",
+     "physicalDefense": "17",
+     "movementSpeed": "260"
+    },
+    "specialty": "Guard, Initiator"
+   }
+  },
+  "Irithel": {
+   "info": {
+    "baseStats": {
+     "hp": "2260",
+     "hpRegen": "7",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "125",
+     "physicalDefense": "16",
+     "movementSpeed": "260"
+    },
+    "specialty": "Finisher, Burst"
+   }
+  },
+  "Ixia": {
+   "info": {
+    "baseStats": {
+     "hp": "2260",
+     "hpRegen": "8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "100",
+     "physicalDefense": "16",
+     "movementSpeed": "250"
+    },
+    "specialty": "Finisher, Damage"
+   }
+  },
+  "Jawhead": {
+   "info": {
+    "baseStats": {
+     "hp": "2480",
+     "hpRegen": "7.8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "119",
+     "physicalDefense": "24",
+     "movementSpeed": "255"
+    },
+    "specialty": "Charge, Burst"
+   }
+  },
+  "Johnson": {
+   "info": {
+    "baseStats": {
+     "hp": "2700",
+     "hpRegen": "8.4",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "120",
+     "physicalDefense": "27",
+     "movementSpeed": "255"
+    },
+    "specialty": "Support, Crowd Control"
+   }
+  },
+  "Joy": {
+   "info": {
+    "baseStats": {
+     "hp": "2519",
+     "hpRegen": "7.8",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "119",
+     "physicalDefense": "20",
+     "movementSpeed": "260"
+    },
+    "specialty": "Chase, Damage"
+   }
+  },
+  "Julian": {
+   "info": {
+    "baseStats": {
+     "hp": "2700",
+     "hpRegen": "7.8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "128",
+     "physicalDefense": "24",
+     "movementSpeed": "262"
+    },
+    "specialty": "Chase, Magic Damage"
+   }
+  },
+  "Kadita": {
+   "info": {
+    "baseStats": {
+     "hp": "2440",
+     "hpRegen": "7.2",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "105",
+     "physicalDefense": "18",
+     "movementSpeed": "240"
+    },
+    "specialty": "Burst, Charge"
+   }
+  },
+  "Kagura": {
+   "info": {
+    "baseStats": {
+     "hp": "2380",
+     "hpRegen": "7",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "118",
+     "physicalDefense": "17",
+     "movementSpeed": "240"
+    },
+    "specialty": "Poke, Finisher"
+   }
+  },
+  "Kaja": {
+   "info": {
+    "baseStats": {
+     "hp": "2440",
+     "hpRegen": "10.4",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "120",
+     "physicalDefense": "22",
+     "movementSpeed": "240"
+    },
+    "specialty": "Initiator, Charge"
+   }
+  },
+  "Kalea": {
+   "info": {
+    "baseStats": {
+     "hp": "2500",
+     "hpRegen": "7.8",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "126",
+     "physicalDefense": "18",
+     "movementSpeed": "260"
+    },
+    "specialty": "Control, Regen"
+   }
+  },
+  "Karina": {
+   "info": {
+    "baseStats": {
+     "hp": "2474",
+     "hpRegen": "7.8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "121",
+     "physicalDefense": "20",
+     "movementSpeed": "260"
+    },
+    "specialty": "Finisher, Magic Damage"
+   }
+  },
+  "Karrie": {
+   "info": {
+    "baseStats": {
+     "hp": "2320",
+     "hpRegen": "8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "120",
+     "physicalDefense": "17",
+     "movementSpeed": "240"
+    },
+    "specialty": "Finisher, Damage"
+   }
+  },
+  "Khaleed": {
+   "info": {
+    "baseStats": {
+     "hp": "2600",
+     "hpRegen": "7",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "109",
+     "physicalDefense": "23",
+     "movementSpeed": "250"
+    },
+    "specialty": "Damage, Regen"
+   }
+  },
+  "Khufra": {
+   "info": {
+    "baseStats": {
+     "hp": "2670",
+     "hpRegen": "9.4",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "117",
+     "physicalDefense": "19",
+     "movementSpeed": "255"
+    },
+    "specialty": "Initiator, Crowd Control"
+   }
+  },
+  "Kimmy": {
+   "info": {
+    "baseStats": {
+     "hp": "2380",
+     "hpRegen": "8",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "100",
+     "physicalDefense": "17",
+     "movementSpeed": "245"
+    },
+    "specialty": "Damage, Magic Damage"
+   }
+  },
+  "Lancelot": {
+   "info": {
+    "baseStats": {
+     "hp": "2390",
+     "hpRegen": "7",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "124",
+     "physicalDefense": "16",
+     "movementSpeed": "260"
+    },
+    "specialty": "Chase, Burst"
+   }
+  },
+  "Lapu-Lapu": {
+   "info": {
+    "baseStats": {
+     "hp": "2450",
+     "hpRegen": "7",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "119",
+     "physicalDefense": "21",
+     "movementSpeed": "260"
+    },
+    "specialty": "Chase, Burst"
+   }
+  },
+  "Layla": {
+   "info": {
+    "baseStats": {
+     "hp": "2320",
+     "hpRegen": "5.4",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "133",
+     "physicalDefense": "17",
+     "movementSpeed": "250"
+    },
+    "specialty": "Finisher, Damage"
+   }
+  },
+  "Leomord": {
+   "info": {
+    "baseStats": {
+     "hp": "2560",
+     "hpRegen": "7",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "126",
+     "physicalDefense": "21",
+     "movementSpeed": "240"
+    },
+    "specialty": "Chase, Burst"
+   }
+  },
+  "Lesley": {
+   "info": {
+    "baseStats": {
+     "hp": "2260",
+     "hpRegen": "7.2",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "145",
+     "physicalDefense": "15",
+     "movementSpeed": "240"
+    },
+    "specialty": "Finisher, Burst"
+   }
+  },
+  "Ling": {
+   "info": {
+    "baseStats": {
+     "hp": "2369",
+     "hpRegen": "7.8",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "125",
+     "physicalDefense": "18",
+     "movementSpeed": "260"
+    },
+    "specialty": "Chase, Burst"
+   }
+  },
+  "Lolita": {
+   "info": {
+    "baseStats": {
+     "hp": "2342",
+     "hpRegen": "9.6",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "115",
+     "physicalDefense": "20",
+     "movementSpeed": "260"
+    },
+    "specialty": "Guard, Crowd Control"
+   }
+  },
+  "Lukas": {
+   "info": {
+    "baseStats": {
+     "hp": "2550",
+     "hpRegen": "8",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "119",
+     "physicalDefense": "21",
+     "movementSpeed": "260"
+    },
+    "specialty": "Regen, Damage"
+   }
+  },
+  "Lunox": {
+   "info": {
+    "baseStats": {
+     "hp": "2440",
+     "hpRegen": "6.8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "115",
+     "physicalDefense": "18",
+     "movementSpeed": "240"
+    },
+    "specialty": "Burst, Damage"
+   }
+  },
+  "Luo Yi": {
+   "info": {
+    "baseStats": {
+     "hp": "2440",
+     "hpRegen": "7.2",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "107",
+     "physicalDefense": "18",
+     "movementSpeed": "250"
+    },
+    "specialty": "Support, Crowd Control"
+   }
+  },
+  "Lylia": {
+   "info": {
+    "baseStats": {
+     "hp": "2380",
+     "hpRegen": "6.8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "113",
+     "physicalDefense": "17",
+     "movementSpeed": "245"
+    },
+    "specialty": "Push, Damage"
+   }
+  },
+  "Marcel": {
+   "info": {
+    "baseStats": {
+     "hp": "2950",
+     "hpRegen": "22.4",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "115",
+     "physicalDefense": "30",
+     "movementSpeed": "260"
+    },
+    "specialty": "Crowd Control, Support"
+   }
+  },
+  "Martis": {
+   "info": {
+    "baseStats": {
+     "hp": "2560",
+     "hpRegen": "7",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "128",
+     "physicalDefense": "25",
+     "movementSpeed": "260"
+    },
+    "specialty": "Finisher, Charge"
+   }
+  },
+  "Masha": {
+   "info": {
+    "baseStats": {
+     "hp": "1100",
+     "hpRegen": "3.8",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "110",
+     "physicalDefense": "15",
+     "movementSpeed": "250"
+    },
+    "specialty": "Push, Damage"
+   }
+  },
+  "Mathilda": {
+   "info": {
+    "baseStats": {
+     "hp": "2530",
+     "hpRegen": "6.8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "120",
+     "physicalDefense": "22",
+     "movementSpeed": "252"
+    },
+    "specialty": "Initiator, Guard"
+   }
+  },
+  "Melissa": {
+   "info": {
+    "baseStats": {
+     "hp": "2320",
+     "hpRegen": "6.6",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "123",
+     "physicalDefense": "17",
+     "movementSpeed": "240"
+    },
+    "specialty": "Finisher, Damage"
+   }
+  },
+  "Minotaur": {
+   "info": {
+    "baseStats": {
+     "hp": "2750",
+     "hpRegen": "8.8",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "123",
+     "physicalDefense": "23",
+     "movementSpeed": "260"
+    },
+    "specialty": "Crowd Control"
+   }
+  },
+  "Minsitthar": {
+   "info": {
+    "baseStats": {
+     "hp": "2520",
+     "hpRegen": "7.4",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "121",
+     "physicalDefense": "23",
+     "movementSpeed": "260"
+    },
+    "specialty": "Initiator, Crowd Control"
+   }
+  },
+  "Miya": {
+   "info": {
+    "baseStats": {
+     "hp": "2320",
+     "hpRegen": "6",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "115",
+     "physicalDefense": "17",
+     "movementSpeed": "250"
+    },
+    "specialty": "Finisher, Damage"
+   }
+  },
+  "Moskov": {
+   "info": {
+    "baseStats": {
+     "hp": "2380",
+     "hpRegen": "6.4",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "125",
+     "physicalDefense": "18",
+     "movementSpeed": "240"
+    },
+    "specialty": "Finisher, Chase"
+   }
+  },
+  "Nana": {
+   "info": {
+    "baseStats": {
+     "hp": "2380",
+     "hpRegen": "6.8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "115",
+     "physicalDefense": "17",
+     "movementSpeed": "250"
+    },
+    "specialty": "Poke, Burst"
+   }
+  },
+  "Natalia": {
+   "info": {
+    "baseStats": {
+     "hp": "2480",
+     "hpRegen": "7",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "121",
+     "physicalDefense": "18",
+     "movementSpeed": "260"
+    },
+    "specialty": "Chase, Finisher"
+   }
+  },
+  "Natan": {
+   "info": {
+    "baseStats": {
+     "hp": "2260",
+     "hpRegen": "6",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "107",
+     "physicalDefense": "16",
+     "movementSpeed": "245"
+    },
+    "specialty": "Burst, Magic Damage"
+   }
+  },
+  "Nolan": {
+   "info": {
+    "baseStats": {
+     "hp": "2390",
+     "hpRegen": "7",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "124",
+     "physicalDefense": "16",
+     "movementSpeed": "260"
+    },
+    "specialty": "Chase, Burst"
+   }
+  },
+  "Novaria": {
+   "info": {
+    "baseStats": {
+     "hp": "2260",
+     "hpRegen": "6.8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "115",
+     "physicalDefense": "15",
+     "movementSpeed": "240"
+    },
+    "specialty": "Burst, Poke"
+   }
+  },
+  "Obsidia": {
+   "info": {
+    "baseStats": {
+     "hp": "2320",
+     "hpRegen": "6",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "120",
+     "physicalDefense": "17",
+     "movementSpeed": "240"
+    },
+    "specialty": "Finisher, Damage"
+   }
+  },
+  "Odette": {
+   "info": {
+    "baseStats": {
+     "hp": "2440",
+     "hpRegen": "6.8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "105",
+     "physicalDefense": "18",
+     "movementSpeed": "250"
+    },
+    "specialty": "Burst, Poke"
+   }
+  },
+  "Paquito": {
+   "info": {
+    "baseStats": {
+     "hp": "2620",
+     "hpRegen": "9.8",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "121",
+     "physicalDefense": "22",
+     "movementSpeed": "260"
+    },
+    "specialty": "Chase, Damage"
+   }
+  },
+  "Pharsa": {
+   "info": {
+    "baseStats": {
+     "hp": "2320",
+     "hpRegen": "6.8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "109",
+     "physicalDefense": "16",
+     "movementSpeed": "240"
+    },
+    "specialty": "Burst, Poke"
+   }
+  },
+  "Phoveus": {
+   "info": {
+    "baseStats": {
+     "hp": "2650",
+     "hpRegen": "10.8",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "132",
+     "physicalDefense": "25",
+     "movementSpeed": "252"
+    },
+    "specialty": "Regen, Damage"
+   }
+  },
+  "Popol and Kupa": {
+   "info": {
+    "baseStats": {
+     "hp": "2260",
+     "hpRegen": "6",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "100",
+     "physicalDefense": "16",
+     "movementSpeed": "250"
+    },
+    "specialty": "Push, Burst"
+   }
+  },
+  "Rafaela": {
+   "info": {
+    "baseStats": {
+     "hp": "2320",
+     "hpRegen": "7.2",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "117",
+     "physicalDefense": "15",
+     "movementSpeed": "245"
+    },
+    "specialty": "Regen, Guard"
+   }
+  },
+  "Roger": {
+   "info": {
+    "baseStats": {
+     "hp": "2530",
+     "hpRegen": "7.2",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "128",
+     "physicalDefense": "22",
+     "movementSpeed": "240"
+    },
+    "specialty": "Finisher, Burst"
+   }
+  },
+  "Ruby": {
+   "info": {
+    "baseStats": {
+     "hp": "2331",
+     "hpRegen": "6",
+     "mana": "500",
+     "manaRegen": "6",
+     "physicalAttack": "129",
+     "physicalDefense": "18",
+     "movementSpeed": "260"
+    },
+    "specialty": "Crowd Control, Regen"
+   }
+  },
+  "Saber": {
+   "info": {
+    "baseStats": {
+     "hp": "2500",
+     "hpRegen": "7",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "118",
+     "physicalDefense": "20",
+     "movementSpeed": "260"
+    },
+    "specialty": "Charge, Finisher"
+   }
+  },
+  "Selena": {
+   "info": {
+    "baseStats": {
+     "hp": "2401",
+     "hpRegen": "6.8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "110",
+     "physicalDefense": "15",
+     "movementSpeed": "240"
+    },
+    "specialty": "Initiator, Finisher"
+   }
+  },
+  "Silvanna": {
+   "info": {
+    "baseStats": {
+     "hp": "2650",
+     "hpRegen": "7.8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "126",
+     "physicalDefense": "22",
+     "movementSpeed": "255"
+    },
+    "specialty": "Initiator, Magic Damage"
+   }
+  },
+  "Sora": {
+   "info": {
+    "baseStats": {
+     "hp": "2800",
+     "hpRegen": "10.8",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "132",
+     "physicalDefense": "25",
+     "movementSpeed": "252"
+    },
+    "specialty": "Charge, Burst"
+   }
+  },
+  "Sun": {
+   "info": {
+    "baseStats": {
+     "hp": "2500",
+     "hpRegen": "8.2",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "114",
+     "physicalDefense": "23",
+     "movementSpeed": "260"
+    },
+    "specialty": "Push, Damage"
+   }
+  },
+  "Suyou": {
+   "info": {
+    "baseStats": {
+     "hp": "2390",
+     "hpRegen": "7",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "124",
+     "physicalDefense": "16",
+     "movementSpeed": "225"
+    },
+    "specialty": "Chase, Burst"
+   }
+  },
+  "Terizla": {
+   "info": {
+    "baseStats": {
+     "hp": "2619",
+     "hpRegen": "10.8",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "129",
+     "physicalDefense": "19",
+     "movementSpeed": "255"
+    },
+    "specialty": "Burst, Crowd Control"
+   }
+  },
+  "Thamuz": {
+   "info": {
+    "baseStats": {
+     "hp": "2580",
+     "hpRegen": "7.4",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "107",
+     "physicalDefense": "17",
+     "movementSpeed": "250"
+    },
+    "specialty": "Chase, Damage"
+   }
+  },
+  "Tigreal": {
+   "info": {
+    "baseStats": {
+     "hp": "2581",
+     "hpRegen": "8.4",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "112",
+     "physicalDefense": "25",
+     "movementSpeed": "260"
+    },
+    "specialty": "Crowd Control"
+   }
+  },
+  "Uranus": {
+   "info": {
+    "baseStats": {
+     "hp": "2380",
+     "hpRegen": "6.4",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "115",
+     "physicalDefense": "19",
+     "movementSpeed": "260"
+    },
+    "specialty": "Regen"
+   }
+  },
+  "Vale": {
+   "info": {
+    "baseStats": {
+     "hp": "2380",
+     "hpRegen": "6.8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "115",
+     "physicalDefense": "17",
+     "movementSpeed": "250"
+    },
+    "specialty": "Burst, Crowd Control"
+   }
+  },
+  "Valentina": {
+   "info": {
+    "baseStats": {
+     "hp": "2500",
+     "hpRegen": "7.2",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "115",
+     "physicalDefense": "20",
+     "movementSpeed": "240"
+    },
+    "specialty": "Burst, Finisher"
+   }
+  },
+  "Valir": {
+   "info": {
+    "baseStats": {
+     "hp": "2380",
+     "hpRegen": "6.8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "105",
+     "physicalDefense": "17",
+     "movementSpeed": "250"
+    },
+    "specialty": "Damage, Guard"
+   }
+  },
+  "Vexana": {
+   "info": {
+    "baseStats": {
+     "hp": "2380",
+     "hpRegen": "7.6",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "112",
+     "physicalDefense": "17",
+     "movementSpeed": "250"
+    },
+    "specialty": "Poke, Control"
+   }
+  },
+  "Wanwan": {
+   "info": {
+    "baseStats": {
+     "hp": "2320",
+     "hpRegen": "5.4",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "110",
+     "physicalDefense": "17",
+     "movementSpeed": "240"
+    },
+    "specialty": "Finisher, Burst"
+   }
+  },
+  "X.Borg": {
+   "info": {
+    "baseStats": {
+     "hp": "917",
+     "hpRegen": "7.8",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "117",
+     "physicalDefense": "25",
+     "movementSpeed": "260"
+    },
+    "specialty": "Regen, Burst"
+   }
+  },
+  "Xavier": {
+   "info": {
+    "baseStats": {
+     "hp": "2380",
+     "hpRegen": "6.8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "111",
+     "physicalDefense": "17",
+     "movementSpeed": "250"
+    },
+    "specialty": "Damage, Guard"
+   }
+  },
+  "Yi Sun-shin": {
+   "info": {
+    "baseStats": {
+     "hp": "2320",
+     "hpRegen": "7.2",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "110",
+     "physicalDefense": "22",
+     "movementSpeed": "250"
+    },
+    "specialty": "Finisher, Chase"
+   }
+  },
+  "Yin": {
+   "info": {
+    "baseStats": {
+     "hp": "2400",
+     "hpRegen": "9.8",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "109",
+     "physicalDefense": "21",
+     "movementSpeed": "252"
+    },
+    "specialty": "Burst, Control"
+   }
+  },
+  "Yu Zhong": {
+   "info": {
+    "baseStats": {
+     "hp": "2520",
+     "hpRegen": "11.8",
+     "mana": "",
+     "manaRegen": "",
+     "physicalAttack": "129",
+     "physicalDefense": "21",
+     "movementSpeed": "245"
+    },
+    "specialty": "Regen, Damage"
+   }
+  },
+  "Yve": {
+   "info": {
+    "baseStats": {
+     "hp": "2320",
+     "hpRegen": "7.2",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "115",
+     "physicalDefense": "16",
+     "movementSpeed": "245"
+    },
+    "specialty": "Burst, Poke"
+   }
+  },
+  "Zetian": {
+   "info": {
+    "baseStats": {
+     "hp": "2380",
+     "hpRegen": "6.8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "95",
+     "physicalDefense": "17",
+     "movementSpeed": "240"
+    },
+    "specialty": "Damage, Crowd Control"
+   }
+  },
+  "Zhask": {
+   "info": {
+    "baseStats": {
+     "hp": "2380",
+     "hpRegen": "6.8",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "107",
+     "physicalDefense": "17",
+     "movementSpeed": "250"
+    },
+    "specialty": "Chase, Damage"
+   }
+  },
+  "Zhuxin": {
+   "info": {
+    "baseStats": {
+     "hp": "2440",
+     "hpRegen": "7.2",
+     "mana": "1200",
+     "manaRegen": "9.6",
+     "physicalAttack": "115",
+     "physicalDefense": "18",
+     "movementSpeed": "245"
+    },
+    "specialty": "Damage, Crowd Control"
+   }
+  },
+  "Zilong": {
+   "info": {
+    "baseStats": {
+     "hp": "2511",
+     "hpRegen": "7",
+     "mana": "500",
+     "manaRegen": "4",
+     "physicalAttack": "123",
+     "physicalDefense": "25",
+     "movementSpeed": "265"
+    },
+    "specialty": "Chase, Damage"
+   }
+  }
+ }
+}

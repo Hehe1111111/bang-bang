@@ -4,10 +4,11 @@ Usage: skins.py [--dry]
 Each hero page on mobile-legends.fandom.com lists its skins under "Splash art" and "Painted skins".
 Skins the catalog lacks are appended without a package; curate.py gives them one when it turns up.
 Pictures that are dead or hosted in somebody's GitHub repo are replaced by the wiki's copy.
-Nothing is removed or renamed. If the wiki cannot be read, the catalog stays as it is.
+Nothing is removed or renamed, and what data/fixes.json removed or renamed is not added again. If the wiki cannot be read, the catalog stays as it is.
 """
 import difflib, sys, unicodedata
 from common import *
+from fixes import dropped_names, fixes
 
 WIKI = "https://mobile-legends.fandom.com/api.php?format=json&"
 SECTION = re.compile(r"^=+\s*(.+?)\s*=+\s*$", re.M)
@@ -118,8 +119,11 @@ def image_urls(files, width=1000):
 def plan(heroes, texts):
     """-> (new skins [(hero, name, file, type)], pictures [(hero, skin, file)])"""
     new, pics = [], []
+    fix = fixes()
     for h in heroes:
         name = h["heroInfo"]["name"]; found = gallery(texts.get(name, ""))
+        gone = {flat(n, name) for n in dropped_names(name, fix)} - {flat(s["name"], name) for s in h["skins"]}
+        found = [f for f in found if flat(f[0], name) not in gone]
         hit, rest = pair(name, h["skins"], found)
         pics += [(h, h["skins"][i], found[j][1]) for i, j in hit.items() if weak(h["skins"][i].get("image"))]
         seen = set()

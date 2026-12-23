@@ -7,12 +7,14 @@
       "price": "32000 599",
       "lane": "Jungle",
       "role": "Assassin",
-      "specialty": "ChaseMagic Damage",
+      "specialty": "Chase, Magic Damage",
       "quote": "\"It is better to be feared than loved, if you cannot both.\"",
       "releaseDate": "2021-10-25",
       "baseStats": {
-        "hp": "26148",
-        "mana": "4554.2",
+        "hp": "2455",
+        "hpRegen": "8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "115",
         "physicalDefense": "19",
         "movementSpeed": "250"
@@ -152,12 +154,14 @@
       "price": "32000",
       "lane": "Roam",
       "role": "Tank",
-      "specialty": "GuardCrowd Control",
+      "specialty": "Guard, Crowd Control",
       "quote": "\"Now Akai enters the scene!\"",
       "releaseDate": "2016",
       "baseStats": {
-        "hp": "26698.4",
-        "mana": "4222.4",
+        "hp": "2560",
+        "hpRegen": "8.4",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "115",
         "physicalDefense": "24",
         "movementSpeed": "260"
@@ -379,12 +383,14 @@
       "price": "32000 599",
       "lane": "Exp Lane",
       "role": "Fighter",
-      "specialty": "BurstSupport",
+      "specialty": "Burst, Support",
       "quote": "No quote.",
       "releaseDate": "2018",
       "baseStats": {
-        "hp": "26689.8",
-        "mana": "4053.6",
+        "hp": "2490",
+        "hpRegen": "9.8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "129",
         "physicalDefense": "21",
         "movementSpeed": "260"
@@ -495,12 +501,6 @@
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8d/Aldous_Fathom_Terror.png/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 10
-      },
-      {
-        "name": "Realm Watcher",
-        "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a7/Aldous_%28Realm_Watcher%29.jpg/revision/latest/scale-to-width-down/1000?cb=20211214153755",
-        "type": "Collector Skin (Optimized)",
-        "id": 11
       }
     ],
     "defaultSkins": [
@@ -511,10 +511,6 @@
       {
         "skinInfo": 12,
         "sc": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/aldous-oni-kabuto.zip"
-      },
-      {
-        "skinInfo": 11,
-        "sc": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/aldous-realm-watcher-optimized.zip"
       },
       {
         "skinInfo": 3,
@@ -583,14 +579,16 @@
       "price": "15000 399",
       "lane": "Exp Lane",
       "role": "Tank Mage",
-      "specialty": "ChargeRegen",
+      "specialty": "Charge, Regen",
       "quote": "\"My kiss grants you immortality or death.\"",
       "releaseDate": "2016",
       "baseStats": {
-        "hp": "25737.2",
-        "mana": "4933.6",
+        "hp": "2452",
+        "hpRegen": "7.2",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "114",
-        "physicalDefense": "21",
+        "physicalDefense": "25",
         "movementSpeed": "240"
       }
     },
@@ -681,64 +679,9 @@
         "image": "https://liquipedia.net/commons/images/thumb/b/b3/Alice_Darknet_Temptress_Skin.jpg/475px-Alice_Darknet_Temptress_Skin.jpg",
         "type": "Epic Skin",
         "id": 8
-      },
-      {
-        "name": "Wizardy Teacher (Optimized)",
-        "image": "https://liquipedia.net/commons/images/thumb/3/3e/Alice_Wizardy_Teacher_Skin.jpg/475px-Alice_Wizardy_Teacher_Skin.jpg",
-        "type": "Updated Skin",
-        "id": 9
       }
     ],
-    "skinToSkin": [
-      [
-        {
-          "skinInfo": 5,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/alice/alice-backup.zip"
-        },
-        {
-          "skinInfo": 9,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/alice/divine-to-wizardy.zip"
-        }
-      ],
-      [
-        {
-          "skinInfo": 7,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/alice/alice-backup.zip"
-        },
-        {
-          "skinInfo": 2,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/alice/impress-to-dreaming.zip"
-        },
-        {
-          "skinInfo": 9,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/alice/impress-to-wizardy.zip"
-        }
-      ],
-      [
-        {
-          "skinInfo": 3,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/alice/alice-backup.zip"
-        },
-        {
-          "skinInfo": 2,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/alice/spirit-to-dreaming-monarch.zip"
-        },
-        {
-          "skinInfo": 9,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/alice/spirit-woman-to-wizardy.zip"
-        }
-      ],
-      [
-        {
-          "skinInfo": 6,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/alice/alice-backup.zip"
-        },
-        {
-          "skinInfo": 9,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/alice/steam-to-wizardy.zip"
-        }
-      ]
-    ],
+    "skinToSkin": [],
     "defaultSkins": [
       {
         "skinInfo": 1,
@@ -767,10 +710,6 @@
       {
         "skinInfo": 8,
         "sc": "https://github.com/Hiro161123/Mage/raw/main/ALICE%20EPIC.zip"
-      },
-      {
-        "skinInfo": 9,
-        "sc": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/alice-wizardy-revamped.zip"
       }
     ]
   },
@@ -782,12 +721,14 @@
       "price": "32000 599",
       "lane": "Jungle",
       "role": "Fighter",
-      "specialty": "ChargeDamage",
+      "specialty": "Charge, Damage",
       "quote": "\"Test! Alpha is online.\"",
       "releaseDate": "2017",
       "baseStats": {
-        "hp": "26467.8",
-        "mana": "4536.2",
+        "hp": "2468",
+        "hpRegen": "7.8",
+        "mana": "500",
+        "manaRegen": "6",
         "physicalAttack": "121",
         "physicalDefense": "25",
         "movementSpeed": "260"
@@ -1016,12 +957,14 @@
       "price": "15000",
       "lane": "Jungle",
       "role": "Fighter Assassin",
-      "specialty": "ChaseDamage",
+      "specialty": "Chase, Damage",
       "quote": "\"Demons shall bathe in their blood. The light belongs to the righteous.\"",
       "releaseDate": "2016",
       "baseStats": {
-        "hp": "26217.8",
-        "mana": "00",
+        "hp": "2443",
+        "hpRegen": "7.8",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "123",
         "physicalDefense": "21",
         "movementSpeed": "260"
@@ -1202,12 +1145,14 @@
       "price": "24000 499",
       "lane": "Roam",
       "role": "Support",
-      "specialty": "GuardSupport",
+      "specialty": "Guard, Support",
       "quote": "\"Love and hope are the two greatest inventions.\"",
       "releaseDate": "2018-02-06",
       "baseStats": {
-        "hp": "24216.8",
-        "mana": "5153.6",
+        "hp": "2300",
+        "hpRegen": "6.8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "115",
         "physicalDefense": "15",
         "movementSpeed": "240"
@@ -1469,13 +1414,15 @@
       "price": "32000 599",
       "lane": "Exp Lane",
       "role": "Fighter",
-      "specialty": "ChargeBurst",
+      "specialty": "Charge, Burst",
       "quote": "\"Light will fall prey to shadow.\"",
       "releaseDate": "2017",
       "baseStats": {
-        "hp": "26288",
-        "mana": "00",
-        "physicalAttack": "111",
+        "hp": "2600",
+        "hpRegen": "8",
+        "mana": "",
+        "manaRegen": "",
+        "physicalAttack": "120",
         "physicalDefense": "21",
         "movementSpeed": "260"
       }
@@ -1644,12 +1591,14 @@
       "price": "32000 599",
       "lane": "Exp Lane",
       "role": "Fighter Assassin",
-      "specialty": "ChargeBurst",
+      "specialty": "Charge, Burst",
       "quote": "\"I will choose my own path.\"",
       "releaseDate": "2023-02-14",
       "baseStats": {
-        "hp": "26288",
-        "mana": "5103.4",
+        "hp": "2450",
+        "hpRegen": "8",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "120",
         "physicalDefense": "21",
         "movementSpeed": "260"
@@ -1773,12 +1722,14 @@
       "price": "32000 599",
       "lane": "Roam",
       "role": "Tank",
-      "specialty": "Crowd ControlInitiator",
+      "specialty": "Crowd Control, Initiator",
       "quote": "\"The ocean is not just our home. It is who we are.\"",
       "releaseDate": "2020-03-20",
       "baseStats": {
-        "hp": "28198.4",
-        "mana": "4403",
+        "hp": "2710",
+        "hpRegen": "8.4",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "135",
         "physicalDefense": "21",
         "movementSpeed": "240"
@@ -1928,15 +1879,17 @@
       "price": "32000 599",
       "lane": "Jungle",
       "role": "Fighter",
-      "specialty": "DamageCrowd Control",
+      "specialty": "Damage, Charge",
       "quote": "\"Old Aulus still has a few tricks to show!\"",
       "releaseDate": "2021-08-31",
       "baseStats": {
-        "hp": "275810.2",
-        "mana": "4103.4",
+        "hp": "2500",
+        "hpRegen": "10.2",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "90",
-        "physicalDefense": "24",
-        "movementSpeed": "255"
+        "physicalDefense": "20",
+        "movementSpeed": "250"
       }
     },
     "skill": {
@@ -2061,15 +2014,17 @@
       "price": "24000 499",
       "lane": "Mid Lane",
       "role": "Mage",
-      "specialty": "Crowd ControlPoke",
+      "specialty": "Crowd Control, Poke",
       "quote": "\"As fleeting as a snowflake's breath, as timeless as a glacier's heart.\"",
       "releaseDate": "09-05-2017",
       "baseStats": {
-        "hp": "25016.8",
-        "mana": "7504.6",
+        "hp": "2380",
+        "hpRegen": "6.8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "110",
         "physicalDefense": "17",
-        "movementSpeed": "255"
+        "movementSpeed": "250"
       }
     },
     "skill": {
@@ -2238,12 +2193,14 @@
       "price": "32000 599",
       "lane": "Exp Lane",
       "role": "Fighter",
-      "specialty": "ChaseBurst",
+      "specialty": "Charge, Burst",
       "quote": "No quote.",
       "releaseDate": "2019-01-15",
       "baseStats": {
-        "hp": "27088",
-        "mana": "00",
+        "hp": "2530",
+        "hpRegen": "8",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "111",
         "physicalDefense": "23",
         "movementSpeed": "255"
@@ -2417,12 +2374,14 @@
       "price": "6500 299",
       "lane": "Jungle",
       "role": "Fighter",
-      "specialty": "DamageRegen",
+      "specialty": "Damage, Regen",
       "quote": "No quote.",
       "releaseDate": "2016",
       "baseStats": {
-        "hp": "27369.4",
-        "mana": "00",
+        "hp": "2558",
+        "hpRegen": "9.4",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "119",
         "physicalDefense": "25",
         "movementSpeed": "260"
@@ -2607,12 +2566,14 @@
       "price": "6500 299",
       "lane": "Jungle",
       "role": "Fighter Mage",
-      "specialty": "PushBurst",
+      "specialty": "Push, Burst",
       "quote": "\"\"Even the strongest of currents fail to claim me!\"\"",
       "releaseDate": "2016",
       "baseStats": {
-        "hp": "25598.4",
-        "mana": "4332.4",
+        "hp": "2381",
+        "hpRegen": "8.4",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "117",
         "physicalDefense": "23",
         "movementSpeed": "260"
@@ -2800,14 +2761,16 @@
       "price": "32000 599",
       "lane": "Jungle",
       "role": "Tank Fighter",
-      "specialty": "DamageCrowd Control",
+      "specialty": "Damage, Crowd Control",
       "quote": "\"I might not be a learned man but I do know my trades.\"",
       "releaseDate": "2020-09-18",
       "baseStats": {
-        "hp": "25598.8",
-        "mana": "4303",
+        "hp": "2450",
+        "hpRegen": "8.8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "135",
-        "physicalDefense": "18",
+        "physicalDefense": "23",
         "movementSpeed": "268"
       }
     },
@@ -2882,12 +2845,6 @@
         "id": 5
       },
       {
-        "name": "Scalding Predator",
-        "image": "https://liquipedia.net/commons/images/thumb/7/75/Barats_Scalding_Predator_Skin.jpg/475px-Barats_Scalding_Predator_Skin.jpg",
-        "type": "Epic Skin",
-        "id": 6
-      },
-      {
         "name": "Scalding Predator Painted",
         "image": "https://liquipedia.net/commons/images/thumb/e/ed/Barats_Scalding_Predator_Painted_Skin.jpg/475px-Barats_Scalding_Predator_Painted_Skin.jpg",
         "type": "Epic Skin",
@@ -2943,12 +2900,14 @@
       "price": "32000 599",
       "lane": "Jungle",
       "role": "Tank",
-      "specialty": "SupportDamage",
+      "specialty": "Support, Damage",
       "quote": "\"Rocks need no protection from the rain.\"",
       "releaseDate": "2019-10-08",
       "baseStats": {
-        "hp": "27698.4",
-        "mana": "4223",
+        "hp": "2660",
+        "hpRegen": "8.4",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "125",
         "physicalDefense": "23",
         "movementSpeed": "240"
@@ -3013,12 +2972,6 @@
         "id": 3
       },
       {
-        "name": "Ba-tender",
-        "image": "https://liquipedia.net/commons/images/thumb/7/7f/Baxia_Ba-tender_Skin.jpg/475px-Baxia_Ba-tender_Skin.jpg",
-        "type": "Special Skin",
-        "id": 4
-      },
-      {
         "name": "Black Tortoise",
         "image": "https://liquipedia.net/commons/images/thumb/e/e9/Baxia_S30_Skin.jpg/475px-Baxia_S30_Skin.jpg",
         "type": "Seasonal Skin",
@@ -3059,10 +3012,6 @@
         "sc": "https://github.com/BANGMAMET1995/SC_TANK2021/raw/main/BAXIA%20ELITE.zip"
       },
       {
-        "skinInfo": 4,
-        "sc": "https://github.com/BANGMAMET1995/SC_NEWSKIN/raw/main/BAXIA%20SPECIAL.zip"
-      },
-      {
         "skinInfo": 6,
         "sc": "https://github.com/RyuDevGFX/V53/raw/main/v78/BaxiaS30.zip"
       },
@@ -3070,7 +3019,8 @@
         "skinInfo": 7,
         "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_2.8/Upcoming%20Skin/baxia_dountless.zip"
       }
-    ]
+    ],
+    "skinToSkin": []
   },
   {
     "heroInfo": {
@@ -3080,15 +3030,17 @@
       "price": "32000 599",
       "lane": "Gold Lane",
       "role": "Marksman",
-      "specialty": "FinisherDamage",
+      "specialty": "Finisher, Damage",
       "quote": "\"Time and tide wait for no man, not girl.\"",
       "releaseDate": "2021-03-19",
       "baseStats": {
-        "hp": "25507.2",
-        "mana": "00",
-        "physicalAttack": "102",
-        "physicalDefense": "20",
-        "movementSpeed": "257"
+        "hp": "2380",
+        "hpRegen": "7.2",
+        "mana": "",
+        "manaRegen": "",
+        "physicalAttack": "115",
+        "physicalDefense": "18",
+        "movementSpeed": "245"
       }
     },
     "skill": {
@@ -3292,12 +3244,14 @@
       "price": "32000 599",
       "lane": "Roam",
       "role": "Tank",
-      "specialty": "Crowd ControlRegen",
+      "specialty": "Crowd Control, Regen",
       "quote": "No quote.",
       "releaseDate": "2018-12-17",
       "baseStats": {
-        "hp": "25698.4",
-        "mana": "4502.4",
+        "hp": "2460",
+        "hpRegen": "8.4",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "110",
         "physicalDefense": "15",
         "movementSpeed": "250"
@@ -3465,12 +3419,14 @@
       "price": "32000 599",
       "lane": "Exp Lane",
       "role": "Assassin Fighter",
-      "specialty": "ChaseBurst",
+      "specialty": "Chase, Burst",
       "quote": "\"When the body suffers, the spirit blooms.\"",
       "releaseDate": "2020-11-07",
       "baseStats": {
-        "hp": "25696.6",
-        "mana": "46016",
+        "hp": "2410",
+        "hpRegen": "6.6",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "113",
         "physicalDefense": "18",
         "movementSpeed": "255"
@@ -3529,12 +3485,6 @@
         "id": 2
       },
       {
-        "name": "Street Blow",
-        "image": "https://liquipedia.net/commons/images/thumb/9/9a/Benedetta_Street_Blow_Skin.jpg/475px-Benedetta_Street_Blow_Skin.jpg",
-        "type": "Starlight Skin",
-        "id": 3
-      },
-      {
         "name": "Death Oath",
         "image": "https://liquipedia.net/commons/images/thumb/b/be/Benedetta_Death_Oath_Skin.jpg/475px-Benedetta_Death_Oath_Skin.jpg",
         "type": "Collector Skin",
@@ -3572,7 +3522,7 @@
       },
       {
         "name": "Street Thrasher",
-        "image": "https://raw.githubusercontent.com/Hehe1111111/bang-bang/main/data/cards/beilanita_02.jpg",
+        "image": "https://liquipedia.net/commons/images/thumb/9/9a/Benedetta_Street_Blow_Skin.jpg/475px-Benedetta_Street_Blow_Skin.jpg",
         "type": "Default Skin",
         "id": 10
       }
@@ -3581,10 +3531,6 @@
       {
         "skinInfo": 1,
         "sc": "https://github.com/SourceBMT95/NEWASSASSIN/raw/main/BACKUP%20BENEDETTA.zip"
-      },
-      {
-        "skinInfo": 3,
-        "sc": "https://github.com/RyuDevGFX/V53/raw/main/v69/newBeneStarlight.zip"
       },
       {
         "skinInfo": 4,
@@ -3636,15 +3582,17 @@
       "price": "32000 599",
       "lane": "Gold Lane",
       "role": "Marksman",
-      "specialty": "BurstReap",
+      "specialty": "Burst, Finisher",
       "quote": "\"Pain is the proof the I'm still alive.\"",
       "releaseDate": "2020-10-16",
       "baseStats": {
-        "hp": "24907.2",
-        "mana": "43515",
+        "hp": "2260",
+        "hpRegen": "7.2",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "105",
-        "physicalDefense": "20",
-        "movementSpeed": "253"
+        "physicalDefense": "16",
+        "movementSpeed": "250"
       }
     },
     "skill": {
@@ -3823,15 +3771,17 @@
       "price": "15000 399",
       "lane": "Gold Lane",
       "role": "Marksman",
-      "specialty": "FinisherBurst",
+      "specialty": "Finisher, Burst",
       "quote": "\"Time to take the field!\"",
       "releaseDate": "2016",
       "baseStats": {
-        "hp": "25226",
-        "mana": "43915",
-        "physicalAttack": "140",
+        "hp": "2320",
+        "hpRegen": "6",
+        "mana": "500",
+        "manaRegen": "4",
+        "physicalAttack": "145",
         "physicalDefense": "17",
-        "movementSpeed": "240"
+        "movementSpeed": "245"
       }
     },
     "skill": {
@@ -3933,12 +3883,6 @@
         "image": "https://liquipedia.net/commons/images/thumb/c/c0/Bruno_Neymar_Jr._Skin.jpg/475px-Bruno_Neymar_Jr._Skin.jpg",
         "type": "Neymar Jr Skin",
         "id": 9
-      },
-      {
-        "name": "Urban Hype",
-        "image": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/UPDATED_LANDSCAPE_IMAGE/Bruno-Urban-Hype.jpg",
-        "type": "Starlight Skin",
-        "id": 10
       }
     ],
     "skinToSkin": [
@@ -3964,24 +3908,6 @@
         {
           "skinInfo": 6,
           "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/bruno/street-to-firebolt.zip"
-        }
-      ],
-      [
-        {
-          "skinInfo": 2,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/bruno/best-dj-backup.zip"
-        },
-        {
-          "skinInfo": 6,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/raw/skin-to-skin/bruno/vanguard-to-firebolt.zip"
-        },
-        {
-          "skinInfo": 8,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/bruno/vanguard-to-halo.zip"
-        },
-        {
-          "skinInfo": 10,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/bruno/vanguard-to-street-hype.zip"
         }
       ]
     ],
@@ -4025,10 +3951,6 @@
       {
         "skinInfo": 9,
         "sc": "https://github.com/RyuDevGFX/V53/raw/main/v78/revamp/bruno-neymar-revamp.zip"
-      },
-      {
-        "skinInfo": 10,
-        "sc": "https://github.com/Hiro161123/Marksman/raw/main/BRUNO%20STARLIGHT.zip"
       }
     ]
   },
@@ -4040,12 +3962,14 @@
       "price": "32000 599",
       "lane": "Roam",
       "role": "Support Tank",
-      "specialty": "Crowd ControlDamage",
+      "specialty": "Crowd Control, Damage",
       "quote": "\"True love is like blood.\"",
       "releaseDate": "2020-01-17",
       "baseStats": {
-        "hp": "25287.8",
-        "mana": "43016",
+        "hp": "2419",
+        "hpRegen": "7.8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "126",
         "physicalDefense": "25",
         "movementSpeed": "255"
@@ -4165,15 +4089,17 @@
       "price": "32000 599",
       "lane": "Mid Lane",
       "role": "Mage",
-      "specialty": "PokeBurst",
+      "specialty": "Poke, Burst",
       "quote": "\"Only love and night are everlasting.\"",
       "releaseDate": "2020-02-12",
       "baseStats": {
-        "hp": "24566.8",
-        "mana": "70030",
+        "hp": "2380",
+        "hpRegen": "6.8",
+        "mana": "700",
+        "manaRegen": "5.6",
         "physicalAttack": "105",
-        "physicalDefense": "18",
-        "movementSpeed": "255"
+        "physicalDefense": "17",
+        "movementSpeed": "250"
       }
     },
     "skill": {
@@ -4400,14 +4326,16 @@
       "price": "32000 599",
       "lane": "Mid Lane",
       "role": "Mage",
-      "specialty": "PokeBurst",
+      "specialty": "Poke, Burst",
       "quote": "\"Let's play together!\"",
       "releaseDate": "2018-05-30",
       "baseStats": {
-        "hp": "23016.8",
-        "mana": "50521",
+        "hp": "2320",
+        "hpRegen": "6.8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "115",
-        "physicalDefense": "16",
+        "physicalDefense": "17",
         "movementSpeed": "240"
       }
     },
@@ -4643,12 +4571,14 @@
       "price": "32000 599",
       "lane": "Roam",
       "role": "Support Tank",
-      "specialty": "SupportCrowd Control",
+      "specialty": "Support, Crowd Control",
       "quote": "\"Who said there are no shortcuts in life? I literally invented one.\"",
       "releaseDate": "2024-03-16",
       "baseStats": {
-        "hp": "24818.4",
-        "mana": "5004",
+        "hp": "2600",
+        "hpRegen": "8.4",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "112",
         "physicalDefense": "20",
         "movementSpeed": "260"
@@ -4736,7 +4666,8 @@
         "skinInfo": 2,
         "sc": "https://github.com/RyuDevGFX/V53/raw/main/2.5/New%20Hero/Chip%20Elite.zip"
       }
-    ]
+    ],
+    "skinToSkin": []
   },
   {
     "heroInfo": {
@@ -4746,12 +4677,14 @@
       "price": "24000 499",
       "lane": "Exp Lane",
       "role": "Fighter",
-      "specialty": "ChaseControl",
+      "specialty": "Chase, Control",
       "quote": "\"Wipe out all the injustice in the world.\"",
       "releaseDate": "2016",
       "baseStats": {
-        "hp": "27087.8",
-        "mana": "00",
+        "hp": "2530",
+        "hpRegen": "7.8",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "121",
         "physicalDefense": "23",
         "movementSpeed": "260"
@@ -5005,15 +4938,17 @@
       "price": "32000 599",
       "lane": "Exp Lane",
       "role": "Fighter",
-      "specialty": "DamageRegen",
+      "specialty": "Damage, Regen",
       "quote": "\"Let's hear from the crowd，make some noise for yours truly!\"",
       "releaseDate": "2023-12-27",
       "baseStats": {
-        "hp": "26096.0",
-        "mana": "00",
+        "hp": "2431",
+        "hpRegen": "6",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "129",
-        "physicalDefense": "18",
-        "movementSpeed": "260"
+        "physicalDefense": "23",
+        "movementSpeed": "250"
       }
     },
     "skill": {
@@ -5075,12 +5010,6 @@
         "id": 3
       },
       {
-        "name": "P.A.C.E",
-        "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/38/Cici_P.ACE_Cici.png/revision/latest/scale-to-width-down/1000",
-        "type": "Updated Skin",
-        "id": 4
-      },
-      {
         "name": "Circus Fantasy",
         "image": "",
         "type": "New Skin",
@@ -5099,28 +5028,7 @@
         "id": 7
       }
     ],
-    "skinToSkin": [
-      [
-        {
-          "skinInfo": 3,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/cici/circus-backup.zip"
-        },
-        {
-          "skinInfo": 4,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/cici/circus-to-pace.zip"
-        }
-      ],
-      [
-        {
-          "skinInfo": 2,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/cici/whimsical-carnival-backup.zip"
-        },
-        {
-          "skinInfo": 4,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/cici/whimsical-to-pace.zip"
-        }
-      ]
-    ],
+    "skinToSkin": [],
     "defaultSkins": [
       {
         "skinInfo": 1,
@@ -5133,10 +5041,6 @@
       {
         "skinInfo": 3,
         "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.0/Upcoming%20Skin/cici-starlight.zip"
-      },
-      {
-        "skinInfo": 4,
-        "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.8/SKIN_UPCOMING/cici-pace.zip"
       }
     ]
   },
@@ -5148,14 +5052,16 @@
       "price": "32000 599",
       "lane": "Gold Lane",
       "role": "Marksman",
-      "specialty": "BurstChase",
+      "specialty": "Burst, Chase",
       "quote": "\"Come on Dexter, it's our showtime!\"",
       "releaseDate": "2018-08-07",
       "baseStats": {
-        "hp": "23708",
-        "mana": "00",
-        "physicalAttack": "97",
-        "physicalDefense": "14",
+        "hp": "2380",
+        "hpRegen": "8",
+        "mana": "500",
+        "manaRegen": "4",
+        "physicalAttack": "100",
+        "physicalDefense": "18",
         "movementSpeed": "240"
       }
     },
@@ -5222,12 +5128,6 @@
         "image": "https://liquipedia.net/commons/images/thumb/c/c8/Claude_Mecha_Dragon.png/475px-Claude_Mecha_Dragon.png",
         "type": "Epic Skin",
         "id": 4
-      },
-      {
-        "name": "Lifeguard",
-        "image": "https://liquipedia.net/commons/images/thumb/1/17/Fanny_Lifeguard_Skin.jpg/475px-Fanny_Lifeguard_Skin.jpg",
-        "type": "Summer Skin",
-        "id": 5
       },
       {
         "name": "Christmas Carnival",
@@ -5312,16 +5212,6 @@
           "skinInfo": 12,
           "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/claude/golden-to-cosmic.zip"
         }
-      ],
-      [
-        {
-          "skinInfo": 5,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/claude/earth-backup.zip"
-        },
-        {
-          "skinInfo": 12,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/claude/lifeguard-to-cosmic.zip"
-        }
       ]
     ],
     "defaultSkins": [
@@ -5332,10 +5222,6 @@
       {
         "skinInfo": 4,
         "sc": "https://github.com/RyuDevGFX/V53/raw/main/v96/Claude-Epic-Revamp.zip"
-      },
-      {
-        "skinInfo": 5,
-        "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.5/SKIN_REVAMP/claude-lifeguard.zip"
       },
       {
         "skinInfo": 6,
@@ -5375,15 +5261,17 @@
       "price": "15000",
       "lane": "Gold Lane",
       "role": "Marksman",
-      "specialty": "FinisherBurst",
+      "specialty": "Finisher, Burst",
       "quote": "\"Chivalry is dead. And I will revive it.\"",
       "releaseDate": "2016",
       "baseStats": {
-        "hp": "25307.2",
-        "mana": "45015",
-        "physicalAttack": "115",
-        "physicalDefense": "20",
-        "movementSpeed": "240"
+        "hp": "2260",
+        "hpRegen": "7.2",
+        "mana": "500",
+        "manaRegen": "4",
+        "physicalAttack": "120",
+        "physicalDefense": "16",
+        "movementSpeed": "245"
       }
     },
     "skill": {
@@ -5437,12 +5325,6 @@
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b7/Clint_%28Vessel_of_Ruin%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Soul Vessel Skin",
         "id": 12
-      },
-      {
-        "name": "Sun n Sand",
-        "image": "https://liquipedia.net/commons/images/thumb/f/f7/Clint_Sun_n_Sand_Skin.jpg/475px-Clint_Sun_n_Sand_Skin.jpg",
-        "type": "Summer Skin",
-        "id": 2
       },
       {
         "name": "Guns and Roses",
@@ -5521,10 +5403,6 @@
         "sc": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/clint-vessel-of-ruin-updated.zip"
       },
       {
-        "skinInfo": 2,
-        "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.5/SKIN_REVAMP/Clint-sunsand.zip"
-      },
-      {
         "skinInfo": 3,
         "sc": "https://github.com/RyuDevGFX/UpdatedSkins/raw/main/Marksman/Clint%20Guns%20and%20Roses.zip"
       },
@@ -5554,32 +5432,6 @@
       }
     ],
     "skinToSkin": [
-      [
-        {
-          "skinInfo": 2,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/SKIN_TO_SKIN/clint/sun-n-sand-backup.zip"
-        },
-        {
-          "skinInfo": 10,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/SKIN_TO_SKIN/clint/sun-n-sand-to-captain-of-the-refs.zip"
-        },
-        {
-          "skinInfo": 9,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/SKIN_TO_SKIN/clint/sun-n-sand-to-crimson-blast.zip"
-        },
-        {
-          "skinInfo": 11,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/SKIN_TO_SKIN/clint/sun-n-sand-to-dragons-maw.zip"
-        },
-        {
-          "skinInfo": 7,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/SKIN_TO_SKIN/clint/sun-n-sand-to-shadow-omen.zip"
-        },
-        {
-          "skinInfo": 12,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/SKIN_TO_SKIN/clint/sun-n-sand-to-vessel-of-ruin.zip"
-        }
-      ],
       [
         {
           "skinInfo": 3,
@@ -5630,12 +5482,14 @@
       "price": "15000 399",
       "lane": "Mid Lane",
       "role": "Mage",
-      "specialty": "DamageControl",
+      "specialty": "Poke, Control",
       "quote": "No quote.",
       "releaseDate": "2017",
       "baseStats": {
-        "hp": "25217.6",
-        "mana": "50020",
+        "hp": "2440",
+        "hpRegen": "7.6",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "112",
         "physicalDefense": "18",
         "movementSpeed": "240"
@@ -5843,12 +5697,14 @@
       "price": "24000 499",
       "lane": "Roam",
       "role": "Support",
-      "specialty": "GuardPoke",
+      "specialty": "Guard, Poke",
       "quote": "\"Hoot! Hoot! Horology is my craft, Diggie is my name.\"",
       "releaseDate": "2017-11-19",
       "baseStats": {
-        "hp": "24687.2",
-        "mana": "49020",
+        "hp": "2468",
+        "hpRegen": "7.2",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "115",
         "physicalDefense": "20",
         "movementSpeed": "250"
@@ -5952,12 +5808,29 @@
         "skinInfo": 5,
         "sc": "https://github.com/RyuDevGFX/V53/raw/main/skin2skin/Diggie-Fairytale.zip"
       }
-    ]
+    ],
+    "skinToSkin": []
   },
   {
     "heroInfo": {
       "id": 134,
-      "name": "Dori"
+      "name": "Dori",
+      "baseStats": {
+        "hp": "2360",
+        "hpRegen": "7.6",
+        "mana": "500",
+        "manaRegen": "4",
+        "physicalAttack": "112",
+        "physicalDefense": "17",
+        "movementSpeed": "245"
+      },
+      "specialty": "Poke, Control",
+      "price": "32000 599",
+      "lane": "Mid Lane",
+      "role": "Mage",
+      "releaseDate": "2026-12-16",
+      "quote": "\"The stage manager who waves her banner to protect her troupe and the smiles on every face.\"",
+      "portraitIcon": "https://static.wikia.nocookie.net/mobile-legends/images/b/b7/Hero1341-icon.png/revision/latest"
     },
     "skins": [
       {
@@ -5974,7 +5847,46 @@
       }
     ],
     "defaultSkins": [],
-    "skinToSkin": []
+    "skinToSkin": [],
+    "skill": {
+      "skillCount": 4,
+      "skillType": [
+        "Passive",
+        "Skill 1",
+        "Skill 2",
+        "Ultimate"
+      ],
+      "skillInfo": [
+        {
+          "name": "Merry Mark",
+          "description": "Dori's skill damage applies a mark to targets for 4.5s. Hitting a marked enemy with a skill again detonates the mark, dealing 215 (+15*Hero Level) (+110% Total Magic Power) extra Magic Damage. Each time Dori casts a skill, she gains 30% Movement Speed for 1s.",
+          "icons": [
+            "https://liquipedia.net/commons/images/5/54/Dori_Merry_Mark.png"
+          ]
+        },
+        {
+          "name": "Timid Courage",
+          "description": "Dori gains a 300 (+150% Total Magic Power) shield for 3s, knocking back nearby enemies and dealing 250 (+80% Total Magic Power) Magic Damage.",
+          "icons": [
+            "https://liquipedia.net/commons/images/2/25/Dori_Timid_Courage.png"
+          ]
+        },
+        {
+          "name": "Banner Twirl",
+          "description": "After a short delay, Dori deals 300 (+120% Total Magic Power) Magic Damage to enemies in a ring around her, slowing them by 15% for 1.5s.",
+          "icons": [
+            "https://liquipedia.net/commons/images/4/4b/Dori_Banner_Twirl.png"
+          ]
+        },
+        {
+          "name": "Starlit Parade",
+          "description": "After a short delay, Dori deals 360 (+150% Total Magic Power) Magic Damage to enemies in a large ring area, stunning them for 1s.",
+          "icons": [
+            "https://liquipedia.net/commons/images/7/73/Dori_Starlit_Parade.png"
+          ]
+        }
+      ]
+    }
   },
   {
     "heroInfo": {
@@ -5984,12 +5896,14 @@
       "price": "32000 599",
       "lane": "Exp Lane",
       "role": "Fighter",
-      "specialty": "ChargeBurst",
+      "specialty": "Charge, Burst",
       "quote": "\"Heh, I do what I want to do.\"",
       "releaseDate": "2019-06-25",
       "baseStats": {
-        "hp": "27588.2",
-        "mana": "00",
+        "hp": "2580",
+        "hpRegen": "8.2",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "117",
         "physicalDefense": "22",
         "movementSpeed": "265"
@@ -6161,12 +6075,14 @@
       "price": "32000 599",
       "lane": "Exp Lane",
       "role": "Tank Marksman",
-      "specialty": "ControlBurst",
+      "specialty": "Control, Burst",
       "quote": "\"I'm the Priestess of Primal Lightning, the hunter of all the evil gods!\"",
       "releaseDate": "2021-12-24",
       "baseStats": {
-        "hp": "25499",
-        "mana": "00",
+        "hp": "2440",
+        "hpRegen": "9",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "110",
         "physicalDefense": "17",
         "movementSpeed": "255"
@@ -6340,12 +6256,14 @@
       "price": "32000 599",
       "lane": "Exp Lane",
       "role": "Tank Mage",
-      "specialty": "RegenMixed Damage",
+      "specialty": "Regen, Mixed Damage",
       "quote": "\"The night sky tells all.\"",
       "releaseDate": "2019-04-02",
       "baseStats": {
-        "hp": "25737.2",
-        "mana": "5024",
+        "hp": "2660",
+        "hpRegen": "7.2",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "114",
         "physicalDefense": "21",
         "movementSpeed": "240"
@@ -6440,12 +6358,6 @@
         "id": 8
       },
       {
-        "name": "Stellar Muse",
-        "image": "https://liquipedia.net/commons/images/thumb/b/bf/Esmeralda_Stellar_Muse_Skin.jpg/475px-Esmeralda_Stellar_Muse_Skin.jpg",
-        "type": "AS Skin",
-        "id": 9
-      },
-      {
         "name": "Astral Muse",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/58/Esmeralda_%28Astral_Muse%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "New Skin",
@@ -6526,10 +6438,6 @@
       {
         "skinInfo": 8,
         "sc": "https://github.com/SourceBMT95/NEWMAGE/raw/main/ESMERALDA%20COLLECTOR.zip"
-      },
-      {
-        "skinInfo": 9,
-        "sc": "https://github.com/Hiro161123/Mage/raw/main/ESMERALDA%20ALLSTAR.zip"
       }
     ]
   },
@@ -6541,12 +6449,14 @@
       "price": "24000 499",
       "lane": "Roam",
       "role": "Support",
-      "specialty": "RegenGuard",
+      "specialty": "Regen, Guard",
       "quote": "\"Hello, my friend.\"",
       "releaseDate": "12-04-2017",
       "baseStats": {
-        "hp": "22217.2",
-        "mana": "54518",
+        "hp": "2221",
+        "hpRegen": "7.2",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "120",
         "physicalDefense": "13",
         "movementSpeed": "240"
@@ -6724,14 +6634,16 @@
       "price": "2000 399",
       "lane": "Mid Lane",
       "role": "Mage",
-      "specialty": "ControlBurst",
+      "specialty": "Control, Burst",
       "quote": "\"You should be ashamed for not trusting yourself.\"",
       "releaseDate": "2016",
       "baseStats": {
-        "hp": "25247.6",
-        "mana": "46816",
+        "hp": "2440",
+        "hpRegen": "7.6",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "112",
-        "physicalDefense": "19",
+        "physicalDefense": "18",
         "movementSpeed": "250"
       }
     },
@@ -6780,12 +6692,6 @@
         "image": "https://liquipedia.net/commons/images/thumb/d/dc/Eudora_Lightning_Weaver_Skin.jpg/475px-Eudora_Lightning_Weaver_Skin.jpg",
         "type": "Default Skin",
         "id": 1
-      },
-      {
-        "name": "Flame Red Lips",
-        "image": "https://liquipedia.net/commons/images/thumb/c/c1/Eudora_Flame_Red_Lips_Skin.jpg/475px-Eudora_Flame_Red_Lips_Skin.jpg",
-        "type": "Basic Skin",
-        "id": 2
       },
       {
         "name": "Christmas Carnival",
@@ -6885,16 +6791,6 @@
       ],
       [
         {
-          "skinInfo": 2,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/eudora/eudora-backup.zip"
-        },
-        {
-          "skinInfo": 8,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/eudora/red-to-atomic.zip"
-        }
-      ],
-      [
-        {
           "skinInfo": 6,
           "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/eudora/eudora-backup.zip"
         },
@@ -6953,14 +6849,16 @@
       "price": "24000 499",
       "lane": "Jungle",
       "role": "Assassin",
-      "specialty": "ChaseFinisher",
+      "specialty": "Chase, Finisher",
       "quote": "\"Sir, what's your command?\"",
       "releaseDate": "2016",
       "baseStats": {
-        "hp": "25266.6",
+        "hp": "2267",
+        "hpRegen": "6.6",
         "mana": "",
+        "manaRegen": "",
         "physicalAttack": "126",
-        "physicalDefense": "19",
+        "physicalDefense": "16",
         "movementSpeed": "265"
       }
     },
@@ -7035,12 +6933,6 @@
         "id": 5
       },
       {
-        "name": "Lifeguard",
-        "image": "https://liquipedia.net/commons/images/thumb/1/17/Fanny_Lifeguard_Skin.jpg/475px-Fanny_Lifeguard_Skin.jpg",
-        "type": "Summer Skin",
-        "id": 6
-      },
-      {
         "name": "Lightborn - Ranger",
         "image": "https://liquipedia.net/commons/images/thumb/a/ad/Fanny_Lightborn_-_Ranger_Skin.jpg/475px-Fanny_Lightborn_-_Ranger_Skin.jpg",
         "type": "Lightborn Skin",
@@ -7089,12 +6981,6 @@
         "id": 14
       },
       {
-        "name": "Skylark",
-        "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b2/Fanny_%28Skylark%29.jpg/revision/latest/scale-to-width-down/1000?cb=20211010124153",
-        "type": "Epic Skin (Optimized)",
-        "id": 15
-      },
-      {
         "name": "Summer Rescue",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c9/Fanny_%28Summer_Rescue%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "New Skin",
@@ -7105,10 +6991,6 @@
       {
         "skinInfo": 1,
         "sc": "https://github.com/Hiro161123/Assassin/raw/main/BACKUP%20FANNY.zip"
-      },
-      {
-        "skinInfo": 15,
-        "sc": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/fanny-skylark-default-optimized.zip"
       },
       {
         "skinInfo": 2,
@@ -7125,10 +7007,6 @@
       {
         "skinInfo": 5,
         "sc": "https://github.com/RyuDevGFX/UpdatedSkins/raw/main/Assassin/Fanny%20Royal%20Calvary.zip"
-      },
-      {
-        "skinInfo": 6,
-        "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.5/SKIN_REVAMP/fanny-lifeguard-revamp.zip"
       },
       {
         "skinInfo": 7,
@@ -7159,48 +7037,7 @@
         "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.12/SKIN_UPDATED/fanny-galactic.zip"
       }
     ],
-    "skinToSkin": [
-      [
-        {
-          "skinInfo": 2,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/SKIN_TO_SKIN/fanny/fanny-campus-youth-backup.zip"
-        },
-        {
-          "skinInfo": 15,
-          "sc": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/fanny-campus-to-skylark-optimized.zip"
-        },
-        {
-          "skinInfo": 14,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/SKIN_TO_SKIN/fanny/campus-youth-galactic-starhawk.zip"
-        },
-        {
-          "skinInfo": 12,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/SKIN_TO_SKIN/fanny/campus-youth-mikasa.zip"
-        },
-        {
-          "skinInfo": 10,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/SKIN_TO_SKIN/fanny/campus-youth-kibou.zip"
-        },
-        {
-          "skinInfo": 4,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/SKIN_TO_SKIN/fanny/campus-youth-skylark.zip"
-        }
-      ],
-      [
-        {
-          "skinInfo": 9,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/SKIN_TO_SKIN/fanny/imperial-warrior-backup.zip"
-        },
-        {
-          "skinInfo": 15,
-          "sc": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/fanny-imperial-to-skylark-optimized.zip"
-        },
-        {
-          "skinInfo": 14,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/SKIN_TO_SKIN/fanny/imperial-warrior-starhawk.zip"
-        }
-      ]
-    ]
+    "skinToSkin": []
   },
   {
     "heroInfo": {
@@ -7210,15 +7047,17 @@
       "price": "32000 599",
       "lane": "Mid Lane",
       "role": "Support Mage",
-      "specialty": "GuardCharge",
+      "specialty": "Guard, Charge",
       "quote": "\"To live is to trick the reaper.\"",
       "releaseDate": "2019-05-18",
       "baseStats": {
-        "hp": "25436.8",
-        "mana": "50019",
+        "hp": "2500",
+        "hpRegen": "6.8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "118",
         "physicalDefense": "20",
-        "movementSpeed": "245"
+        "movementSpeed": "240"
       }
     },
     "skill": {
@@ -7262,8 +7101,8 @@
     },
     "skins": [
       {
-        "name": "The Alchemist",
-        "image": "https://liquipedia.net/commons/images/thumb/f/f4/Faramis_The_Alchemist_Skin.jpg/475px-Faramis_The_Alchemist_Skin.jpg",
+        "name": "Soul Binder",
+        "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/57/Faramis_%28Soul_Binder%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Default Skin",
         "id": 1
       },
@@ -7290,12 +7129,6 @@
         "image": "https://liquipedia.net/commons/images/thumb/e/e7/Faramis_Infernal_Magister_Skin.jpg/475px-Faramis_Infernal_Magister_Skin.jpg",
         "type": "Mythic 2023 Skin",
         "id": 5
-      },
-      {
-        "name": "Soul Binder",
-        "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/57/Faramis_%28Soul_Binder%29.jpg/revision/latest/scale-to-width-down/1000",
-        "type": "New Skin",
-        "id": 6
       },
       {
         "name": "Enigmatic Wayfarer",
@@ -7359,12 +7192,14 @@
       "price": "32000 599",
       "lane": "Roam",
       "role": "Support",
-      "specialty": "PokeGuard",
+      "specialty": "Poke, Guard",
       "quote": "\"Let's make the whole world green and lively!\"",
       "releaseDate": "2021-09-22",
       "baseStats": {
-        "hp": "24017.6",
-        "mana": "55022",
+        "hp": "2280",
+        "hpRegen": "7.6",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "119",
         "physicalDefense": "12",
         "movementSpeed": "240"
@@ -7550,12 +7385,14 @@
       "price": "32000",
       "lane": "Roam",
       "role": "Tank",
-      "specialty": "InitiatorControl",
+      "specialty": "Initiator, Control",
       "quote": "\"I love the smell of gunpowder in the mornin'!\"",
       "releaseDate": "2016",
       "baseStats": {
-        "hp": "27099.2",
-        "mana": "4402.0",
+        "hp": "2600",
+        "hpRegen": "9.2",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "116",
         "physicalDefense": "25",
         "movementSpeed": "260"
@@ -7672,12 +7509,6 @@
         "image": "https://liquipedia.net/commons/images/thumb/9/9d/Franco_Quantum_Vanguard_Skin.jpg/475px-Franco_Quantum_Vanguard_Skin.jpg",
         "type": "MPL Skin",
         "id": 11
-      },
-      {
-        "name": "Valhalla Ruler",
-        "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/da/Franco_%28Valhalla_Ruler%29.jpg/revision/latest/scale-to-width-down/1000?cb=20230818085128",
-        "type": "Epic Skin (Optimized)",
-        "id": 12
       }
     ],
     "defaultSkins": [
@@ -7688,10 +7519,6 @@
       {
         "skinInfo": 13,
         "sc": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/Franco%20-%20Carnival%20of%20Dread%20-%20Default%20-%20Assets%20at%20Root.zip"
-      },
-      {
-        "skinInfo": 12,
-        "sc": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/franco-valhalla-optimized.zip"
       },
       {
         "skinInfo": 2,
@@ -7759,12 +7586,14 @@
       "price": "32000 599",
       "lane": "Jungle",
       "role": "Fighter Tank",
-      "specialty": "DamageChase",
+      "specialty": "Damage, Chase",
       "quote": "\"See value in me? *Humph* You should.\"",
       "releaseDate": "2022-08-12",
       "baseStats": {
-        "hp": "27096.4",
-        "mana": "00",
+        "hp": "2500",
+        "hpRegen": "6.4",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "125",
         "physicalDefense": "20",
         "movementSpeed": "260"
@@ -7956,13 +7785,15 @@
       "price": "599",
       "lane": "Exp Lane",
       "role": "Fighter",
-      "specialty": "ChaseDamage",
+      "specialty": "Chase, Damage",
       "quote": "\"I am a daughter of Northern Vale. I swear to protect it till my last breath.\"",
       "releaseDate": "2016",
       "baseStats": {
-        "hp": "28019.8",
-        "mana": "00",
-        "physicalAttack": "109",
+        "hp": "2550",
+        "hpRegen": "9.8",
+        "mana": "",
+        "manaRegen": "",
+        "physicalAttack": "120",
         "physicalDefense": "22",
         "movementSpeed": "260"
       }
@@ -8165,14 +7996,16 @@
       "price": "32000 599",
       "lane": "Roam",
       "role": "Tank Fighter",
-      "specialty": "Crowd ControlBurst",
+      "specialty": "Crowd Control, Burst",
       "quote": "No quote.",
       "releaseDate": "2017",
       "baseStats": {
-        "hp": "26298.4",
-        "mana": "00",
+        "hp": "2600",
+        "hpRegen": "8.4",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "128",
-        "physicalDefense": "10",
+        "physicalDefense": "15",
         "movementSpeed": "260"
       }
     },
@@ -8322,12 +8155,14 @@
       "price": "32000 599",
       "lane": "Exp Lane",
       "role": "Tank",
-      "specialty": "RegenControl",
+      "specialty": "Regen, Control",
       "quote": "\"You are facing a cluster.\"",
       "releaseDate": "2021-04-16",
       "baseStats": {
-        "hp": "281912.4",
-        "mana": "4404",
+        "hp": "2710",
+        "hpRegen": "12.4",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "120",
         "physicalDefense": "18",
         "movementSpeed": "245"
@@ -8443,15 +8278,17 @@
       "price": "24000",
       "lane": "Mid Lane",
       "role": "Mage",
-      "specialty": "PokeBurst",
+      "specialty": "Poke, Burst",
       "quote": "\"There's no time to chit chat.\"",
       "releaseDate": "2016",
       "baseStats": {
-        "hp": "24786.4",
-        "mana": "57025",
+        "hp": "2380",
+        "hpRegen": "6.4",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "110",
-        "physicalDefense": "13",
-        "movementSpeed": "240"
+        "physicalDefense": "17",
+        "movementSpeed": "250"
       }
     },
     "skill": {
@@ -8644,12 +8481,14 @@
       "price": "32000 599",
       "lane": "Gold Lane",
       "role": "Marksman",
-      "specialty": "BurstReap",
+      "specialty": "Burst, Finisher",
       "quote": "No quote.",
       "releaseDate": "2019-04-23",
       "baseStats": {
-        "hp": "22605.4",
-        "mana": "00",
+        "hp": "2260",
+        "hpRegen": "5.4",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "116",
         "physicalDefense": "15",
         "movementSpeed": "240"
@@ -8927,12 +8766,14 @@
       "price": "32000 599",
       "lane": "Roam",
       "role": "Tank Fighter",
-      "specialty": "Crowd ControlInitiator",
+      "specialty": "Crowd Control, Initiator",
       "quote": "\"Welcome to my castle, my friend.\"",
       "releaseDate": "2017",
       "baseStats": {
-        "hp": "28198.4",
-        "mana": "4302.4",
+        "hp": "2819",
+        "hpRegen": "8.4",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "135",
         "physicalDefense": "21",
         "movementSpeed": "260"
@@ -9126,12 +8967,14 @@
       "price": "32000 599",
       "lane": "Exp Lane",
       "role": "Fighter",
-      "specialty": "BurstMagic Damage",
+      "specialty": "Burst, Magic Damage",
       "quote": "\"I'm born with talent.\"",
       "releaseDate": "2019-02-21",
       "baseStats": {
-        "hp": "25287.8",
-        "mana": "00",
+        "hp": "2350",
+        "hpRegen": "7.8",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "126",
         "physicalDefense": "18",
         "movementSpeed": "260"
@@ -9355,12 +9198,14 @@
       "price": "32000 599",
       "lane": "Jungle",
       "role": "Assassin",
-      "specialty": "BurstMagic Damage",
+      "specialty": "Burst, Magic Damage",
       "quote": "\"I'm bound by nothing – be it family or destiny.\"",
       "releaseDate": "2018-02-20",
       "baseStats": {
-        "hp": "25787.8",
-        "mana": "46016",
+        "hp": "2419",
+        "hpRegen": "7.8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "119",
         "physicalDefense": "18",
         "movementSpeed": "260"
@@ -9586,13 +9431,15 @@
       "price": "32000 599",
       "lane": "Gold Lane",
       "role": "Marksman",
-      "specialty": "FinisherDamage",
+      "specialty": "Finisher, Damage",
       "quote": "\"Hanabi, sannjyo!\"",
       "releaseDate": "2018-04-17",
       "baseStats": {
-        "hp": "25106",
-        "mana": "39015",
-        "physicalAttack": "105",
+        "hp": "2260",
+        "hpRegen": "6",
+        "mana": "500",
+        "manaRegen": "4",
+        "physicalAttack": "111",
         "physicalDefense": "17",
         "movementSpeed": "245"
       }
@@ -9698,18 +9545,6 @@
         "id": 10
       },
       {
-        "name": "Neon Glamour",
-        "image": "https://raw.githubusercontent.com/RyuDevGFX/version2/main/Version_3.13/UPDATED_LANDSCAPE_IMAGE/Hanabi-Neon-Glamour.jpg",
-        "type": "Updated Skin",
-        "id": 11
-      },
-      {
-        "name": "Golden Month",
-        "image": "https://raw.githubusercontent.com/RyuDevGFX/version2/main/Version_3.13/UPDATED_LANDSCAPE_IMAGE/Hanabi-Golden-Month.jpg",
-        "type": "Updated Skin",
-        "id": 12
-      },
-      {
         "name": "Chic Glamour",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/4e/Hanabi_Chic_Glamour.png/revision/latest/scale-to-width-down/1000",
         "type": "New Skin",
@@ -9754,30 +9589,6 @@
           "skinInfo": 9,
           "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/hanabi/fiery-to-moonligth.zip"
         }
-      ],
-      [
-        {
-          "skinInfo": 2,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/fredrinn/renegade-backup.zip"
-        },
-        {
-          "skinInfo": 12,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/hanabi/resplendent-to-cresent.zip"
-        },
-        {
-          "skinInfo": 10,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/hanabi/resplendent-to-vessel.zip"
-        }
-      ],
-      [
-        {
-          "skinInfo": 3,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/fredrinn/renegade-backup.zip"
-        },
-        {
-          "skinInfo": 12,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/hanabi/viper-to-river.zip"
-        }
       ]
     ],
     "defaultSkins": [
@@ -9816,14 +9627,6 @@
       {
         "skinInfo": 10,
         "sc": "https://github.com/RyuDevGFX/V53/raw/main/v2.2/Hanabi-Vessel%20of%20rage.zip"
-      },
-      {
-        "skinInfo": 11,
-        "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.6/SKINS_UPCOMING/Hanabi-Neon-Glamour.zip"
-      },
-      {
-        "skinInfo": 12,
-        "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.11/SKIN_UPCOMING/hanabi-golden-month.zip"
       }
     ]
   },
@@ -9835,12 +9638,14 @@
       "price": "32000 599",
       "lane": "Jungle",
       "role": "Assassin",
-      "specialty": "PokeBurst",
+      "specialty": "Burst, Poke",
       "quote": "\"Out of my way or get torn to pieces!\"",
       "releaseDate": "2018-12-04",
       "baseStats": {
-        "hp": "25947",
-        "mana": "00",
+        "hp": "2594",
+        "hpRegen": "7",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "108",
         "physicalDefense": "17",
         "movementSpeed": "260"
@@ -9986,14 +9791,16 @@
       "price": "32000 599",
       "lane": "Gold Lane",
       "role": "Mage",
-      "specialty": "ChaseDamage",
+      "specialty": "Chase, Damage",
       "quote": "\"Magic is my life!\"",
       "releaseDate": "2018-11",
       "baseStats": {
-        "hp": "27017.2",
-        "mana": "49018",
-        "physicalAttack": "114",
-        "physicalDefense": "19",
+        "hp": "2260",
+        "hpRegen": "7.2",
+        "mana": "500",
+        "manaRegen": "4",
+        "physicalAttack": "115",
+        "physicalDefense": "17",
         "movementSpeed": "240"
       }
     },
@@ -10042,12 +9849,6 @@
         "image": "https://liquipedia.net/commons/images/thumb/e/ee/Harith_Time_Traveler_Skin.jpg/475px-Harith_Time_Traveler_Skin.jpg",
         "type": "Default Skin",
         "id": 1
-      },
-      {
-        "name": "Starlight Harith",
-        "image": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/IMG/harith-starligth.jpg",
-        "type": "Starlight Skin",
-        "id": 10
       },
       {
         "name": "Savannah Cat",
@@ -10200,10 +10001,6 @@
         "sc": "https://github.com/Hiro161123/Mage/raw/main/BACKUP%20HARITH.zip"
       },
       {
-        "skinInfo": 10,
-        "sc": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/harith-starlight.zip"
-      },
-      {
         "skinInfo": 3,
         "sc": "https://github.com/XXXRAINIER09/part-13/raw/main/harith%20elite.zip"
       },
@@ -10241,12 +10038,14 @@
       "price": "32000 599",
       "lane": "Jungle",
       "role": "Assassin Mage",
-      "specialty": "BurstPoke",
+      "specialty": "Burst, Poke",
       "quote": "\"Time for me to make my entrance!\"",
       "releaseDate": "2017-08-04",
       "baseStats": {
-        "hp": "25017.2",
-        "mana": "49018",
+        "hp": "2380",
+        "hpRegen": "7.2",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "114",
         "physicalDefense": "19",
         "movementSpeed": "240"
@@ -10335,12 +10134,6 @@
         "id": 7
       },
       {
-        "name": "Starcaster",
-        "image": "https://liquipedia.net/commons/images/thumb/5/5e/Harley_Starcaster_Skin.jpg/475px-Harley_Starcaster_Skin.jpg",
-        "type": "Special Skin",
-        "id": 8
-      },
-      {
         "name": "Star Magician",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/38/Harley_%28Star_Magician%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
@@ -10419,10 +10212,6 @@
         "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.5/SKIN_UPDATE/harley-collector.zip"
       },
       {
-        "skinInfo": 8,
-        "sc": "https://github.com/XXXRAINIER09/All-Version-Ryumoto-Patcher/raw/main/v36/upcoming%20skins/Harley%20Special.zip"
-      },
-      {
         "skinInfo": 9,
         "sc": "https://github.com/Hiro161123/Mage/raw/main/HARLEY%20ELITE.zip"
       }
@@ -10436,12 +10225,14 @@
       "price": "32000 599",
       "lane": "Jungle",
       "role": "Assassin",
-      "specialty": "ChaseBurst",
+      "specialty": "Chase, Burst",
       "quote": "\"Hayabusa, sannjyo!\"",
       "releaseDate": "2016",
       "baseStats": {
-        "hp": "24297.4",
+        "hp": "2270",
+        "hpRegen": "7.4",
         "mana": "",
+        "manaRegen": "",
         "physicalAttack": "117",
         "physicalDefense": "17",
         "movementSpeed": "260"
@@ -10631,12 +10422,14 @@
       "price": "32000 599",
       "lane": "Jungle",
       "role": "Assassin",
-      "specialty": "PushBurst",
+      "specialty": "Push, Burst",
       "quote": "\"Night falls, let the killing begin.\"",
       "releaseDate": "2017",
       "baseStats": {
-        "hp": "25997",
-        "mana": "16",
+        "hp": "2440",
+        "hpRegen": "7",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "121",
         "physicalDefense": "17",
         "movementSpeed": "255"
@@ -10792,12 +10585,14 @@
       "price": "24000 499",
       "lane": "Roam",
       "role": "Fighter Tank",
-      "specialty": "DamageRegen",
+      "specialty": "Damage, Regen",
       "quote": "\"The real warrior is here.\"",
       "releaseDate": "2017",
       "baseStats": {
-        "hp": "27898.4",
-        "mana": "00",
+        "hp": "2680",
+        "hpRegen": "8.4",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "123",
         "physicalDefense": "24",
         "movementSpeed": "260"
@@ -10913,31 +10708,76 @@
         "skinInfo": 6,
         "sc": "https://github.com/SourceBMT95/NEWTANK/raw/main/HILDA%20SPECIAL.zip"
       }
-    ]
+    ],
+    "skinToSkin": []
   },
   {
     "heroInfo": {
       "id": 133,
       "name": "Hirara",
       "portraitIcon": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_16_1235_1/100_71224844b111f09367df00e4f9b97753.png",
-      "price": "",
-      "lane": "",
-      "role": "",
-      "specialty": "ChaseFinisher",
-      "quote": "",
-      "releaseDate": "",
+      "price": "32000 599",
+      "lane": "Jungle",
+      "role": "Assassin",
+      "specialty": "Chase, Finisher",
+      "quote": "\"Even the fullest bloom hails before the scattering petals.\"",
+      "releaseDate": "2026-06-17",
       "baseStats": {
-        "hp": "",
+        "hp": "2440",
+        "hpRegen": "6.6",
         "mana": "",
-        "physicalAttack": "",
-        "physicalDefense": "",
-        "movementSpeed": ""
+        "manaRegen": "",
+        "physicalAttack": "125",
+        "physicalDefense": "18",
+        "movementSpeed": "260"
       }
     },
     "skill": {
-      "skillCount": 0,
-      "skillType": [],
-      "skillInfo": []
+      "skillCount": 5,
+      "skillType": [
+        "Passive",
+        "Skill 1",
+        "Skill 1 (combo)",
+        "Skill 2",
+        "Skill 2 (combo)"
+      ],
+      "skillInfo": [
+        {
+          "name": "Twin Fans: Ukifune",
+          "description": "Hirara has only two skills, representing her two weapons: Meisen-e and Kaerazu. Drag one skill onto the other to cast a combo skill. Hirara has 2 Crimson / Death Energy. Casting a combo skill consumes 1 Crimson / Death Energy. Energy recovery time is the same as the cooldown of Meisen-e. Consuming Energy interrupts the recovery process. Hirara only deals 30(+4*Hero Level)% damage to minions.",
+          "icons": [
+            "https://liquipedia.net/commons/images/d/dc/Hirara_Twin_Fans_Ukifune.png"
+          ]
+        },
+        {
+          "name": "Meisen-e",
+          "description": "Hirara rides the waves using Meisen-e, performing up to two joystick dashes (the first dash goes in her facing direction). She deals 150 (+50% Extra Physical Attack) Physical Damage to enemies hit.",
+          "icons": [
+            "https://liquipedia.net/commons/images/4/4b/Hirara_Meisen-e.png"
+          ]
+        },
+        {
+          "name": "Infernal Torrent",
+          "description": "Hirara enhances Meisen-e with the power of Kaerazu to cast a combo skill. After casting the first joystick dash of Meisen-e, she spins, dealing 2.5 times the Crimson Maple damage and immobilizing enemies for 0.8s.",
+          "icons": [
+            "https://liquipedia.net/commons/images/3/34/Hirara_Infernal_Torrent.png"
+          ]
+        },
+        {
+          "name": "Kaerazu",
+          "description": "Hirara uses Kaerazu to unleash the Crimson Maple, dealing 150 (+65% Extra Physical Attack) Physical Damage to enemies in a fan-shaped area. After a short delay, she deals damage again at the target location, dealing 2 times the initial Crimson Maple damage.",
+          "icons": [
+            "https://liquipedia.net/commons/images/9/91/Hirara_Kaerazu.png"
+          ]
+        },
+        {
+          "name": "Falling Maple",
+          "description": "Hirara enhances Kaerazu with the power of Meisen-e to cast a combo skill. She becomes untargetable and immobilized for up to 1s. After 0.6s, she deals 3 times Crimson Maple damage, and can then cast the second joystick dash of Meisen-e to end these states early.",
+          "icons": [
+            "https://liquipedia.net/commons/images/8/86/Hirara_Falling_Maple.png"
+          ]
+        }
+      ]
     },
     "skins": [
       {
@@ -10964,12 +10804,14 @@
       "price": "32000 599",
       "lane": "Roam",
       "role": "Tank",
-      "specialty": "GuardInitiator",
+      "specialty": "Guard, Initiator",
       "quote": "\"My mission is to protect lives.\"",
       "releaseDate": "2017",
       "baseStats": {
-        "hp": "260018.4",
-        "mana": "5004",
+        "hp": "2700",
+        "hpRegen": "18.4",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "105",
         "physicalDefense": "17",
         "movementSpeed": "260"
@@ -11101,14 +10943,16 @@
       "price": "32000 599",
       "lane": "Gold Lane",
       "role": "Marksman",
-      "specialty": "ReapBurst",
+      "specialty": "Finisher, Burst",
       "quote": "\"Let's Go!\"",
       "releaseDate": "2017-08-15",
       "baseStats": {
-        "hp": "25407",
-        "mana": "00",
-        "physicalAttack": "118",
-        "physicalDefense": "17",
+        "hp": "2260",
+        "hpRegen": "7",
+        "mana": "",
+        "manaRegen": "",
+        "physicalAttack": "125",
+        "physicalDefense": "16",
         "movementSpeed": "260"
       }
     },
@@ -11282,15 +11126,17 @@
       "price": "32000 599",
       "lane": "Gold Lane",
       "role": "Marksman",
-      "specialty": "ReapDamage",
+      "specialty": "Finisher, Damage",
       "quote": "\"It's my way, or the highway!\"",
       "releaseDate": "2023-07-08",
       "baseStats": {
-        "hp": "26208",
-        "mana": "4403",
+        "hp": "2260",
+        "hpRegen": "8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "100",
-        "physicalDefense": "17",
-        "movementSpeed": "240"
+        "physicalDefense": "16",
+        "movementSpeed": "250"
       }
     },
     "skill": {
@@ -11427,12 +11273,14 @@
       "price": "32000 599",
       "lane": "Roam",
       "role": "Fighter",
-      "specialty": "ChargeBurst",
+      "specialty": "Charge, Burst",
       "quote": "No quote.",
       "releaseDate": "2018",
       "baseStats": {
-        "hp": "26587.8",
-        "mana": "43016",
+        "hp": "2480",
+        "hpRegen": "7.8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "119",
         "physicalDefense": "24",
         "movementSpeed": "255"
@@ -11614,12 +11462,14 @@
       "price": "32000 599",
       "lane": "Roam",
       "role": "Tank Support",
-      "specialty": "SupportCrowd Control",
+      "specialty": "Support, Crowd Control",
       "quote": "\"Come on, let's roll!\"",
       "releaseDate": "2017",
       "baseStats": {
-        "hp": "28098.4",
-        "mana": "00",
+        "hp": "2700",
+        "hpRegen": "8.4",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "120",
         "physicalDefense": "27",
         "movementSpeed": "255"
@@ -11839,12 +11689,14 @@
       "price": "32000 599",
       "lane": "Jungle",
       "role": "Assassin",
-      "specialty": "ChaseDamage",
+      "specialty": "Chase, Damage",
       "quote": "\"Time to drop the beat of the flash!\"",
       "releaseDate": "2022-11-18",
       "baseStats": {
-        "hp": "26787.8",
-        "mana": "00",
+        "hp": "2519",
+        "hpRegen": "7.8",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "119",
         "physicalDefense": "20",
         "movementSpeed": "260"
@@ -11915,12 +11767,6 @@
         "id": 3
       },
       {
-        "name": "Hyperlight Runner",
-        "image": "https://raw.githubusercontent.com/RyuDevGFX/version2/main/Version_3.13/UPDATED_LANDSCAPE_IMAGE/Joy-Hyper-Runner.jpg",
-        "type": "Updated Skin",
-        "id": 4
-      },
-      {
         "name": "ONIC PH",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/36/Joy_%28Onic_PH%29.jpg.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
@@ -11945,22 +11791,7 @@
         "id": 9
       }
     ],
-    "skinToSkin": [
-      [
-        {
-          "skinInfo": 3,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/harley/naughty-joker-backup.zip"
-        },
-        {
-          "skinInfo": 4,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/joy/royal-to-exostare.zip"
-        },
-        {
-          "skinInfo": 5,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/joy/royale-to-onic.zip"
-        }
-      ]
-    ],
+    "skinToSkin": [],
     "defaultSkins": [
       {
         "skinInfo": 1,
@@ -11979,10 +11810,6 @@
         "sc": "https://github.com/Hiro161123/Assassin/raw/main/JOY%20ELITE.zip"
       },
       {
-        "skinInfo": 4,
-        "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.2/Upcoming%20Skins/joy-hyperlight-runner.zip"
-      },
-      {
         "skinInfo": 5,
         "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.7/SKINS_UPCOMING/joy-onic-ph.zip"
       }
@@ -11996,12 +11823,14 @@
       "price": "32000 599",
       "lane": "Jungle",
       "role": "Assassin Fighter",
-      "specialty": "ChaseMagic Damage",
+      "specialty": "Chase, Magic Damage",
       "quote": "\"I, am more than a weapon.\"",
       "releaseDate": "2022-05-24",
       "baseStats": {
-        "hp": "28787.8",
-        "mana": "42016",
+        "hp": "2700",
+        "hpRegen": "7.8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "128",
         "physicalDefense": "24",
         "movementSpeed": "262"
@@ -12099,12 +11928,6 @@
         "id": 5
       },
       {
-        "name": "Meowkin Hunter",
-        "image": "https://raw.githubusercontent.com/RyuDevGFX/version2/main/Version_3.13/UPDATED_LANDSCAPE_IMAGE/Julian-Meowkin.jpg",
-        "type": "Updated Skin",
-        "id": 7
-      },
-      {
         "name": "Meowkin Tracker",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5f/Julian_%28Meowkin_Tracker%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "New Skin",
@@ -12132,16 +11955,6 @@
         {
           "skinInfo": 4,
           "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/julian/silent-to-reverse-string.zip"
-        }
-      ],
-      [
-        {
-          "skinInfo": 7,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/julian/meowkin-backup.zip"
-        },
-        {
-          "skinInfo": 2,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/julian/meowkin-to-itachi.zip"
         }
       ],
       [
@@ -12179,10 +11992,6 @@
       {
         "skinInfo": 6,
         "sc": "https://github.com/RyuDevGFX/V53/raw/main/v78/Julian-starlight.zip"
-      },
-      {
-        "skinInfo": 7,
-        "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.5/SKIN_UPDATE/julian-fatcat-update.zip"
       }
     ]
   },
@@ -12194,12 +12003,14 @@
       "price": "32000 599",
       "lane": "Mid Lane",
       "role": "Mage Assassin",
-      "specialty": "BurstCharge",
+      "specialty": "Burst, Charge",
       "quote": "\"The southern seas are my domain.\"",
       "releaseDate": "2018",
       "baseStats": {
-        "hp": "24917.2",
-        "mana": "49518",
+        "hp": "2440",
+        "hpRegen": "7.2",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "105",
         "physicalDefense": "18",
         "movementSpeed": "240"
@@ -12363,14 +12174,16 @@
       "price": "32000 599",
       "lane": "Mid Lane",
       "role": "Mage",
-      "specialty": "PokeReap",
+      "specialty": "Poke, Finisher",
       "quote": "\"Urana tte age you ka!\"",
       "releaseDate": "2016",
       "baseStats": {
-        "hp": "25567",
-        "mana": "51921",
+        "hp": "2380",
+        "hpRegen": "7",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "118",
-        "physicalDefense": "19",
+        "physicalDefense": "17",
         "movementSpeed": "240"
       }
     },
@@ -12642,15 +12455,17 @@
       "price": "32000 599",
       "lane": "Roam",
       "role": "Support Fighter",
-      "specialty": "ControlCharge",
+      "specialty": "Initiator, Charge",
       "quote": "\"Mmhp... I am the power of light incarnate\"",
       "releaseDate": "2018",
       "baseStats": {
-        "hp": "260910.4",
-        "mana": "40012",
+        "hp": "2440",
+        "hpRegen": "10.4",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "120",
-        "physicalDefense": "21",
-        "movementSpeed": "270"
+        "physicalDefense": "22",
+        "movementSpeed": "240"
       }
     },
     "skill": {
@@ -12813,12 +12628,14 @@
       "price": "32000 599",
       "lane": "Roam",
       "role": "Support Fighter",
-      "specialty": "Control/Regen",
+      "specialty": "Control, Regen",
       "quote": "No quote.",
       "releaseDate": "2025-03-19",
       "baseStats": {
-        "hp": "25007.8",
+        "hp": "2500",
+        "hpRegen": "7.8",
         "mana": "",
+        "manaRegen": "",
         "physicalAttack": "126",
         "physicalDefense": "18",
         "movementSpeed": "260"
@@ -12930,12 +12747,14 @@
       "price": "32000 599",
       "lane": "Jungle",
       "role": "Assassin",
-      "specialty": "ReapMagic Damage",
+      "specialty": "Finisher, Magic Damage",
       "quote": "\"My pleasure.\"",
       "releaseDate": "2016",
       "baseStats": {
-        "hp": "26337.8",
-        "mana": "43116",
+        "hp": "2474",
+        "hpRegen": "7.8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "121",
         "physicalDefense": "20",
         "movementSpeed": "260"
@@ -13089,12 +12908,14 @@
       "price": "24000 499",
       "lane": "Gold Lane",
       "role": "Marksman",
-      "specialty": "ReapDamage",
+      "specialty": "Finisher, Damage",
       "quote": "\"I've been waiting for too long.\"",
       "releaseDate": "2017-07-05",
       "baseStats": {
-        "hp": "25788",
-        "mana": "44015",
+        "hp": "2320",
+        "hpRegen": "8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "120",
         "physicalDefense": "17",
         "movementSpeed": "240"
@@ -13312,12 +13133,14 @@
       "price": "32000 599",
       "lane": "Roam",
       "role": "Fighter",
-      "specialty": "",
+      "specialty": "Damage, Regen",
       "quote": "\"Sand rises when I give the word!\"",
       "releaseDate": "2020-08-06",
       "baseStats": {
-        "hp": "27787",
-        "mana": "00",
+        "hp": "2600",
+        "hpRegen": "7",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "109",
         "physicalDefense": "23",
         "movementSpeed": "250"
@@ -13443,12 +13266,14 @@
       "price": "32000 599",
       "lane": "Roam",
       "role": "Tank",
-      "specialty": "InitiatorCrowd Control",
+      "specialty": "Initiator, Crowd Control",
       "quote": "\"All shall succumb to my power.\"",
       "releaseDate": "2019",
       "baseStats": {
-        "hp": "27799.4",
-        "mana": "4603",
+        "hp": "2670",
+        "hpRegen": "9.4",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "117",
         "physicalDefense": "19",
         "movementSpeed": "255"
@@ -13681,14 +13506,16 @@
       "price": "32000 599",
       "lane": "Mid Lane",
       "role": "Marksman Mage",
-      "specialty": "DamageMagic Damage",
+      "specialty": "Damage, Magic Damage",
       "quote": "No quote.",
       "releaseDate": "2018-10",
       "baseStats": {
-        "hp": "24508",
+        "hp": "2380",
+        "hpRegen": "8",
         "mana": "",
-        "physicalAttack": "90",
-        "physicalDefense": "22",
+        "manaRegen": "",
+        "physicalAttack": "100",
+        "physicalDefense": "17",
         "movementSpeed": "245"
       }
     },
@@ -13898,12 +13725,14 @@
       "price": "32000 599",
       "lane": "Jungle",
       "role": "Assassin",
-      "specialty": "ChaseBurst",
+      "specialty": "Chase, Burst",
       "quote": "\"Thorns remain should petals fall.\"",
       "releaseDate": "2017",
       "baseStats": {
-        "hp": "25497",
-        "mana": "45016",
+        "hp": "2390",
+        "hpRegen": "7",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "124",
         "physicalDefense": "16",
         "movementSpeed": "260"
@@ -14103,12 +13932,14 @@
       "price": "32000 599",
       "lane": "Exp Lane",
       "role": "Fighter",
-      "specialty": "ChaseBurst",
+      "specialty": "Chase, Burst",
       "quote": "\"This land is our homeland, and it will soon be your burial ground.\"",
       "releaseDate": "23-05-2017",
       "baseStats": {
-        "hp": "26287",
-        "mana": "00",
+        "hp": "2450",
+        "hpRegen": "7",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "119",
         "physicalDefense": "21",
         "movementSpeed": "260"
@@ -14289,15 +14120,17 @@
       "price": "2000 299",
       "lane": "Gold Lane",
       "role": "Marksman",
-      "specialty": "ReapDamage",
+      "specialty": "Finisher, Damage",
       "quote": "\"Ready? Go!\"",
       "releaseDate": "2016",
       "baseStats": {
-        "hp": "25005.4",
-        "mana": "42414",
-        "physicalAttack": "125",
-        "physicalDefense": "15",
-        "movementSpeed": "240"
+        "hp": "2320",
+        "hpRegen": "5.4",
+        "mana": "500",
+        "manaRegen": "4",
+        "physicalAttack": "133",
+        "physicalDefense": "17",
+        "movementSpeed": "250"
       }
     },
     "skill": {
@@ -14526,12 +14359,14 @@
       "price": "32000 599",
       "lane": "Jungle",
       "role": "Fighter",
-      "specialty": "ChaseBurst",
+      "specialty": "Chase, Burst",
       "quote": "No quote.",
       "releaseDate": "2018",
       "baseStats": {
-        "hp": "27387",
-        "mana": "00",
+        "hp": "2560",
+        "hpRegen": "7",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "126",
         "physicalDefense": "21",
         "movementSpeed": "240"
@@ -14632,12 +14467,6 @@
         "id": 9
       },
       {
-        "name": "Lunar Fest",
-        "image": "https://raw.githubusercontent.com/RyuDevGFX/version2/main/Version_3.13/UPDATED_LANDSCAPE_IMAGE/Leomord-Lunar-Fest.jpg",
-        "type": "Updated Skin",
-        "id": 10
-      },
-      {
         "name": "Auspicious Blaze",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/cb/Leomord_Auspicious_Blaze.png/revision/latest/scale-to-width-down/1000",
         "type": "New Skin",
@@ -14704,10 +14533,6 @@
       {
         "skinInfo": 9,
         "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.2/Upcoming%20Skins/leomord-nightmare-count.zip"
-      },
-      {
-        "skinInfo": 10,
-        "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.12/SKIN_UPCOMING/leomord-lunar-fest.zip"
       }
     ]
   },
@@ -14719,14 +14544,16 @@
       "price": "32000 599",
       "lane": "Gold Lane",
       "role": "Marksman Assassin",
-      "specialty": "ReapBurst",
+      "specialty": "Finisher, Burst",
       "quote": "\"Sniper ready. Give me a target.\"",
       "releaseDate": "2018-01",
       "baseStats": {
-        "hp": "22807.2",
+        "hp": "2260",
+        "hpRegen": "7.2",
         "mana": "",
+        "manaRegen": "",
         "physicalAttack": "145",
-        "physicalDefense": "14",
+        "physicalDefense": "15",
         "movementSpeed": "240"
       }
     },
@@ -14855,12 +14682,6 @@
         "id": 14
       },
       {
-        "name": "Falcon Mistress",
-        "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/ac/Lesley_%28Falcon_Mistress%29.jpg/revision/latest/scale-to-width-down/1000?cb=20250209074944",
-        "type": "Collector Skin (Optimized)",
-        "id": 15
-      },
-      {
         "name": "Eye of the Sands",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/74/Lesley_%28Eye_of_the_Sands%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "New Skin",
@@ -14887,10 +14708,6 @@
       {
         "skinInfo": 1,
         "sc": "https://github.com/SourceBMT95/NEWMM/raw/main/BACKUP%20LESLEY.zip"
-      },
-      {
-        "skinInfo": 15,
-        "sc": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/lesley-falcon-misstress-optimized.zip"
       },
       {
         "skinInfo": 13,
@@ -14946,12 +14763,14 @@
       "price": "32000 599",
       "lane": "Jungle",
       "role": "Assassin",
-      "specialty": "ChaseBurst",
+      "specialty": "Chase, Burst",
       "quote": "\"Still waters run deep.\"",
       "releaseDate": "2019",
       "baseStats": {
-        "hp": "25787.8",
+        "hp": "2369",
+        "hpRegen": "7.8",
         "mana": "",
+        "manaRegen": "",
         "physicalAttack": "125",
         "physicalDefense": "18",
         "movementSpeed": "260"
@@ -15117,14 +14936,16 @@
       "price": "32000 599",
       "lane": "Roam",
       "role": "Support Tank",
-      "specialty": "GuardCrowd Control",
+      "specialty": "Guard, Crowd Control",
       "quote": "\"I will protect you!\"",
       "releaseDate": "2016",
       "baseStats": {
-        "hp": "25799.6",
-        "mana": "48012",
+        "hp": "2342",
+        "hpRegen": "9.6",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "115",
-        "physicalDefense": "27",
+        "physicalDefense": "20",
         "movementSpeed": "260"
       }
     },
@@ -15248,7 +15069,8 @@
         "skinInfo": 8,
         "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_2.6/lolita-rising.zip"
       }
-    ]
+    ],
+    "skinToSkin": []
   },
   {
     "heroInfo": {
@@ -15258,12 +15080,14 @@
       "price": "32000 599",
       "lane": "Exp Lane",
       "role": "Fighter",
-      "specialty": "RegenDamage",
+      "specialty": "Regen, Damage",
       "quote": "No quote.",
       "releaseDate": "2024-12-21",
       "baseStats": {
-        "hp": "25508",
-        "mana": "00",
+        "hp": "2550",
+        "hpRegen": "8",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "119",
         "physicalDefense": "21",
         "movementSpeed": "260"
@@ -15386,14 +15210,16 @@
       "price": "32000 599",
       "lane": "Mid Lane",
       "role": "Mage",
-      "specialty": "BurstDamage",
+      "specialty": "Burst, Damage",
       "quote": "\"Come and join me, in my dream world.\"",
       "releaseDate": "2018",
       "baseStats": {
-        "hp": "26216.8",
-        "mana": "54023",
+        "hp": "2440",
+        "hpRegen": "6.8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "115",
-        "physicalDefense": "15",
+        "physicalDefense": "18",
         "movementSpeed": "240"
       }
     },
@@ -15669,14 +15495,16 @@
       "price": "32000 599",
       "lane": "Mid Lane",
       "role": "Mage",
-      "specialty": "SupportCrowd Control",
+      "specialty": "Support, Crowd Control",
       "quote": "\"Gaze the stars and seek your path.\"",
       "releaseDate": "2020-05-16",
       "baseStats": {
-        "hp": "26017.2",
-        "mana": "52021",
+        "hp": "2440",
+        "hpRegen": "7.2",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "107",
-        "physicalDefense": "20",
+        "physicalDefense": "18",
         "movementSpeed": "250"
       }
     },
@@ -15914,12 +15742,14 @@
       "price": "32000 599",
       "lane": "Mid Lane",
       "role": "Mage",
-      "specialty": "PushDamage",
+      "specialty": "Push, Damage",
       "quote": "\"It's time to go to the Eruditio, for some fun!\"",
       "releaseDate": "2019-07-23",
       "baseStats": {
-        "hp": "25016.8",
-        "mana": "50019",
+        "hp": "2380",
+        "hpRegen": "6.8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "113",
         "physicalDefense": "17",
         "movementSpeed": "245"
@@ -16153,14 +15983,16 @@
       "price": "32000 599",
       "lane": "Roam",
       "role": "Support",
-      "specialty": "Crowd Control/Support",
+      "specialty": "Crowd Control, Support",
       "quote": "\"An artist's work is never finished.\"",
       "releaseDate": "2026-03-11",
       "baseStats": {
-        "hp": "274012.4",
-        "mana": "5004",
+        "hp": "2950",
+        "hpRegen": "22.4",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "115",
-        "physicalDefense": "25",
+        "physicalDefense": "30",
         "movementSpeed": "260"
       }
     },
@@ -16219,7 +16051,8 @@
         "id": 2
       }
     ],
-    "defaultSkins": []
+    "defaultSkins": [],
+    "skinToSkin": []
   },
   {
     "heroInfo": {
@@ -16229,12 +16062,14 @@
       "price": "32000 599",
       "lane": "Jungle",
       "role": "Fighter",
-      "specialty": "ReapCharge",
+      "specialty": "Finisher, Charge",
       "quote": "\"Three thousand worlds, and not a single worthy foe!\"",
       "releaseDate": "2018",
       "baseStats": {
-        "hp": "27387",
-        "mana": "00",
+        "hp": "2560",
+        "hpRegen": "7",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "128",
         "physicalDefense": "25",
         "movementSpeed": "260"
@@ -16414,14 +16249,16 @@
       "price": "32000 599",
       "lane": "Exp Lane",
       "role": "Fighter Tank",
-      "specialty": "PushDamage",
+      "specialty": "Push, Damage",
       "quote": "\"The fire of battle never extinguishes.\"",
       "releaseDate": "2019-09-17",
       "baseStats": {
-        "hp": "20433.8",
-        "mana": "00",
-        "physicalAttack": "91",
-        "physicalDefense": "10",
+        "hp": "1100",
+        "hpRegen": "3.8",
+        "mana": "",
+        "manaRegen": "",
+        "physicalAttack": "110",
+        "physicalDefense": "15",
         "movementSpeed": "250"
       }
     },
@@ -16577,12 +16414,14 @@
       "price": "32000 599",
       "lane": "Roam",
       "role": "Support Assassin",
-      "specialty": "InitiatorGuard",
+      "specialty": "Initiator, Guard",
       "quote": "\"Always on the way!\"",
       "releaseDate": "2020-12-12",
       "baseStats": {
-        "hp": "25616.8",
-        "mana": "43016",
+        "hp": "2530",
+        "hpRegen": "6.8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "120",
         "physicalDefense": "22",
         "movementSpeed": "252"
@@ -16722,15 +16561,17 @@
       "price": "32000 599",
       "lane": "Gold Lane",
       "role": "Marksman",
-      "specialty": "ReapDamage",
+      "specialty": "Finisher, Damage",
       "quote": "\"NEED SOME STITCHES? I CAN HELP! *GIGGLES*\"",
       "releaseDate": "2022-02-22",
       "baseStats": {
-        "hp": "24606.6",
-        "mana": "44815",
+        "hp": "2320",
+        "hpRegen": "6.6",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "123",
-        "physicalDefense": "18",
-        "movementSpeed": "248"
+        "physicalDefense": "17",
+        "movementSpeed": "240"
       }
     },
     "skill": {
@@ -16792,12 +16633,6 @@
         "id": 3
       },
       {
-        "name": "Cursewalker",
-        "image": "https://liquipedia.net/commons/images/thumb/9/91/Melissa_Cursewalker.png/475px-Melissa_Cursewalker.png",
-        "type": "Starlight Skin",
-        "id": 4
-      },
-      {
         "name": "SPARKLE Melissa",
         "image": "https://liquipedia.net/commons/images/thumb/d/d3/SPARKLE_Melissa.jpg/475px-SPARKLE_Melissa.jpg",
         "type": "ALLSTAR Skin",
@@ -16823,16 +16658,6 @@
       }
     ],
     "skinToSkin": [
-      [
-        {
-          "skinInfo": 4,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/mellisa/mellisa-backup.zip"
-        },
-        {
-          "skinInfo": 3,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/mellisa/nightwalker-to-nabara.zip"
-        }
-      ],
       [
         {
           "skinInfo": 5,
@@ -16886,10 +16711,6 @@
         "sc": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/melissa-nobara-revamp.zip"
       },
       {
-        "skinInfo": 4,
-        "sc": "https://github.com/RyuDevGFX/V53/raw/main/v78/Melissa%20Night%20Walker.zip"
-      },
-      {
         "skinInfo": 5,
         "sc": "https://github.com/Hiro161123/Marksman/raw/main/MELISA%20SPARKLE.zip"
       },
@@ -16911,10 +16732,12 @@
       "quote": "\"I, Minotaur, will finish off what was left undone!\"",
       "releaseDate": "2016",
       "baseStats": {
-        "hp": "28598.8",
-        "mana": "00",
+        "hp": "2750",
+        "hpRegen": "8.8",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "123",
-        "physicalDefense": "18",
+        "physicalDefense": "23",
         "movementSpeed": "260"
       }
     },
@@ -17074,12 +16897,14 @@
       "price": "32000 599",
       "lane": "Exp Lane",
       "role": "Fighter",
-      "specialty": "InitiatorCrowd Control",
+      "specialty": "Initiator, Crowd Control",
       "quote": "No quote.",
       "releaseDate": "2018",
       "baseStats": {
-        "hp": "26987.4",
-        "mana": "38016",
+        "hp": "2520",
+        "hpRegen": "7.4",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "121",
         "physicalDefense": "23",
         "movementSpeed": "260"
@@ -17156,12 +16981,6 @@
         "id": 5
       },
       {
-        "name": "Golden Gala",
-        "image": "https://raw.githubusercontent.com/RyuDevGFX/version2/main/Version_3.13/UPDATED_LANDSCAPE_IMAGE/Minsithar-Golden-Gala.jpg",
-        "type": "Updated Skin",
-        "id": 6
-      },
-      {
         "name": "Symbol of Valor",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a5/Minsitthar_%28Symbol_of_Valor%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "New Skin",
@@ -17206,10 +17025,6 @@
       {
         "skinInfo": 5,
         "sc": "https://github.com/Hiro161123/Fighter/raw/main/MINSITTAR%20COLLECTOR.zip"
-      },
-      {
-        "skinInfo": 6,
-        "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.7/SKINS_UPCOMING/minsitthar-golden-gala.zip"
       }
     ]
   },
@@ -17221,15 +17036,17 @@
       "price": "10800",
       "lane": "Gold Lane",
       "role": "Marksman",
-      "specialty": "ReapDamage",
+      "specialty": "Finisher, Damage",
       "quote": "\"I am the moonlight that breaks through the darkness!\"",
       "releaseDate": "2016-09-22",
       "baseStats": {
-        "hp": "25246",
-        "mana": "44515",
-        "physicalAttack": "100",
+        "hp": "2320",
+        "hpRegen": "6",
+        "mana": "500",
+        "manaRegen": "4",
+        "physicalAttack": "115",
         "physicalDefense": "17",
-        "movementSpeed": "240"
+        "movementSpeed": "250"
       }
     },
     "skill": {
@@ -17476,14 +17293,16 @@
       "price": "32000 399",
       "lane": "Gold Lane",
       "role": "Marksman",
-      "specialty": "ReapChase",
+      "specialty": "Finisher, Chase",
       "quote": "\"I am vengeance incarnate.\"",
       "releaseDate": "20-03-2017",
       "baseStats": {
-        "hp": "24556.4",
-        "mana": "42015",
+        "hp": "2380",
+        "hpRegen": "6.4",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "125",
-        "physicalDefense": "16",
+        "physicalDefense": "18",
         "movementSpeed": "240"
       }
     },
@@ -17693,12 +17512,14 @@
       "price": "6500 299",
       "lane": "Mid Lane",
       "role": "Mage",
-      "specialty": "PokeBurst",
+      "specialty": "Poke, Burst",
       "quote": "\"Do you want to make friends with Nana?\"",
       "releaseDate": "2016",
       "baseStats": {
-        "hp": "25016.8",
-        "mana": "51018",
+        "hp": "2380",
+        "hpRegen": "6.8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "115",
         "physicalDefense": "17",
         "movementSpeed": "250"
@@ -17785,12 +17606,6 @@
         "image": "https://liquipedia.net/commons/images/thumb/b/b6/Nana_Mecha_Baby_Skin.jpg/475px-Nana_Mecha_Baby_Skin.jpg",
         "type": "Epic Skin",
         "id": 6
-      },
-      {
-        "name": "Sundress",
-        "image": "https://liquipedia.net/commons/images/thumb/9/97/Nana_Sundress_Skin.jpg/475px-Nana_Sundress_Skin.jpg",
-        "type": "Summer Skin",
-        "id": 7
       },
       {
         "name": "Aqua Pura",
@@ -17882,20 +17697,6 @@
       ],
       [
         {
-          "skinInfo": 7,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/nana/nana-backup.zip"
-        },
-        {
-          "skinInfo": 8,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/nana/sundress-to-aqua-pura.zip"
-        },
-        {
-          "skinInfo": 10,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/nana/slumber-to-mistbender.zip"
-        }
-      ],
-      [
-        {
           "skinInfo": 5,
           "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/nana/nana-backup.zip"
         },
@@ -17931,10 +17732,6 @@
         "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.4/SKIN_UPDATED/nana_mecha_baby.zip"
       },
       {
-        "skinInfo": 7,
-        "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.5/SKIN_REVAMP/nana-sundress.zip"
-      },
-      {
         "skinInfo": 8,
         "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.4/SKIN_UPDATED/nana_aqua_pura.zip"
       },
@@ -17956,12 +17753,14 @@
       "price": "32000 599",
       "lane": "Jungle",
       "role": "Assassin",
-      "specialty": "",
+      "specialty": "Chase, Finisher",
       "quote": "No quote.",
       "releaseDate": "2016-12",
       "baseStats": {
-        "hp": "26397",
-        "mana": "48616",
+        "hp": "2480",
+        "hpRegen": "7",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "121",
         "physicalDefense": "18",
         "movementSpeed": "260"
@@ -18091,7 +17890,8 @@
         "skinInfo": 9,
         "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.6/SKINS_UPCOMING/Natalia-soul-huntress.zip"
       }
-    ]
+    ],
+    "skinToSkin": []
   },
   {
     "heroInfo": {
@@ -18101,14 +17901,16 @@
       "price": "32000 599",
       "lane": "Gold Lane",
       "role": "Marksman",
-      "specialty": "BurstMagic Damage",
+      "specialty": "Burst, Magic Damage",
       "quote": "\"It is in despair that I see the fondest hopes.\"",
       "releaseDate": "2021-07-23",
       "baseStats": {
-        "hp": "25306",
-        "mana": "44315",
-        "physicalAttack": "115",
-        "physicalDefense": "17",
+        "hp": "2260",
+        "hpRegen": "6",
+        "mana": "500",
+        "manaRegen": "4",
+        "physicalAttack": "107",
+        "physicalDefense": "16",
         "movementSpeed": "245"
       }
     },
@@ -18304,12 +18106,14 @@
       "price": "32000 599",
       "lane": "Jungle",
       "role": "Assassin",
-      "specialty": "ChaseBurst",
+      "specialty": "Chase, Burst",
       "quote": "\"Gaze upon the edge of the void.\"",
       "releaseDate": "2023-09-30",
       "baseStats": {
-        "hp": "25497",
+        "hp": "2390",
+        "hpRegen": "7",
         "mana": "",
+        "manaRegen": "",
         "physicalAttack": "124",
         "physicalDefense": "16",
         "movementSpeed": "260"
@@ -18380,12 +18184,6 @@
         "id": 4
       },
       {
-        "name": "Voidewalker",
-        "image": "https://via.placeholder.com/475x270.png?text=New+Skin",
-        "type": "Updated Skin",
-        "id": 5
-      },
-      {
         "name": "Spectral Strider",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/7b/Nolan_Spectral_Strider.png/revision/latest/scale-to-width-down/1000",
         "type": "New Skin",
@@ -18432,10 +18230,6 @@
       {
         "skinInfo": 4,
         "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_2.7/Upcoming%20skin/Nolan%2011.11.zip"
-      },
-      {
-        "skinInfo": 5,
-        "sc": "https://github.com/SourceBMT95/NEWASSASSIN/raw/main/BASIC%20SKIN%20NOLAN.zip"
       }
     ]
   },
@@ -18447,14 +18241,16 @@
       "price": "32000 599",
       "lane": "Mid Lane",
       "role": "Mage",
-      "specialty": "BurstPoke",
+      "specialty": "Burst, Poke",
       "quote": "\"The falling stars brought us here.\"",
       "releaseDate": "2023-05-16",
       "baseStats": {
-        "hp": "24016.8",
-        "mana": "5404.6",
+        "hp": "2260",
+        "hpRegen": "6.8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "115",
-        "physicalDefense": "12",
+        "physicalDefense": "15",
         "movementSpeed": "240"
       }
     },
@@ -18505,12 +18301,6 @@
         "id": 1
       },
       {
-        "name": "Dark Star",
-        "image": "https://liquipedia.net/commons/images/thumb/b/b1/Novaria_Dark_Star_Skin.jpg/475px-Novaria_Dark_Star_Skin.jpg",
-        "type": "Basic Skin",
-        "id": 2
-      },
-      {
         "name": "Sugar Glaze",
         "image": "https://liquipedia.net/commons/images/thumb/9/9d/Novaria_Sugar_Glaze_Skin.jpg/475px-Novaria_Sugar_Glaze_Skin.jpg",
         "type": "Starlight Skin",
@@ -18542,26 +18332,12 @@
       },
       {
         "name": "Void Star",
-        "image": "https://raw.githubusercontent.com/Hehe1111111/bang-bang/main/data/cards/jufa_01.jpg",
+        "image": "https://liquipedia.net/commons/images/thumb/b/b1/Novaria_Dark_Star_Skin.jpg/475px-Novaria_Dark_Star_Skin.jpg",
         "type": "Default Skin",
         "id": 8
       }
     ],
     "skinToSkin": [
-      [
-        {
-          "skinInfo": 2,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/novaria/novaria-backup.zip"
-        },
-        {
-          "skinInfo": 4,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/novaria/dark-to-dragon.zip"
-        },
-        {
-          "skinInfo": 3,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/novaria/dark-to-sugar.zip"
-        }
-      ],
       [
         {
           "skinInfo": 3,
@@ -18577,10 +18353,6 @@
       {
         "skinInfo": 1,
         "sc": "https://github.com/RyuDevGFX/V53/raw/main/v94/Novaria%20Backup.zip"
-      },
-      {
-        "skinInfo": 2,
-        "sc": "https://github.com/RyuDevGFX/V53/raw/main/v95/Novaria-basic-skin.zip"
       },
       {
         "skinInfo": 3,
@@ -18600,13 +18372,15 @@
       "price": "32000",
       "lane": "Gold Lane",
       "role": "Marksman",
-      "specialty": "Finisher/Damage",
+      "specialty": "Finisher, Damage",
       "quote": "No quote.",
       "releaseDate": "2025-09-17",
       "baseStats": {
-        "hp": "23206",
-        "mana": "5004.0",
-        "physicalAttack": "",
+        "hp": "2320",
+        "hpRegen": "6",
+        "mana": "500",
+        "manaRegen": "4",
+        "physicalAttack": "120",
         "physicalDefense": "17",
         "movementSpeed": "240"
       }
@@ -18691,7 +18465,8 @@
         "skinInfo": 3,
         "sc": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/obsidia-imperatrix-arashi.zip"
       }
-    ]
+    ],
+    "skinToSkin": []
   },
   {
     "heroInfo": {
@@ -18701,15 +18476,17 @@
       "price": "32000 599",
       "lane": "Mid Lane",
       "role": "Mage",
-      "specialty": "BurstPoke",
+      "specialty": "Burst, Poke",
       "quote": "\"Love outshines the golden crown!\"",
       "releaseDate": "2017-09-29",
       "baseStats": {
-        "hp": "24916.8",
-        "mana": "49523",
+        "hp": "2440",
+        "hpRegen": "6.8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "105",
         "physicalDefense": "18",
-        "movementSpeed": "240"
+        "movementSpeed": "250"
       }
     },
     "skill": {
@@ -18944,12 +18721,14 @@
       "price": "32000 599",
       "lane": "Exp Lane",
       "role": "Fighter Assassin",
-      "specialty": "ChaseDamage",
+      "specialty": "Chase, Damage",
       "quote": "\"A punch for a punch!\"",
       "releaseDate": "2021-01-15",
       "baseStats": {
-        "hp": "27989.8",
-        "mana": "00",
+        "hp": "2620",
+        "hpRegen": "9.8",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "121",
         "physicalDefense": "22",
         "movementSpeed": "260"
@@ -19032,12 +18811,6 @@
         "id": 4
       },
       {
-        "name": "Fulgent Punch",
-        "image": "https://liquipedia.net/commons/images/thumb/b/be/Paquito_Fulgent_Punch_Skin.jpg/475px-Paquito_Fulgent_Punch_Skin.jpg",
-        "type": "Starlight Skin",
-        "id": 5
-      },
-      {
         "name": "Blazing Tiger",
         "image": "https://liquipedia.net/commons/images/thumb/3/31/Paquito_Blazing_Tiger_Skin.jpg/475px-Paquito_Blazing_Tiger_Skin.jpg",
         "type": "Collector Skin",
@@ -19069,7 +18842,7 @@
       },
       {
         "name": "Golden Fist",
-        "image": "https://raw.githubusercontent.com/Hehe1111111/bang-bang/main/data/cards/pakuite_04.jpg",
+        "image": "https://liquipedia.net/commons/images/thumb/b/be/Paquito_Fulgent_Punch_Skin.jpg/475px-Paquito_Fulgent_Punch_Skin.jpg",
         "type": "Default Skin",
         "id": 13
       }
@@ -19114,10 +18887,6 @@
       {
         "skinInfo": 4,
         "sc": "https://github.com/XXXRAINIER09/v1.20-Part-20-/raw/main/paquito%20special.zip"
-      },
-      {
-        "skinInfo": 5,
-        "sc": "https://github.com/XXXRAINIER09/v23-Upcoming-skins/raw/main/paquito%20starlight.zip"
       },
       {
         "skinInfo": 6,
@@ -19165,14 +18934,16 @@
       "price": "32000 599",
       "lane": "Mid Lane",
       "role": "Mage",
-      "specialty": "BurstPoke",
+      "specialty": "Burst, Poke",
       "quote": "\"Payback time.\"",
       "releaseDate": "2017",
       "baseStats": {
-        "hp": "24216.8",
-        "mana": "49018",
+        "hp": "2320",
+        "hpRegen": "6.8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "109",
-        "physicalDefense": "17",
+        "physicalDefense": "16",
         "movementSpeed": "240"
       }
     },
@@ -19438,12 +19209,14 @@
       "price": "32000 599",
       "lane": "Exp Lane",
       "role": "Fighter",
-      "specialty": "ChaseControl",
+      "specialty": "Regen, Damage",
       "quote": "\"Tremble in my presence.\"",
       "releaseDate": "2021-05-11",
       "baseStats": {
-        "hp": "282810.8",
-        "mana": "43021",
+        "hp": "2650",
+        "hpRegen": "10.8",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "132",
         "physicalDefense": "25",
         "movementSpeed": "252"
@@ -19490,28 +19263,16 @@
     },
     "skins": [
       {
-        "name": "Shadow of Dread",
-        "image": "https://liquipedia.net/commons/images/thumb/0/07/Phoveus_Shadow_of_Dread_Skin.jpg/475px-Phoveus_Shadow_of_Dread_Skin.jpg",
+        "name": "Chains of Sin",
+        "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5c/Phoveus_Chains_of_Sin.png/revision/latest/scale-to-width-down/1000",
         "type": "Default Skin",
         "id": 1
-      },
-      {
-        "name": "Horror Bringer",
-        "image": "https://liquipedia.net/commons/images/thumb/3/3c/Phoveus_Horror_Bringer_Skin.jpg/475px-Phoveus_Horror_Bringer_Skin.jpg",
-        "type": "Basic Skin",
-        "id": 2
       },
       {
         "name": "Matrix Maverick",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/95/Phoveus_Matrix_Maverick.png/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 3
-      },
-      {
-        "name": "Chains of Sin",
-        "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5c/Phoveus_Chains_of_Sin.png/revision/latest/scale-to-width-down/1000",
-        "type": "New Skin",
-        "id": 4
       },
       {
         "name": "Monolith Watcher",
@@ -19538,14 +19299,11 @@
         "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.4/SKIN_UPDATED/nana_mistbender.zip"
       },
       {
-        "skinInfo": 2,
-        "sc": "https://github.com/RyuDevGFX/UpdatedSkins/raw/main/Phoveus%20Horror%20Bringer.zip"
-      },
-      {
         "skinInfo": 3,
         "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.4/SKIN_UPCOMING/phoveus-matrix.zip"
       }
-    ]
+    ],
+    "skinToSkin": []
   },
   {
     "heroInfo": {
@@ -19555,14 +19313,16 @@
       "price": "32000 599",
       "lane": "Jungle",
       "role": "Marksman",
-      "specialty": "PushBurst",
+      "specialty": "Push, Burst",
       "quote": "No quote.",
       "releaseDate": "2020-04-21",
       "baseStats": {
-        "hp": "24256",
-        "mana": "44515",
-        "physicalAttack": "95",
-        "physicalDefense": "17",
+        "hp": "2260",
+        "hpRegen": "6",
+        "mana": "500",
+        "manaRegen": "4",
+        "physicalAttack": "100",
+        "physicalDefense": "16",
         "movementSpeed": "250"
       }
     },
@@ -19748,12 +19508,14 @@
       "price": "6500 299",
       "lane": "Roam",
       "role": "Support",
-      "specialty": "RegenGuard",
+      "specialty": "Regen, Guard",
       "quote": "\"Healing prayers for you!\"",
       "releaseDate": "2016",
       "baseStats": {
-        "hp": "24417.2",
-        "mana": "54523",
+        "hp": "2320",
+        "hpRegen": "7.2",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "117",
         "physicalDefense": "15",
         "movementSpeed": "245"
@@ -19901,12 +19663,14 @@
       "price": "24000 499",
       "lane": "Jungle",
       "role": "Fighter Marksman",
-      "specialty": "Marksman",
+      "specialty": "Finisher, Burst",
       "quote": "\"I see lots of prey!\"",
       "releaseDate": "2017-06-25",
       "baseStats": {
-        "hp": "27307.2",
-        "mana": "45015",
+        "hp": "2530",
+        "hpRegen": "7.2",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "128",
         "physicalDefense": "22",
         "movementSpeed": "240"
@@ -20125,14 +19889,16 @@
       "price": "32000 599",
       "lane": "Exp Lane",
       "role": "Fighter",
-      "specialty": "Crowd ControlRegen",
+      "specialty": "Crowd Control, Regen",
       "quote": "\"The hunt begins.\"",
       "releaseDate": "2017",
       "baseStats": {
-        "hp": "26467.8",
-        "mana": "45331",
-        "physicalAttack": "121",
-        "physicalDefense": "25",
+        "hp": "2331",
+        "hpRegen": "6",
+        "mana": "500",
+        "manaRegen": "6",
+        "physicalAttack": "129",
+        "physicalDefense": "18",
         "movementSpeed": "260"
       }
     },
@@ -20320,12 +20086,14 @@
       "price": "6500 299",
       "lane": "Jungle",
       "role": "Assassin",
-      "specialty": "ChargeReap",
+      "specialty": "Charge, Finisher",
       "quote": "\"Kill! All! At! Once\"",
       "releaseDate": "2016",
       "baseStats": {
-        "hp": "25997",
-        "mana": "44316",
+        "hp": "2500",
+        "hpRegen": "7",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "118",
         "physicalDefense": "20",
         "movementSpeed": "260"
@@ -20487,12 +20255,14 @@
       "price": "32000 599",
       "lane": "Mid Lane",
       "role": "Assassin Mage",
-      "specialty": "InitiatorReap",
+      "specialty": "Initiator, Finisher",
       "quote": "\"Shhh... When you gaze into the abyss, the abyss gazes back.\"",
       "releaseDate": "2018-07-18",
       "baseStats": {
-        "hp": "24016.8",
-        "mana": "49018",
+        "hp": "2401",
+        "hpRegen": "6.8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "110",
         "physicalDefense": "15",
         "movementSpeed": "240"
@@ -20703,12 +20473,14 @@
       "price": "32000 599",
       "lane": "Exp Lane",
       "role": "Fighter",
-      "specialty": "InitiatorMagic Damage",
+      "specialty": "Initiator, Magic Damage",
       "quote": "No quote.",
       "releaseDate": "2019-12-17",
       "baseStats": {
-        "hp": "28687.8",
-        "mana": "43016",
+        "hp": "2650",
+        "hpRegen": "7.8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "126",
         "physicalDefense": "22",
         "movementSpeed": "255"
@@ -20884,12 +20656,14 @@
       "price": "32000 599",
       "lane": "Exp Lane",
       "role": "Fighter Assassin",
-      "specialty": "Charge/Burst",
+      "specialty": "Charge, Burst",
       "quote": "\"The clouds are evershifting, but this heart remains steadfast.\"",
       "releaseDate": "2025-12-18",
       "baseStats": {
-        "hp": "280010.8",
-        "mana": "00",
+        "hp": "2800",
+        "hpRegen": "10.8",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "132",
         "physicalDefense": "25",
         "movementSpeed": "252"
@@ -20990,7 +20764,8 @@
         "id": 2
       }
     ],
-    "defaultSkins": []
+    "defaultSkins": [],
+    "skinToSkin": []
   },
   {
     "heroInfo": {
@@ -21000,12 +20775,14 @@
       "price": "32000 599",
       "lane": "Exp Lane",
       "role": "Fighter",
-      "specialty": "PushDamage",
+      "specialty": "Push, Damage",
       "quote": "No quote.",
       "releaseDate": "2016",
       "baseStats": {
-        "hp": "27588.2",
-        "mana": "40016",
+        "hp": "2500",
+        "hpRegen": "8.2",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "114",
         "physicalDefense": "23",
         "movementSpeed": "260"
@@ -21201,12 +20978,14 @@
       "price": "32000 599",
       "lane": "Jungle",
       "role": "Assassin Fighter",
-      "specialty": "ChaseBurst",
+      "specialty": "Chase, Burst",
       "quote": "No quote.",
       "releaseDate": "2024-09-21",
       "baseStats": {
-        "hp": "25497.0",
-        "mana": "00",
+        "hp": "2390",
+        "hpRegen": "7",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "124",
         "physicalDefense": "16",
         "movementSpeed": "225"
@@ -21316,12 +21095,14 @@
       "price": "32000 599",
       "lane": "Exp Lane",
       "role": "Fighter Tank",
-      "specialty": "BurstCrowd Control",
+      "specialty": "Burst, Crowd Control",
       "quote": "\"10 years... of imprisonment...\"",
       "releaseDate": "2019-06-04",
       "baseStats": {
-        "hp": "272810.8",
-        "mana": "43021",
+        "hp": "2619",
+        "hpRegen": "10.8",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "129",
         "physicalDefense": "19",
         "movementSpeed": "255"
@@ -21513,12 +21294,14 @@
       "price": "32000 599",
       "lane": "Exp Lane",
       "role": "Fighter",
-      "specialty": "ChaseDamage",
+      "specialty": "Chase, Damage",
       "quote": "\"Burn them all!\"",
       "releaseDate": "2018",
       "baseStats": {
-        "hp": "27587.4",
-        "mana": "00",
+        "hp": "2580",
+        "hpRegen": "7.4",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "107",
         "physicalDefense": "17",
         "movementSpeed": "250"
@@ -21680,10 +21463,12 @@
       "quote": "\"For honor!\"",
       "releaseDate": "2016",
       "baseStats": {
-        "hp": "26908.4",
-        "mana": "4502.4",
+        "hp": "2581",
+        "hpRegen": "8.4",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "112",
-        "physicalDefense": "20",
+        "physicalDefense": "25",
         "movementSpeed": "260"
       }
     },
@@ -21776,12 +21561,6 @@
         "id": 8
       },
       {
-        "name": "Celestial Guardian",
-        "image": "https://raw.githubusercontent.com/RyuDevGFX/version2/main/Version_3.13/UPDATED_LANDSCAPE_IMAGE/Tigreal-Celestial-Guardian.jpg",
-        "type": "Updated Skin",
-        "id": 9
-      },
-      {
         "name": "Steel Guardian",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8e/Tigreal_%28Steel_Guardian%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "New Skin",
@@ -21794,74 +21573,7 @@
         "id": 11
       }
     ],
-    "skinToSkin": [
-      [
-        {
-          "skinInfo": 3,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/tigreal/tigreal-backup.zip"
-        },
-        {
-          "skinInfo": 9,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/tigreal/fallen-to-celestial.zip"
-        },
-        {
-          "skinInfo": 5,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/tigreal/fallen-to-ligthborn.zip"
-        }
-      ],
-      [
-        {
-          "skinInfo": 6,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/tigreal/tigreal-backup.zip"
-        },
-        {
-          "skinInfo": 9,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/tigreal/gold-to-celestial.zip"
-        }
-      ],
-      [
-        {
-          "skinInfo": 2,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/tigreal/tigreal-backup.zip"
-        },
-        {
-          "skinInfo": 9,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/tigreal/guardian-to-celestial.zip"
-        },
-        {
-          "skinInfo": 5,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/tigreal/guardian-to-ligthborn.zip"
-        },
-        {
-          "skinInfo": 7,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/tigreal/guardian-to-marshal.zip"
-        }
-      ],
-      [
-        {
-          "skinInfo": 5,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/tigreal/tigreal-backup.zip"
-        },
-        {
-          "skinInfo": 9,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/tigreal/ligthborn-to-celestial.zip"
-        }
-      ],
-      [
-        {
-          "skinInfo": 4,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/tigreal/tigreal-backup.zip"
-        },
-        {
-          "skinInfo": 9,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/tigreal/slayer-to-celestial.zip"
-        },
-        {
-          "skinInfo": 5,
-          "sc": "https://github.com/RyuDevGFX/skin-to-skin-v2/raw/main/tigreal/slayer-to-ligthborn.zip"
-        }
-      ]
-    ],
+    "skinToSkin": [],
     "defaultSkins": [
       {
         "skinInfo": 1,
@@ -21894,10 +21606,6 @@
       {
         "skinInfo": 8,
         "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_2.6/tigreal-special.zip"
-      },
-      {
-        "skinInfo": 9,
-        "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.8/SKIN_UPCOMING/tigreal-celestial-guardian.zip"
       }
     ]
   },
@@ -21913,10 +21621,12 @@
       "quote": "\"Hmm... Uranus has awakened.\"",
       "releaseDate": "2018-05-07",
       "baseStats": {
-        "hp": "24896.4",
-        "mana": "4552.4",
+        "hp": "2380",
+        "hpRegen": "6.4",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "115",
-        "physicalDefense": "15",
+        "physicalDefense": "19",
         "movementSpeed": "260"
       }
     },
@@ -22064,14 +21774,16 @@
       "price": "32000 599",
       "lane": "Mid Lane",
       "role": "Mage",
-      "specialty": "BurstCrowd Control",
+      "specialty": "Burst, Crowd Control",
       "quote": "No quote.",
       "releaseDate": "2019-01-29",
       "baseStats": {
-        "hp": "24016.8",
-        "mana": "49021",
+        "hp": "2380",
+        "hpRegen": "6.8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "115",
-        "physicalDefense": "15",
+        "physicalDefense": "17",
         "movementSpeed": "250"
       }
     },
@@ -22339,14 +22051,16 @@
       "price": "32000 599",
       "lane": "Mid Lane",
       "role": "Mage",
-      "specialty": "BurstReap",
+      "specialty": "Burst, Finisher",
       "quote": "\"I didn't cure the pain, I harness it.\"",
       "releaseDate": "2021",
       "baseStats": {
-        "hp": "27017.2",
-        "mana": "51019",
+        "hp": "2500",
+        "hpRegen": "7.2",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "115",
-        "physicalDefense": "21",
+        "physicalDefense": "20",
         "movementSpeed": "240"
       }
     },
@@ -22538,15 +22252,17 @@
       "price": "32000 599",
       "lane": "Mid Lane",
       "role": "Mage",
-      "specialty": "DamageGuard",
+      "specialty": "Damage, Guard",
       "quote": "No quote.",
       "releaseDate": "2018",
       "baseStats": {
-        "hp": "25166.8",
-        "mana": "49518",
+        "hp": "2380",
+        "hpRegen": "6.8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "105",
-        "physicalDefense": "20",
-        "movementSpeed": "245"
+        "physicalDefense": "17",
+        "movementSpeed": "250"
       }
     },
     "skill": {
@@ -22773,15 +22489,17 @@
       "price": "32000 599",
       "lane": "Mid Lane",
       "role": "Mage",
-      "specialty": "PokeControl",
+      "specialty": "Poke, Control",
       "quote": "\"Hope will find a way even when all is forlorn.\"",
       "releaseDate": "2017",
       "baseStats": {
-        "hp": "24817.6",
-        "mana": "49020",
+        "hp": "2380",
+        "hpRegen": "7.6",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "112",
         "physicalDefense": "17",
-        "movementSpeed": "245"
+        "movementSpeed": "250"
       }
     },
     "skill": {
@@ -22956,15 +22674,17 @@
       "price": "32000 599",
       "lane": "Gold Lane",
       "role": "Marksman",
-      "specialty": "ReapBurst",
+      "specialty": "Finisher, Burst",
       "quote": "\"To me, fun is all that matters.\"",
       "releaseDate": "2019-11-26",
       "baseStats": {
-        "hp": "25405.4",
-        "mana": "42414",
-        "physicalAttack": "95",
-        "physicalDefense": "15",
-        "movementSpeed": "245"
+        "hp": "2320",
+        "hpRegen": "5.4",
+        "mana": "500",
+        "manaRegen": "4",
+        "physicalAttack": "110",
+        "physicalDefense": "17",
+        "movementSpeed": "240"
       }
     },
     "skill": {
@@ -23167,12 +22887,14 @@
       "price": "32000 599",
       "lane": "Exp Lane",
       "role": "Fighter",
-      "specialty": "RegenBurst",
+      "specialty": "Regen, Burst",
       "quote": "\"Light me up and watch the world burn!\"",
       "releaseDate": "2019-08-09",
       "baseStats": {
-        "hp": "9187.8",
-        "mana": "00",
+        "hp": "917",
+        "hpRegen": "7.8",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "117",
         "physicalDefense": "25",
         "movementSpeed": "260"
@@ -23336,14 +23058,16 @@
       "price": "32000 599",
       "lane": "Mid Lane",
       "role": "Mage",
-      "specialty": "DamageGuard",
+      "specialty": "Damage, Guard",
       "quote": "\"This time ... the choice is mine.\"",
       "releaseDate": "2022-03-22",
       "baseStats": {
-        "hp": "26166.8",
-        "mana": "67026",
+        "hp": "2380",
+        "hpRegen": "6.8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "111",
-        "physicalDefense": "15",
+        "physicalDefense": "17",
         "movementSpeed": "250"
       }
     },
@@ -23503,12 +23227,14 @@
       "price": "32000 599",
       "lane": "Jungle",
       "role": "Assassin Marksman",
-      "specialty": "FinisherChase",
+      "specialty": "Finisher, Chase",
       "quote": "No quote.",
       "releaseDate": "2017",
       "baseStats": {
-        "hp": "23207.2",
-        "mana": "5004",
+        "hp": "2320",
+        "hpRegen": "7.2",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "110",
         "physicalDefense": "22",
         "movementSpeed": "250"
@@ -23666,12 +23392,14 @@
       "price": "32000 599",
       "lane": "Jungle",
       "role": "Fighter Assassin",
-      "specialty": "BurstControl",
+      "specialty": "Burst, Control",
       "quote": "\"I AM YIN, AND I WON'T LOSE MYSELF, NO MATTER WHAT!\"",
       "releaseDate": "2022-01-18",
       "baseStats": {
-        "hp": "25789.8",
-        "mana": "0",
+        "hp": "2400",
+        "hpRegen": "9.8",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "109",
         "physicalDefense": "21",
         "movementSpeed": "252"
@@ -23834,12 +23562,14 @@
       "price": "32000 599",
       "lane": "Exp Lane",
       "role": "Fighter",
-      "specialty": "RegenDamage",
+      "specialty": "Regen, Damage",
       "quote": "\"I would rather betray the world, than let the world betray me.\"",
       "releaseDate": "2020-06-19",
       "baseStats": {
-        "hp": "269811.8",
-        "mana": "00",
+        "hp": "2520",
+        "hpRegen": "11.8",
+        "mana": "",
+        "manaRegen": "",
         "physicalAttack": "129",
         "physicalDefense": "21",
         "movementSpeed": "245"
@@ -24021,15 +23751,17 @@
       "price": "32000 599",
       "lane": "Mid Lane",
       "role": "Mage",
-      "specialty": "PokeBurst",
+      "specialty": "Burst, Poke",
       "quote": "\"Among the planes exists the equilibrium, which I was made for.\"",
       "releaseDate": "2021-02-12",
       "baseStats": {
-        "hp": "26517.2",
-        "mana": "51021",
+        "hp": "2320",
+        "hpRegen": "7.2",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "115",
-        "physicalDefense": "19",
-        "movementSpeed": "255"
+        "physicalDefense": "16",
+        "movementSpeed": "245"
       }
     },
     "skill": {
@@ -24120,7 +23852,8 @@
         "skinInfo": 4,
         "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.8/SKIN_UPCOMING/yve-radiant-lotus.zip"
       }
-    ]
+    ],
+    "skinToSkin": []
   },
   {
     "heroInfo": {
@@ -24130,14 +23863,16 @@
       "price": "32000",
       "lane": "Mid Lane",
       "role": "Mage",
-      "specialty": "Damage/Crowd Control",
+      "specialty": "Damage, Crowd Control",
       "quote": "\"This world alone befits my ambition.\"",
       "releaseDate": "2025-06-18",
       "baseStats": {
-        "hp": "25506.8",
-        "mana": "5004.0",
-        "physicalAttack": "",
-        "physicalDefense": "18",
+        "hp": "2380",
+        "hpRegen": "6.8",
+        "mana": "500",
+        "manaRegen": "4",
+        "physicalAttack": "95",
+        "physicalDefense": "17",
         "movementSpeed": "240"
       }
     },
@@ -24225,7 +23960,8 @@
         "skinInfo": 4,
         "sc": "https://github.com/RyuDevGFX/updated-skin-v2/raw/main/zetian-timeless-jade.zip"
       }
-    ]
+    ],
+    "skinToSkin": []
   },
   {
     "heroInfo": {
@@ -24235,15 +23971,17 @@
       "price": "32000 599",
       "lane": "Mid Lane",
       "role": "Mage",
-      "specialty": "ChaseDamage",
+      "specialty": "Chase, Damage",
       "quote": "\"Grovel before your King, human!\"",
       "releaseDate": "2017-11-27",
       "baseStats": {
-        "hp": "24016.8",
-        "mana": "49020",
+        "hp": "2380",
+        "hpRegen": "6.8",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "107",
-        "physicalDefense": "15",
-        "movementSpeed": "240"
+        "physicalDefense": "17",
+        "movementSpeed": "250"
       }
     },
     "skill": {
@@ -24406,14 +24144,16 @@
       "price": "32000 599",
       "lane": "Mid Lane",
       "role": "Mage",
-      "specialty": "DamageCrowd Control",
+      "specialty": "Damage, Crowd Control",
       "quote": "No quote.",
       "releaseDate": "2024-06-29",
       "baseStats": {
-        "hp": "26517.2",
-        "mana": "130028",
+        "hp": "2440",
+        "hpRegen": "7.2",
+        "mana": "1200",
+        "manaRegen": "9.6",
         "physicalAttack": "115",
-        "physicalDefense": "20",
+        "physicalDefense": "18",
         "movementSpeed": "245"
       }
     },
@@ -24539,12 +24279,14 @@
       "price": "15000",
       "lane": "Exp Lane",
       "role": "Fighter Assassin",
-      "specialty": "ChaseDamage",
+      "specialty": "Chase, Damage",
       "quote": "\"The Dragonborn is back!\"",
       "releaseDate": "2016",
       "baseStats": {
-        "hp": "26897",
-        "mana": "40516",
+        "hp": "2511",
+        "hpRegen": "7",
+        "mana": "500",
+        "manaRegen": "4",
         "physicalAttack": "123",
         "physicalDefense": "25",
         "movementSpeed": "265"

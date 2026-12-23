@@ -1,11 +1,11 @@
 {
+"0036de19b0e5857f72d7c168f88faa675ed01ac6": {
+"size": 15562388,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/shikongjianhao_03.zip"
+},
 "008dbc71219341d579d0b573f029b5ac5169fd97": {
 "size": 3856270,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/badang_02.zip"
-},
-"00b108ca6ff2577052fa628957813ab6ea8563c1": {
-"size": 2745294,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/gatot_07.zip"
 },
 "00cc06b63fd0a6b8752709f7116fad221f189dbf": {
 "size": 3116099,
@@ -51,6 +51,10 @@
 "size": 2917452,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/snow_03.zip"
 },
+"02a0f4da5ebf7eb71463d9de6b13b847eb8b94d7": {
+"size": 2074950,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/birdman_03.zip"
+},
 "02b47aa80128311653b03fe73c38e0df597ce5be": {
 "size": 758762,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/new-update-emote/86bb911a3b84a7c59b709b4d1f929e359bfcfb61/onic%20esport.zip"
@@ -91,10 +95,6 @@
 "size": 17509812,
 "url": "https://raw.githubusercontent.com/RyuDevGFX/version2/0f5d1dc44cd5fbe8eb5ae7c50f63dc622750c32f/Version_3.12/SKIN_UPCOMING/granger-soul-vessels.zip"
 },
-"050836307f217b3f4cb11ea4e455a18275b3b9ca": {
-"size": 3690147,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/claude_06.zip"
-},
 "05111cf043b90be36137b54af9efdc19a21f51d0": {
 "size": 4175955,
 "url": "https://raw.githubusercontent.com/SourceBMT95/NEWMAGE/e1237d5b20c30c29373842420fa0c66a82461dc0/BACKUP%20CECILION.zip"
@@ -107,13 +107,13 @@
 "size": 7307349,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/shooter_03.zip"
 },
+"054ce5b5156a5ea6807c7982b4fa4e36a8bec9be": {
+"size": 2277207,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/feilun_03.zip"
+},
 "054d2579eedf4a7ce9e452456a5d1d008dd8d72e": {
 "size": 7986119,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/xiongmao_08.zip"
-},
-"054d8726c42b050a0ae7c84d66c648fce9d786df": {
-"size": 4078049,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/greckon_06.zip"
 },
 "055226074b41bc296e3542b85f129fbf8995ac5a": {
 "size": 64010,
@@ -127,6 +127,10 @@
 "size": 3556570,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/wanwan_09.zip"
 },
+"05c2dc77795842b7eec9c051ad121e31c365a872": {
+"size": 3658110,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/hilda_03.zip"
+},
 "05e2375963751f4c74ef5b6d7226893884ec50ff": {
 "size": 5473545,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/wukong_01.zip"
@@ -135,9 +139,21 @@
 "size": 86003,
 "url": "https://raw.githubusercontent.com/RyuDevGFX/V53/d3612672f06a191de465c8d974f33427a7ee0af8/v60/hanabi%20all%20star%20emote.zip"
 },
+"0629112dd8dcdfff07aebfdb270f1cc7dbcbaf68": {
+"size": 7645730,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/shikongjianhao_08.zip"
+},
 "0646c55bc910c60553dfa50d2fdfe83e6aa0e756": {
 "size": 14738116,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kongfu_13.zip"
+},
+"0672c46077fb8e926b4f57b2f3d985e1cddd691d": {
+"size": 4741850,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/change_06.zip"
+},
+"06808d1e0a27b635e3ed8b0d21c3c4a952df327b": {
+"size": 5311475,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/entropy_08.zip"
 },
 "06fbc82e1ef53b1824fd60e054df040cf3886190": {
 "size": 4487916,
@@ -151,10 +167,6 @@
 "size": 38614,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Trail/f224c549c83b1c3394728cfb3180b61d9a4590fd/TRAIL%20GORD%20LEGEND.zip"
 },
-"073529fa41175ab2ebfeffad13c33b93bcd3b0a5": {
-"size": 5746953,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/fasha_02.zip"
-},
 "078128164a47d3620c4cf30a7c9251394e0c80e9": {
 "size": 10389027,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/nolanosborne_03.zip"
@@ -167,53 +179,25 @@
 "size": 2907116,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/gregory_07.zip"
 },
-"07faec1979a594304117e14e3aad1a73d2845263": {
-"size": 11789414,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mike_09.zip"
-},
-"0846de29e9c508060030072295c45d1d168b2356": {
-"size": 4092887,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/esmeralda_02.zip"
-},
-"08641ecff58300deee6e240aea41baa7f66eca76": {
-"size": 1355274,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/guinevere_01.zip"
-},
 "086a49921744793d03df5c09a9361dd92c5a1e85": {
 "size": 7221705,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/ninja_08.zip"
-},
-"0883c42840cd9139888a091c7ca3dda36a35a445": {
-"size": 4741850,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/change_06.zip"
 },
 "088c55730ac8029e3d36ac6538a00dc7217a261c": {
 "size": 5708386,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/atelasi_07.zip"
 },
-"089f9f378d82e14779213b389af9719eb45d2ebb": {
-"size": 24975922,
-"url": "https://raw.githubusercontent.com/RyuDevGFX/version2/0f5d1dc44cd5fbe8eb5ae7c50f63dc622750c32f/Version_3.8/SKIN_UPCOMING/tigreal-celestial-guardian.zip"
-},
 "08cfd332fd3d53d1ed38a3e67f9d6b48f424f463": {
 "size": 10416578,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/shooter_10.zip"
-},
-"0915702c37ed7d406c4bcfa282d7a6790163001f": {
-"size": 4442817,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/fashutanke_06.zip"
 },
 "091a974441c3dded53e683fec410b6a4dfa6a9f9": {
 "size": 8142457,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/vexana_02.zip"
 },
-"09554fb150ee7f081599004c3bfc1fa1c8529164": {
-"size": 2219063,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/hilda_01.zip"
-},
-"096798fcfaca58547690ee3da77ae266fb0e364f": {
-"size": 3560534,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/gregory_01.zip"
+"0945988e8a39da2d567187e12b76ae2c29dca54b": {
+"size": 2974775,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/hylos_05.zip"
 },
 "096e7e2492858531c08618d99944286cb3821a88": {
 "size": 15840890,
@@ -223,9 +207,17 @@
 "size": 3339832,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/fanny_06.zip"
 },
+"0a1232dc5cbc93575d00d130dc210a6bb843e11d": {
+"size": 3577894,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/fanny_05.zip"
+},
 "0a38eeb70ca214e4399050fe6bdd290e37aa2e32": {
 "size": 789160,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Recal/61fdac8641a4da099d0897ed7971aa48fcbe6063/FRANCO%20LEGEND.zip"
+},
+"0a57d182045f6cb967ce9222b9877bef38cdcfb4": {
+"size": 3560534,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/gregory_01.zip"
 },
 "0a5b4427c5e04dc3e5b87de505557e1cb25424f2": {
 "size": 14965935,
@@ -235,29 +227,21 @@
 "size": 3575687,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/selena_06.zip"
 },
-"0abe1033015ed538f221ecd2f66ebbcecd97e1da": {
-"size": 21736884,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/moskov_10.zip"
-},
 "0ae3d1335dac19c15ce035843bb9effd8d4b9604": {
 "size": 46629,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/new-emote-m3/a1b0293fc76e858d81e1502253e953eb0653b7e3/M3%20btk.zip"
-},
-"0b1b4eb34ad2389ffab48760fb0dfcaea0526960": {
-"size": 14630373,
-"url": "https://raw.githubusercontent.com/RyuDevGFX/version2/0f5d1dc44cd5fbe8eb5ae7c50f63dc622750c32f/Version_3.11/SKIN_UPCOMING/hanabi-golden-month.zip"
 },
 "0b21785b5c2a3e3d3666c50ad3115e593ba77946": {
 "size": 5447426,
 "url": "https://raw.githubusercontent.com/Cyypogi/Mage/14acc063c2c75b897a0e3665d916d998874eecad/Zhask.zip"
 },
-"0b42195a07a2530327887e6b2708a38e4e791b54": {
-"size": 2995986,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/change_05.zip"
-},
 "0b7108dff55f92e780378f7f07d4dfedd195eac2": {
 "size": 24359147,
 "url": "https://raw.githubusercontent.com/RyuDevGFX/updated-skin-v2/e7be98725c44cb59d0124dca22e1eef99692be29/argus-blade-rakshasha.zip"
+},
+"0c00e3d8cf1d39b842e6edcd49c04d768bece979": {
+"size": 7217893,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/blackdragon_08.zip"
 },
 "0c22345c440809da5943f3f1f9a37cda0e444fdf": {
 "size": 9961641,
@@ -271,33 +255,25 @@
 "size": 5248362,
 "url": "https://raw.githubusercontent.com/Hiro161123/Mage/97f5b188fa115539b8ecb55ab191ec48a13f1504/BACKUP%20AURORA.zip"
 },
-"0ccec32aa382e1d3363f0ab3165b9f3815151df1": {
-"size": 5370241,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/chargingshooter_03.zip"
-},
-"0cfc7cf56ee2eb4dfdba0248a60917184340433f": {
-"size": 4906583,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/huatufashi_03.zip"
-},
-"0d0fc71b89864c99019fae2b1adfe842bf512112": {
-"size": 6812783,
-"url": "https://raw.githubusercontent.com/RyuDevGFX/version2/0f5d1dc44cd5fbe8eb5ae7c50f63dc622750c32f/Version_3.6/SKINS_UPCOMING/Hanabi-Neon-Glamour.zip"
-},
-"0d475e2266f1d3318235eb50001ba961d6ac2575": {
-"size": 3028293,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/desertwarrior_04.zip"
-},
 "0d72ada99ef322219c910bb312c8df8c5bdb0462": {
 "size": 9534366,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kongfu_07.zip"
+},
+"0d97c4ece5614a4a10d46333c640b90deaa61fc4": {
+"size": 3246924,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/fasha_04.zip"
 },
 "0da6b16e4d3424332ec29f87f1e7b87417c11a29": {
 "size": 6915232,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/pakuite_02.zip"
 },
-"0db343275006cb6335eda7118880864d98c4f99f": {
-"size": 4003028,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/cici_01.zip"
+"0de101a28ddee60af431e48e33aafc11065ce4a0": {
+"size": 19534967,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/fanny_12.zip"
+},
+"0de8822b3c10a1d3cca56ff7cddfc95ad361ac2a": {
+"size": 7803454,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/gatot_06.zip"
 },
 "0e190e581baa233ea052c872469abbe24e1468c8": {
 "size": 7150494,
@@ -315,6 +291,10 @@
 "size": 4986645,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/jufa_02.zip"
 },
+"0ee1b255f15974dc39835eb376dd00455d1282bc": {
+"size": 4044613,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/blackdragon_02.zip"
+},
 "0f519b6e379d6eb4a9b3b6ca5e33ad4a3eb5bce6": {
 "size": 4048410,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/terizla_03.zip"
@@ -322,6 +302,10 @@
 "0f6cb8d8cfddd55f8db7588bb54d8b7fe437040b": {
 "size": 7722334,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/wanwan_06.zip"
+},
+"0f823074e513bc43f72fbc840189a22453bc10c8": {
+"size": 7301137,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/angel_02.zip"
 },
 "0fb2c25b6184da42f05ca3bbc24425e9e2140733": {
 "size": 84563,
@@ -343,9 +327,9 @@
 "size": 6197326,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/pakuite_05.zip"
 },
-"1146d807c08570e77a78fcbece93b32e60bd80aa": {
-"size": 3312392,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/hylos_02.zip"
+"11af82a3cb3ad60a3bcf9070f83d0844a9a785a2": {
+"size": 5392147,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/bbsheshou_03.zip"
 },
 "11aff669c3d0cc8a380b665bb82ef95882c1694f": {
 "size": 120595,
@@ -355,10 +339,6 @@
 "size": 14665600,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/feiden_04.zip"
 },
-"11eafc82955a868cb7dab09c6942377cb782847e": {
-"size": 5682323,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/cowboy_02.zip"
-},
 "11f50e2da35f65c7aff873ff5fea64ec13eeabb4": {
 "size": 3508995,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/madierda_02.zip"
@@ -366,6 +346,10 @@
 "124bc57e01c8137ff9d1c6a4e5903d6a7ec83fbf": {
 "size": 3531080,
 "url": "https://raw.githubusercontent.com/Lioxmenthol/Sc-Support-2024/45d5c1c39e6613a1f59a072f5ed1ab7684c4a3c9/diggieori.zip"
+},
+"128878da46804aa53c7683bb0201e7d487545069": {
+"size": 4906583,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/huatufashi_03.zip"
 },
 "12a0d0a64aba9e0d65b3a397a8a6bf124b079714": {
 "size": 3493916,
@@ -375,13 +359,13 @@
 "size": 614734,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Recal/61fdac8641a4da099d0897ed7971aa48fcbe6063/BACKUP%20RECALL.zip"
 },
-"13469c922c1c8c8e64679a6fef6c4f1c79fb6bb3": {
-"size": 7315247,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/eudora_08.zip"
-},
 "136073c3d23508e73271e4929b3b902363bafe2f": {
 "size": 9345272,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/ninja_05.zip"
+},
+"1399879f8e23171444f7b1e938d0031656c042b9": {
+"size": 2854046,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/budika_01.zip"
 },
 "13b4601d51a0be5af72c513f8c3a795783d497b6": {
 "size": 8851978,
@@ -391,10 +375,6 @@
 "size": 16696962,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/odette_09.zip"
 },
-"13bdc61e5f330cf95fad1b6aedc87150ff670ad3": {
-"size": 20479453,
-"url": "https://raw.githubusercontent.com/RyuDevGFX/updated-skin-v2/e7be98725c44cb59d0124dca22e1eef99692be29/franco-valhalla-optimized.zip"
-},
 "13f2ca0a7babf3c87ec37466eb7ed9aa76e259e1": {
 "size": 5763965,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/guinevere_02.zip"
@@ -403,9 +383,17 @@
 "size": 4078257,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/johnson_03.zip"
 },
+"1476e9337792f7dc01e6e54804667c412e5e7b1f": {
+"size": 5435648,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/freya_02.zip"
+},
 "148338b98354753d829fc4d566f2f32c522028f6": {
 "size": 3194327,
 "url": "https://raw.githubusercontent.com/RyuDevGFX/version2/0f5d1dc44cd5fbe8eb5ae7c50f63dc622750c32f/Version_3.13/SKINS_UPDATED/grock-backup.zip"
+},
+"149ecba1b02f590bc649b0db4c10d60bd2c96353": {
+"size": 4488359,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/change_11.zip"
 },
 "149ff1b91ca5fb277403b45cfee35765047b6367": {
 "size": 9551669,
@@ -415,6 +403,10 @@
 "size": 78716,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/part19request/01ef8826426681d7cc9c080282fcaa5277eafae1/Athena%20emote.zip"
 },
+"150519ca9cb43e4874ece7bb324bf3f6c09d6158": {
+"size": 2980060,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/claude_05.zip"
+},
 "15426be6c970c9d858c0d305af08ef6db80c81cc": {
 "size": 976471,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Recal/61fdac8641a4da099d0897ed7971aa48fcbe6063/TRANSFORMERS.zip"
@@ -422,10 +414,6 @@
 "15717b9f70d2063e05fb2a58fd1e3249fae2a8e3": {
 "size": 4711327,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/longxi_03.zip"
-},
-"15a660e50e5339bb6bd97771de02418d6023745a": {
-"size": 2073282,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/franco_07.zip"
 },
 "15d3dc0a772c56649037ae9ac07739b79d7351c5": {
 "size": 100184,
@@ -435,9 +423,17 @@
 "size": 1218509,
 "url": "https://raw.githubusercontent.com/RyuDevGFX/version2/0f5d1dc44cd5fbe8eb5ae7c50f63dc622750c32f/Version_3.4/SKIN_RECALL/HXH_recall.zip"
 },
+"1704e5030935588ff34bbd776c1c3157cef83e84": {
+"size": 3416296,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/fireman_02.zip"
+},
 "17e76518940e9f85fcb3b3a33d430c3e27271b11": {
 "size": 10726015,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kagura_04.zip"
+},
+"186165420475685042fe70c97f14650b6b19e387": {
+"size": 2797061,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/eudora_05.zip"
 },
 "18abd647501f9467298d5b678e7748a631788b43": {
 "size": 13017467,
@@ -463,17 +459,25 @@
 "size": 65165,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/All-Version-Ryumoto-Patcher/4609fb987c8aed5ae2286c951cb7259cba064e4f/v35/Btr%20mpl%20s10.zip"
 },
+"1939ce899738b772a04b700b5f5a61d11f4dce1d": {
+"size": 2530421,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/fuwang_03.zip"
+},
 "194570ce5f8992a048876f242d6fd761b79dafa0": {
 "size": 1364529,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/pofa_01.zip"
+},
+"1955f17847df7f06f9b6cf2cb8e3c7fe94b897e8": {
+"size": 5407162,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/chargingshooter_05.zip"
 },
 "1972f6ff6525d6e2dacd32f1edda72964a2f54f4": {
 "size": 4539978,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/lancelot_02.zip"
 },
-"19777cecee257968a611c47ea80de64814ce5fd2": {
-"size": 7803454,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/gatot_06.zip"
+"1998d054ee54e132eec632c6919d5061236ad58c": {
+"size": 3459902,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/chip_02.zip"
 },
 "19b793398cd385da60c26005c88117c1afd386fe": {
 "size": 7092589,
@@ -482,10 +486,6 @@
 "19e1edca9681af87f18b29205bc5183f2ffeac16": {
 "size": 3791418,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/qiuyuan_04.zip"
-},
-"1a2059fb5babdb7f7e6dbfeb67e44eda6b645a5c": {
-"size": 11893739,
-"url": "https://raw.githubusercontent.com/RyuDevGFX/updated-skin-v2/e7be98725c44cb59d0124dca22e1eef99692be29/harith-starlight.zip"
 },
 "1a2c0d41ef982bd0376553aef54df6312922e001": {
 "size": 101831,
@@ -507,6 +507,10 @@
 "size": 3971867,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/newshuren_02.zip"
 },
+"1ae00467308b924787650f6ef453dabefd844026": {
+"size": 9375105,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/zhaoyun_05.zip"
+},
 "1af00da200b853386fef38edf3c4dda9b2643ce2": {
 "size": 3019717,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/kagura_05.zip"
@@ -523,6 +527,10 @@
 "size": 2507205,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/zhask_01.zip"
 },
+"1b6f28757152ec3cec95526249cebb702898234f": {
+"size": 2583732,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/chloe_01.zip"
+},
 "1b7364307b0c12175f052616ceb29c310a27aacf": {
 "size": 14241885,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/thalmuz_04.zip"
@@ -531,13 +539,13 @@
 "size": 4269296,
 "url": "https://raw.githubusercontent.com/Hiro161123/Assassin/af7c325839d07711340c9ddf48ea6fe510b77be8/BACKUP%20FANNY.zip"
 },
-"1b9c07d41991ae01dcccf5c28c78cc5a44a04cbd": {
-"size": 2216954,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/gatot_01.zip"
-},
 "1badcf1e04ec5448e49b7af026f7d746ce28ee3b": {
 "size": 839201,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Recal/61fdac8641a4da099d0897ed7971aa48fcbe6063/VENOM.zip"
+},
+"1bc042e5412a17bfd369606fc9a4d8dde3ed852d": {
+"size": 4619304,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/hilda_05.zip"
 },
 "1bd3e44a15a2ce716fd9dbbb368d37f461c2a3ca": {
 "size": 12616038,
@@ -550,6 +558,10 @@
 "1c848c914fa626d9319a3bf225f3e8f1eaa4d73d": {
 "size": 2832952,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/lancelot_01.zip"
+},
+"1c86cb6397ed1fa96a9cf2361fb7fb26f5cc33d0": {
+"size": 3811294,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/eudora_01.zip"
 },
 "1c91bc6664351dd7aee5e00439bedd0200db3f44": {
 "size": 6081290,
@@ -574,6 +586,10 @@
 "1ce669343859bce6411306eb4dacec45bb5d50ad": {
 "size": 12955537,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/warrior_05.zip"
+},
+"1cef753e3827576c93ea9ba8e44236a9df697fe9": {
+"size": 17583390,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/alucard_06.zip"
 },
 "1d1c704d62570a2da75e196b99c5dfe95252cbf2": {
 "size": 9436781,
@@ -631,21 +647,9 @@
 "size": 894729,
 "url": "https://raw.githubusercontent.com/RyuDevGFX/version2/0f5d1dc44cd5fbe8eb5ae7c50f63dc622750c32f/Version_3.4/SKIN_RECALL/kinshin-recall.zip"
 },
-"1eacf796533284768d429759fefbdd0a399387fd": {
-"size": 3600391,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/cici_02.zip"
-},
 "1eb197cb1ba9763666b10f416ae799e803f74a80": {
 "size": 2442678,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/esmeralda_01.zip"
-},
-"1ed0e108b55bba82e26a3b320c75a476c5049291": {
-"size": 22823989,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mike_12.zip"
-},
-"1ee45cb86d2ceade9c45eef7c594fec66bd14297": {
-"size": 19762881,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/gongjianshou_02.zip"
 },
 "1efc0aadf4c0e67a8098e0230974dee189207c1b": {
 "size": 1891884,
@@ -654,14 +658,6 @@
 "1f88ea753ee1f41dd136afea95546d2013940cf3": {
 "size": 14739405,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/nana_09.zip"
-},
-"1fb4257ad5779d56231d896e57123f7d155fd1ef": {
-"size": 3057454,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/gloo_02.zip"
-},
-"2026631cc8496e458118edbcb64736276f459dc0": {
-"size": 9548221,
-"url": "https://raw.githubusercontent.com/Hiro161123/Mage/97f5b188fa115539b8ecb55ab191ec48a13f1504/ESMERALDA%20ALLSTAR.zip"
 },
 "2030d00701f8dc3002d2b5cd522622e6083c44c9": {
 "size": 9412273,
@@ -715,9 +711,9 @@
 "size": 3653060,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/alchemist_01.zip"
 },
-"236c11d8e60f67cf108ec949e4b479ab4f40bf65": {
-"size": 5131762,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/freya_01.zip"
+"237042e72063cee1986b52fd1313068d427bb5b1": {
+"size": 37097030,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/kagura_11_t.zip"
 },
 "238980fde0c9a148947f80e2d434b9a6c0574865": {
 "size": 2619045,
@@ -726,6 +722,14 @@
 "239c8e96775e33ef978cd93235266401cbe64ed9": {
 "size": 6098641,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/aulus_05.zip"
+},
+"23a331eaf443718b78902eeeffc6ac25dcd7cc64": {
+"size": 6214735,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/freya_07.zip"
+},
+"23c0c7157ce99ed9ffe191dd60dafc117bc3df45": {
+"size": 3150813,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/chloe_04.zip"
 },
 "2404f68121149e07555233665f023adfa6d5ae06": {
 "size": 6442512,
@@ -743,17 +747,13 @@
 "size": 4093946,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/magneticmage_01.zip"
 },
-"248cb42ac87a5988e86cc65f5d66d3513047d538": {
-"size": 2583732,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/chloe_01.zip"
-},
 "24907e462d67436f27cf26185fa74ab5d44c89b2": {
 "size": 5288329,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/munaiyi_05.zip"
 },
-"2535a0521166e4667c4f1abb7ce374f4766fb64a": {
-"size": 10582591,
-"url": "https://raw.githubusercontent.com/missnapokita/June2024-K-L-M/743946b3139e3dda89f74bef497f9020bada791a/melissa%20starlight.zip"
+"257b3cb860e0a66dea9da509f87ac7fb239a09c5": {
+"size": 7315247,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/eudora_08.zip"
 },
 "257cdfc28b8f699be4cfe9fb1907dae57a3ab6f5": {
 "size": 7224524,
@@ -766,10 +766,6 @@
 "25c345cc93b37bfe735ad94a098211a5a8a67f72": {
 "size": 6190894,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kadita_05.zip"
-},
-"25f00d689785993bdf94858693cd630848fa2714": {
-"size": 3777121,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/hylos_04.zip"
 },
 "25f39daf17c53e72f5d9b04d3f3402a3850df6d6": {
 "size": 12592665,
@@ -795,10 +791,6 @@
 "size": 4203747,
 "url": "https://raw.githubusercontent.com/Hiro161123/Mage/97f5b188fa115539b8ecb55ab191ec48a13f1504/BACKUP%20HARITH.zip"
 },
-"26bd9a6f0926d3b79426cc774e94813674197252": {
-"size": 22156525,
-"url": "https://raw.githubusercontent.com/RyuDevGFX/updated-skin-v2/e7be98725c44cb59d0124dca22e1eef99692be29/fanny-skylark-default-optimized.zip"
-},
 "26c1749d7a52f129bdd78c23ae8021350e03fcf7": {
 "size": 15058027,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kaijiacike_02.zip"
@@ -819,10 +811,6 @@
 "size": 3186999,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/alice_01.zip"
 },
-"27987715347f2036eff4b7bdf012bfcd0ae2977b": {
-"size": 10174398,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/xiongmao_07.zip"
-},
 "27989f13cf1c3eda538468e1b923c53a75c05cb9": {
 "size": 2822879,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/lanbote_03.zip"
@@ -830,14 +818,6 @@
 "27f989f2c41aa2596e825ad736e15d1fd126db71": {
 "size": 778744,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Recal/61fdac8641a4da099d0897ed7971aa48fcbe6063/VALIR%20LEGEND.zip"
-},
-"27fdde17c03e512d053d15894518e76527d5c02e": {
-"size": 10101153,
-"url": "https://raw.githubusercontent.com/Cyypogi/Ass2/82e5223d4e3915daafe3099481bab3cd4a7c3a07/Benedetta%20Starlight.zip"
-},
-"281156a6281710e68af032132135f54dc729e93a": {
-"size": 5000187,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/beilanita_06.zip"
 },
 "28339ef20159e97fe854ec762041533ca6a53586": {
 "size": 7266866,
@@ -863,6 +843,10 @@
 "size": 6813035,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/badang_08.zip"
 },
+"28b3a930a7d0c399d6832b568e9886c28c02c7b0": {
+"size": 25479487,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/warrior_08_t.zip"
+},
 "28e375d6a90c01354da22fc40a437fe5f92c42da": {
 "size": 3722617,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/nana_04.zip"
@@ -883,9 +867,9 @@
 "size": 3477655,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/mage_02.zip"
 },
-"2a235e921a2de5a3909b1845f07be5abde948325": {
-"size": 17040309,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/alucard_06.zip"
+"29f3d66fd439b8ffb40a96b0b448da5ba7054d24": {
+"size": 5370241,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/chargingshooter_03.zip"
 },
 "2a24c043bdcae1ae83be527cf4935761d481d688": {
 "size": 2572112,
@@ -914,10 +898,6 @@
 "2b164ff43ea4bf8f65280b2bd76256d8d415c6c0": {
 "size": 13812618,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/arlott_revamp_03.zip"
-},
-"2b328725ccd01990af457b38b6a4671268aef982": {
-"size": 5688234,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/couplemage_04.zip"
 },
 "2b5b674c25224a6ce3fd5e33c90ff84d2b0038b0": {
 "size": 2949412,
@@ -963,29 +943,37 @@
 "size": 4489570,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/jubi_09.zip"
 },
+"2d01be484714d92483be8db06e75524596716e12": {
+"size": 3788010,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/change_10.zip"
+},
 "2d1031f8cfa9e41024bf13dfe20c05e0e834aa23": {
 "size": 5000525,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/baolishaonv_01.zip"
+},
+"2d461acbfb35bf33a5e82f5be8a49ceb93ef85c3": {
+"size": 2330289,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/cowboy_03.zip"
 },
 "2d4af40df539a37823500f8cc64d406e9d2b66bf": {
 "size": 5529609,
 "url": "https://raw.githubusercontent.com/tin0521/ff/a1be7fcd99fa6dfba54ce71e47bb165f244d0b13/xborg_backup.zip"
 },
-"2d61bd6738f487074193239026e9d0388bdbbc21": {
-"size": 3678010,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/guinevere_06.zip"
+"2d5d27c17fc7969662b2a016bd4af891236da62a": {
+"size": 5896908,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/gongjianshou_06.zip"
 },
 "2d706e322998e4d3f5afc281401e9815fe264eea": {
 "size": 4659833,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/joy_07.zip"
 },
+"2d86dfcba83ec556a77f99231306da5d655b35e6": {
+"size": 4613244,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/hirara_01.zip"
+},
 "2e1b36df4d056b0077167511621b81efaa1b6dc1": {
 "size": 2553194,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/shikongjianhao_01.zip"
-},
-"2e65ee7501cd20c0f34d9d27989a515ba64bfe1d": {
-"size": 3446721,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/greckon_07.zip"
 },
 "2e6cb416f901fc578994830b011387f0b353b452": {
 "size": 832935,
@@ -999,10 +987,6 @@
 "size": 10607362,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/rider_06.zip"
 },
-"2ea7a1977b90c7e44b05dd90c235a55b2053ee59": {
-"size": 5825283,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/esmeralda_09.zip"
-},
 "2ebab75496e2f692334ea7b4b522d8188f58617b": {
 "size": 3027835,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/kagura_01.zip"
@@ -1015,6 +999,10 @@
 "size": 5148438,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/leomord_05.zip"
 },
+"2f0927482857911382e7815a9be16f886e9d7ff5": {
+"size": 4632843,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/shikongjianhao_05.zip"
+},
 "2f7d259e71184d62892f31cbb96a00b90f9c2101": {
 "size": 1007284,
 "url": "https://raw.githubusercontent.com/RyuDevGFX/version2/0f5d1dc44cd5fbe8eb5ae7c50f63dc622750c32f/Version_2.7/Recalls/FCAP-RECALL.zip"
@@ -1022,6 +1010,10 @@
 "300d11ffd2b8eefa3600a0bc3e0c67be4680c115": {
 "size": 114911,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/part15/b1705eedfd05470ee14c08393d59dd1fc7187723/new_smart_omega.zip"
+},
+"302447b38d27406e7d9c691933bfaadada21fd9e": {
+"size": 5825283,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/esmeralda_09.zip"
 },
 "3026d5d66a95ae95140a45ddf1f12528ceecfb76": {
 "size": 8250639,
@@ -1039,17 +1031,9 @@
 "size": 5102056,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/magneticmage_04.zip"
 },
-"30bd422cb5505549768abec204bf428b8ba7487f": {
-"size": 3541388,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/feilun_06.zip"
-},
-"30d0cecabf2e04703a5d1524593a3f6767952afe": {
-"size": 3419791,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/baozhafashi_04.zip"
-},
-"3124d6b13a27da4fe92187f9938ea3d6ff8fc2f1": {
-"size": 5917243,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/freya_06.zip"
+"30bce53f59608a571a8dc892a91aed4865e34c24": {
+"size": 2828448,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/huatufashi_02.zip"
 },
 "314743b11b85e453cbcbbd2e35a54d90b051d889": {
 "size": 4403502,
@@ -1067,6 +1051,10 @@
 "size": 45485,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/new-emote-m3/a1b0293fc76e858d81e1502253e953eb0653b7e3/m3%20last%20emote.zip"
 },
+"31c15f882b4b587333a95323415614b6bed267e8": {
+"size": 5767669,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/greckon_05.zip"
+},
 "31e5f0fc42171ba539d7275dd8141473001c75d3": {
 "size": 3001994,
 "url": "https://raw.githubusercontent.com/SourceBMT95/NEWMM/1a771d64b2709e672ce13b491b643bb4d5fabd3f/BACKUP%20BRODY.zip"
@@ -1074,10 +1062,6 @@
 "31f387f00f8d3f97fcbe85ecb183da9603dc773f": {
 "size": 19411900,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/shooter_11.zip"
-},
-"31f629fb5b2af2ac3b17de8e8c3aa3c39ce1889e": {
-"size": 2811361,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/feilun_04.zip"
 },
 "323f572b75abfe0a73b3a7d1d743add3117fefc4": {
 "size": 3178583,
@@ -1103,6 +1087,10 @@
 "size": 10680165,
 "url": "https://raw.githubusercontent.com/Lioxmenthol/Sc-Fighter-2024/47d6cb02f5ed47862913458a39a88499114e1eef/julianori.zip"
 },
+"32f57d36c35bb0d9acc4e8d91fe2bdec4eab246e": {
+"size": 2728422,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/fuwang_01.zip"
+},
 "3317e7df1fdfe8bb639b62e42d202ed912d0cb0a": {
 "size": 15345,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Trail/f224c549c83b1c3394728cfb3180b61d9a4590fd/TRAIL%20VALENTINA%20STARLIGHT.zip"
@@ -1118,6 +1106,10 @@
 "337379039161c27c4910ec79d597fd2a0d054e87": {
 "size": 11666769,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/lanbote_06.zip"
+},
+"33e6dd0ce22dd3d879dd15731689112338340b70": {
+"size": 6801403,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/shikongjianhao_06.zip"
 },
 "33ee21792ec234ea62679d13263aabcb6701b71c": {
 "size": 3722405,
@@ -1155,10 +1147,6 @@
 "size": 1003772,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Recal/61fdac8641a4da099d0897ed7971aa48fcbe6063/RECALL%20SELENA%20KUPU2.zip"
 },
-"353e8f40ecee981bcfb72382c4e1be4c0d993b15": {
-"size": 1743933,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/digger_01.zip"
-},
 "355eeb34f3b65c0429945b1e7e9ce01a2d07ba4a": {
 "size": 11033489,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/yin_03.zip"
@@ -1170,6 +1158,10 @@
 "35a39679be970f5dfef752e2ef7266e23f2577f9": {
 "size": 93446,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/new-update-emote/86bb911a3b84a7c59b709b4d1f929e359bfcfb61/art%20of%20ice.zip"
+},
+"35cea4494f7a58e9ea50d38fa652f6613b5426d2": {
+"size": 2724404,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/shikongjianhao_04.zip"
 },
 "35d11be1f1cd44c1df6f7861d686174578237d6f": {
 "size": 5643973,
@@ -1187,14 +1179,6 @@
 "size": 8931621,
 "url": "https://raw.githubusercontent.com/ifbal/Skins/a564c449fdb82118d5e88cbf72645f1a577371ce/Backup/Lancelot1181.zip"
 },
-"36666b17fbe1451957b81026fa252d0e7b43d403": {
-"size": 5093177,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/feiden_02.zip"
-},
-"3689cc8b7e4103d3d5a830fc3dbf95e512db0059": {
-"size": 8454131,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/entropy_02.zip"
-},
 "36f4d0c06201c72dcd4a6c2eef595f8098e57a56": {
 "size": 3978002,
 "url": "https://raw.githubusercontent.com/Hiro161123/Mage/97f5b188fa115539b8ecb55ab191ec48a13f1504/BACKUP%20LUNOX.zip"
@@ -1210,6 +1194,10 @@
 "374830ffa4e7e437998e3580bb95542f0074e738": {
 "size": 8359883,
 "url": "https://raw.githubusercontent.com/Lioxmenthol/Sc-Mage-2024/d445627323d35d329dc4145de72cacea632a3e16/Zhuxinori.zip"
+},
+"376bb28ac6ab9f77b0ffb02266855d022570a45d": {
+"size": 2361532,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/franco_01.zip"
 },
 "37b30c3c1b5b333ca426e2585162494c60c78a81": {
 "size": 7754056,
@@ -1227,10 +1215,6 @@
 "size": 70607,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/All-Version-Ryumoto-Patcher/4609fb987c8aed5ae2286c951cb7259cba064e4f/v36/upcoming%20skins/MPLemote/EVOS%20Kelazzz.zip"
 },
-"38249aec850e6d6603407f2aa432199287079cb8": {
-"size": 3532251,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/greckon_04.zip"
-},
 "3872dac8942f748551052aff486b8973f1f502a7": {
 "size": 3939011,
 "url": "https://raw.githubusercontent.com/Hiro161123/Fighter/3ad6bec2e834e4372bd36ef10b4ed0f29f6d63e6/BACKUP%20LAPU%20LAPU.zip"
@@ -1242,6 +1226,10 @@
 "38f699a44e2f4c39557fb3d2ada144e7d183295c": {
 "size": 766110,
 "url": "https://raw.githubusercontent.com/RyuDevGFX/V53/d3612672f06a191de465c8d974f33427a7ee0af8/2.3/recall/MRL-V2.zip"
+},
+"38f6fa2c5aa6cfbcd509085b1c1438bade810c80": {
+"size": 4341065,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/blackdragon_01.zip"
 },
 "390663fd2a6ac5f2074d1fad0c29577fd2a9d26b": {
 "size": 9461198,
@@ -1263,10 +1251,6 @@
 "size": 6688166,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/ixia_01.zip"
 },
-"39ac889def29ada6dbce1eeb9717484f7f3ae641": {
-"size": 9374805,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/zhaoyun_05.zip"
-},
 "39bc1e7fde8d4b18608a4c568b3c7d2b417f6a32": {
 "size": 3872328,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/change_02.zip"
@@ -1278,6 +1262,10 @@
 "3a19ce7d6652015cfee04be59298cfd31c3fe3bd": {
 "size": 127071,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/elimation/5563441a72f80b8f12f4cecb888f862564d988a9/zing.zip"
+},
+"3a1a89a7c7eb95baf16028658acbb878e8020fbc": {
+"size": 5093177,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/feiden_02.zip"
 },
 "3a2493722337f85a1a086da518db7162600254bd": {
 "size": 9244361,
@@ -1295,13 +1283,9 @@
 "size": 42348,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Trail/f224c549c83b1c3394728cfb3180b61d9a4590fd/TRAIL%20FRANCO%20LEGEND.zip"
 },
-"3ba69047e8b7f15f91579bacc1bba147168d8a9a": {
-"size": 3128193,
-"url": "https://raw.githubusercontent.com/RyuDevGFX/UpdatedSkins/1a62afb1aaca5cc0b40d22db2e92105ac7225d22/Phoveus%20Horror%20Bringer.zip"
-},
-"3baedd4fd30c37686f41919c4b7ebe58f90f36a6": {
-"size": 3632778,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/digger_05.zip"
+"3ad4f7a16643f809959b2c77d2555004e71043ac": {
+"size": 5130960,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/alucard_05.zip"
 },
 "3bf8ebead3a4b044172370f218e11f1c601fc6ff": {
 "size": 4728579,
@@ -1315,9 +1299,17 @@
 "size": 5869645,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/fasha_09.zip"
 },
-"3d6e11b382fc0b2609954f6a38721647dd509c88": {
-"size": 2520916,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/eudora_06.zip"
+"3d2ac7e85305e91082cbc78a596d9985741dc24c": {
+"size": 5131762,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/freya_01.zip"
+},
+"3d51d8191b2c149a350db8923a62e22240db0e56": {
+"size": 3129039,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/fuwang_08.zip"
+},
+"3d8f955d9e730fa24da084376f490d15d1c36af4": {
+"size": 3057454,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/gloo_02.zip"
 },
 "3d94b5a1da3488f30ecb77ff50c91844cc78a7c8": {
 "size": 9735856,
@@ -1331,6 +1323,10 @@
 "size": 37900,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/All-Version-Ryumoto-Patcher/4609fb987c8aed5ae2286c951cb7259cba064e4f/v38/Valir%20saint%20seya.zip"
 },
+"3e322d669c0689a5fd55e0e9c31bd38b9d169b25": {
+"size": 5325655,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/eudora_10.zip"
+},
 "3e476c677a0199377cf6745e783bdab23cc9c371": {
 "size": 3815073,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/odette_06.zip"
@@ -1343,9 +1339,9 @@
 "size": 14987821,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/johnson_04.zip"
 },
-"3e964cf5c1d7c7da469c88555d114a571458fd62": {
-"size": 2854046,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/budika_01.zip"
+"3e8d61e7195aa6288cd2c0bf028c99f2bb21ad18": {
+"size": 6121453,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/bbsheshou_08.zip"
 },
 "3ebf66987ffffb9d5cb97144204a241c822e85ba": {
 "size": 69260,
@@ -1387,13 +1383,13 @@
 "size": 739077,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Recal/61fdac8641a4da099d0897ed7971aa48fcbe6063/BLACK%20VOID.zip"
 },
-"401b319af4aee9539d1666d5cd386589a8c7512d": {
-"size": 2576577,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/desertwarrior_02.zip"
-},
 "40405b3578300aadbf36be9f04c971b96992404c": {
 "size": 4395419,
 "url": "https://raw.githubusercontent.com/missnapokita/anime_aug26/48478a3b1fda08d82123da8f89d304af39fce141/barats%20colossal%20titan.zip"
+},
+"404d03a513a3e78eb21c5655e911932383daa4b3": {
+"size": 21919929,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/moskov_10.zip"
 },
 "4132745c71a5c8799c6125c84606068ccd96ddb1": {
 "size": 9414302,
@@ -1415,10 +1411,6 @@
 "size": 5718618,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/newshuren_05.zip"
 },
-"42c2b8af7de5f0fd496879d2557a0360d7473734": {
-"size": 4613244,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/hirara_01.zip"
-},
 "42e01b3b471ff29866a75c819a5fd9113c2da085": {
 "size": 3603228,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/gongjianshou_08.zip"
@@ -1431,10 +1423,6 @@
 "size": 4987395,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/badninja_01.zip"
 },
-"434f12a7c8e68b440f7c9ce084511d8ab0d22ed5": {
-"size": 5407162,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/chargingshooter_05.zip"
-},
 "438b9bbae0173b414738406d695962b282ece59f": {
 "size": 1476069,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Recal/61fdac8641a4da099d0897ed7971aa48fcbe6063/SAINT%20SEIYA.zip"
@@ -1446,10 +1434,6 @@
 "44650cbbd1a6b578c4a2d0f20757cd509c40af6f": {
 "size": 816444,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Recal/61fdac8641a4da099d0897ed7971aa48fcbe6063/KAGURA%20STAR.zip"
-},
-"4470748f0a3bc0729094564b97dc4ea229de1401": {
-"size": 20017942,
-"url": "https://raw.githubusercontent.com/RyuDevGFX/updated-skin-v2/e7be98725c44cb59d0124dca22e1eef99692be29/lesley-falcon-misstress-optimized.zip"
 },
 "4483e84ed7e73c92a0426fab21c5618118304669": {
 "size": 6034772,
@@ -1519,6 +1503,10 @@
 "size": 2799899,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/aurora_02.zip"
 },
+"46f58508bdd009f8cc8cc5c5b717cbf97e0fa0a5": {
+"size": 5459404,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/bbsheshou_01.zip"
+},
 "46f8f76dbe5f31fb75eefc3412ef13592a9f8bd7": {
 "size": 5208032,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/windmagic_04.zip"
@@ -1535,33 +1523,25 @@
 "size": 1928694,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/part16/22d4f3dc4a0f5d8228d59b1962eb9b89dc02337e/transformer%20Eli%20with%20skund5.zip"
 },
-"475b306f39248997db5629ad1c400498f53a9674": {
-"size": 3811294,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/eudora_01.zip"
-},
-"4796179a76b0308a47fd92efb1da5effbedb8c6c": {
-"size": 15406784,
-"url": "https://raw.githubusercontent.com/RyuDevGFX/version2/0f5d1dc44cd5fbe8eb5ae7c50f63dc622750c32f/Version_3.5/SKIN_UPDATE/julian-fatcat-update.zip"
-},
-"479e8492819c61c5ebf7836b418aaff9126523ec": {
-"size": 3296075,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/chip_01.zip"
-},
 "47bfef4cd835c92b9bac1c78ee437136f610b771": {
 "size": 4107471,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/werewolf_03.zip"
+},
+"47d1de198d7a7d58d57a724aa56a76cef9c5a415": {
+"size": 3217448,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/greckon_02.zip"
 },
 "47ec6f14acd15f60ff78b3154f1737cd92a36cf6": {
 "size": 4441726,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/idun_02.zip"
 },
-"4847f546d375034260e8619df2915faf6c398aee": {
-"size": 5897222,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/gongjianshou_06.zip"
-},
 "48f8357c7df68c41868343457fc1d7702cf54aa3": {
 "size": 3602840,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/xinghunfashi_04.zip"
+},
+"48fcfa98efa547639e361c2b3a7ff8ba8b6f7a45": {
+"size": 10345543,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/nextninjagirl_05.zip"
 },
 "491ea11a56df7c6af12d2c7f6cdfa63f9c88da03": {
 "size": 696846,
@@ -1583,10 +1563,6 @@
 "size": 2126426,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/xiongmao_05.zip"
 },
-"49d679f5e0c9b86a6dae5264d873e8a31e1b1019": {
-"size": 6801599,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/shikongjianhao_06.zip"
-},
 "49e59d8931e024efe07256e2204af64dc249bf04": {
 "size": 3028774,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/mechwarrior_02.zip"
@@ -1603,14 +1579,6 @@
 "size": 6718525,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/xiongnv_05.zip"
 },
-"4a3876ebaa5cfcdc236ddeb4042112dde81d5fb4": {
-"size": 4098714,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/entropy_03.zip"
-},
-"4a537f55fc1c3f13f6b5b66323d745570a378e79": {
-"size": 9316163,
-"url": "https://raw.githubusercontent.com/SourceBMT95/NEWASSASSIN/ab7351fd97a3f62a467a1a45a51ed9cfd854a423/BASIC%20SKIN%20NOLAN.zip"
-},
 "4a61064f3e701bf97c840ca86fa051a82d4f188a": {
 "size": 8809325,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mechwarrior_05.zip"
@@ -1623,13 +1591,17 @@
 "size": 3171620,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/kamila_02.zip"
 },
-"4ac7b985c150beed5478729eb8bccccc3d731262": {
-"size": 3129039,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/fuwang_08.zip"
+"4a723d09ff6f7620d2c63ed5bfb8b771327bf0d8": {
+"size": 2832434,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/franco_02.zip"
 },
 "4acf2c0d4376155bc27285cedbb6f74a437a765b": {
 "size": 2845982,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/assassin_04.zip"
+},
+"4ade82eead623426db36fda5fe5d4a9cf37163cf": {
+"size": 3287397,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/cowboy_04.zip"
 },
 "4b0944f808ab89fbd6fee759fe664ce07bcd2c1f": {
 "size": 2658463,
@@ -1650,10 +1622,6 @@
 "4ba3cedd64816757cb98062d880ede46987776fc": {
 "size": 4727967,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/badninja_03.zip"
-},
-"4bd3723869aa442fb31a7525d621ff1271a4bfa2": {
-"size": 2478537,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/entropy_01.zip"
 },
 "4be080e6fe087625125ae89a8af11ad8e0e14035": {
 "size": 92753,
@@ -1691,10 +1659,6 @@
 "size": 14225661,
 "url": "https://raw.githubusercontent.com/RyuDevGFX/V53/d3612672f06a191de465c8d974f33427a7ee0af8/v94/Novaria%20Backup.zip"
 },
-"4dac90947412fea055b9baecb66e14ad881e3918": {
-"size": 3664028,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/fasha_01.zip"
-},
 "4dbc5d9dc262243574deb57cfdc906deddaecdff": {
 "size": 8620949,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/pakuite_07.zip"
@@ -1727,9 +1691,9 @@
 "size": 12636118,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/couplemage_05.zip"
 },
-"4ee9fe5a6674d090ad7cfa13892409e99a88d5dd": {
-"size": 1232950,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/couplemage_01.zip"
+"4ec53e6e347e9b3cec831a9c860fdbaf1fc61614": {
+"size": 3588871,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/digger_02.zip"
 },
 "4f93551438213c48adb4868ef04e272260d61d80": {
 "size": 65499,
@@ -1738,10 +1702,6 @@
 "4fb2661ee11c57cb47290108135dfd87f2812de1": {
 "size": 4130327,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/xiaohongmao_04.zip"
-},
-"4ff2778ab3d1f098d8b2024668b308246cc21032": {
-"size": 10424764,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/fuwang_04.zip"
 },
 "4ff27f3206a9c66bb91159ea394df2451f5b037f": {
 "size": 10518599,
@@ -1755,21 +1715,33 @@
 "size": 3775641,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/bane_04.zip"
 },
+"501fa0e29846eabc55f0c0d72ce7bc5d676d93af": {
+"size": 9809160,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/alucard_03.zip"
+},
 "50861c30536a47bec23ba4069f6c576bbbd0d504": {
 "size": 722781,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Recal/61fdac8641a4da099d0897ed7971aa48fcbe6063/BREN%20ESPORT.zip"
+},
+"50a3a6eaccafe3d62ac5290a5bc4c35128445a44": {
+"size": 17041525,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/alucard_06_t.zip"
 },
 "50ab6369b162fef0695ec2916dd341a52600ee39": {
 "size": 7409439,
 "url": "https://raw.githubusercontent.com/lanz132/1.59/f7182e799868b6b252f312827e6201769ea6286b/ZHASK%20PAINTED.zip"
 },
-"50cf9324edf79db2faee572944fff4996ec88782": {
-"size": 2980060,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/claude_05.zip"
-},
 "50d3b32814fc007556f5a13ba7a0b1c6b4b9b5fa": {
 "size": 3699618,
 "url": "https://raw.githubusercontent.com/SourceBMT95/NEWTANK/4f4c17712531ca41b8bb0f133f3505d43546881f/BACKUP%20URANUS.zip"
+},
+"50ffc5968223830aa66bc05cd8350698318a731c": {
+"size": 5380853,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/baozhafashi_06.zip"
+},
+"510cc4eacf32bbf1c4d5e9b5731e3decbf8cf1c2": {
+"size": 5106337,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/feiden_05.zip"
 },
 "51c5436d65c5066d248206b3702bc3be800075bf": {
 "size": 5017611,
@@ -1783,10 +1755,6 @@
 "size": 4768827,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/nextlolita_02.zip"
 },
-"520345d2f0f89eea82d083368a090f0eaa375cc5": {
-"size": 17005299,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/sniper_06.zip"
-},
 "5248c21d6df46b28f6a006ec6b0ad6979edefffe": {
 "size": 3287929,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/lapulapu_02.zip"
@@ -1799,6 +1767,10 @@
 "size": 7460488,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/diyasi_02.zip"
 },
+"52e7c0f3359d8ce1d20ce08bc8cd7aa9e70e3530": {
+"size": 3419791,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/baozhafashi_04.zip"
+},
 "52fbea5a2e7c6bc45c7fd8433bf0dc14928418d6": {
 "size": 4637117,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kyanzittha_01.zip"
@@ -1806,6 +1778,10 @@
 "5307d65999012d5cae575f6aa280e6725a982fc3": {
 "size": 2783392,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/alucard_10.zip"
+},
+"539194a729bf0761bf26c1c5a8088d8b9a7084bf": {
+"size": 3410046,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/diyasi_03.zip"
 },
 "53c39a4112c4a5eb5519c84053609121d38b821c": {
 "size": 4184814,
@@ -1831,6 +1807,10 @@
 "size": 4986685,
 "url": "https://raw.githubusercontent.com/ifbal/Skins/a564c449fdb82118d5e88cbf72645f1a577371ce/Backup/Alice6472.zip"
 },
+"547ecbf7c3a7756c8d8af0c871eee981627f80d5": {
+"size": 4022728,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/fireman_03.zip"
+},
 "54e7f1a5c774b1995a10c41ea3c4afd99a1e264c": {
 "size": 3239644,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/zhask_07.zip"
@@ -1843,10 +1823,6 @@
 "size": 22934765,
 "url": "https://raw.githubusercontent.com/RyuDevGFX/updated-skin-v2/e7be98725c44cb59d0124dca22e1eef99692be29/dyroth-guile-outfit-1.zip"
 },
-"555a946a0e3260664d3c62005bbca1298e8bb7e6": {
-"size": 8034955,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/shooter_07.zip"
-},
 "555aece862c30c8a93ea391b6e678cbb007119de": {
 "size": 5187359,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mike_04.zip"
@@ -1854,6 +1830,10 @@
 "55779b9d002d8abc7731323749e6bc1b80c15b3c": {
 "size": 891831,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Recal/61fdac8641a4da099d0897ed7971aa48fcbe6063/LANCE%20HERO.zip"
+},
+"5593f043a57248621b4b97e0661a9a1ab07cc63a": {
+"size": 3500366,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/gatot_04.zip"
 },
 "55c3c649f9a732e621a6f625111a9384509491ac": {
 "size": 24404070,
@@ -1887,10 +1867,6 @@
 "size": 1300957,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/newshuren_01.zip"
 },
-"575aee7c78c374b3a3d09e431ad2f07af4a809cd": {
-"size": 3793183,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/couplemage_03.zip"
-},
 "576eeeb95cc58228f709a7797c914e82fb935d5f": {
 "size": 2534775,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/moshushi_02.zip"
@@ -1919,9 +1895,9 @@
 "size": 70817,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/new-emote-m3/a1b0293fc76e858d81e1502253e953eb0653b7e3/M3%20nxp.zip"
 },
-"5868ab802c1b26d7ad998a89bba595ec740b0151": {
-"size": 8097946,
-"url": "https://raw.githubusercontent.com/RyuDevGFX/V53/d3612672f06a191de465c8d974f33427a7ee0af8/v95/Novaria-basic-skin.zip"
+"5880cba580c4e2023f9f35f6e066c1763212632a": {
+"size": 3296075,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/chip_01.zip"
 },
 "58a4456afd1d480534d0801fed64fefe336be5b5": {
 "size": 28029,
@@ -1943,25 +1919,25 @@
 "size": 6692423,
 "url": "https://raw.githubusercontent.com/ifbal/Skins/a564c449fdb82118d5e88cbf72645f1a577371ce/Backup/Selena887.zip"
 },
+"5962fd43bf259faadcc2d7da7e3f9d6064f95d23": {
+"size": 3939556,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/claude_02.zip"
+},
 "59a3bc9b6476917e9dafc6affb4d6042849587e2": {
 "size": 90793,
 "url": "https://raw.githubusercontent.com/RyuDevGFX/V53/d3612672f06a191de465c8d974f33427a7ee0af8/v60/Eudora%20atomic%20pop%20emote.zip"
+},
+"59f98e318ebdc8bf856d9035e3144403576bc82f": {
+"size": 2908163,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/eudora_04.zip"
 },
 "5a06e2b354f9892797d28a79b2b1c6189f7be5fc": {
 "size": 113442,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/new-update-emote/86bb911a3b84a7c59b709b4d1f929e359bfcfb61/bigeltron.zip"
 },
-"5a5ae1efafd7df7ec4d66fa5244ffc994af9ecca": {
-"size": 3877959,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/baozhafashi_03.zip"
-},
 "5acdeed7a76d763f12072cc6c85479271cee4742": {
 "size": 3320866,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/rider_01.zip"
-},
-"5ada55c334eb4ac9155a2a4fb7ad0c2c2acf4208": {
-"size": 5328087,
-"url": "https://raw.githubusercontent.com/tin0521/tnk/8c04562ba21a089a03bfe279d23f7ffc5286c422/baxia_batender.zip"
 },
 "5b31a1ccae9196fc71396d36cbbf05efd50affea": {
 "size": 6329552,
@@ -1971,13 +1947,17 @@
 "size": 34563,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/All-Version-Ryumoto-Patcher/4609fb987c8aed5ae2286c951cb7259cba064e4f/v38/Chou%20saint%20seya.zip"
 },
-"5b8e7903a3f85b19ea0a57c3ad3f895d51fea2fc": {
-"size": 4273248,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/gatot_02.zip"
-},
 "5bb20fe4be476369af81935f64579defdd5cdbef": {
 "size": 4949461,
 "url": "https://raw.githubusercontent.com/SourceBMT95/NEWMAGE/e1237d5b20c30c29373842420fa0c66a82461dc0/BACKUP%20CHANGE.zip"
+},
+"5bffaba504a1a1794f0c40c2102db7f9925f8df5": {
+"size": 4011347,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/eudora_02.zip"
+},
+"5c355abaa869242588606ef13b6292180ae5f355": {
+"size": 2844420,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/guinevere_03.zip"
 },
 "5c5519d2edc28bf5c9ab7e2f42cdc515a87bd27f": {
 "size": 11456694,
@@ -1987,29 +1967,25 @@
 "size": 1660226,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/nana_01.zip"
 },
-"5cddd1866f9cafc0dfa3295301e7595efe2449e8": {
-"size": 2573499,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/beilanita_01.zip"
-},
 "5cf85fa07bf870b0a47de0fd7cf853816a443d55": {
 "size": 2916416,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/jimmy_04.zip"
-},
-"5d0600e72fe457e5ea88ce13c466ac2964546622": {
-"size": 5062126,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/budika_03.zip"
-},
-"5d144e6cff3d6aeb626a3faf78e7ab8892c41bcc": {
-"size": 3051691,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/guinevere_04.zip"
 },
 "5d4794c0a286440dbc4afff01c803cb4642b48d0": {
 "size": 1444756,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/shikongjianhao_07.zip"
 },
+"5d5a358bb3c6b0686e1e28a0963c0d6b0087ad97": {
+"size": 5746953,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/fasha_02.zip"
+},
 "5d71988235abad74522eb26733cb6f3d14f5b703": {
 "size": 12271200,
 "url": "https://raw.githubusercontent.com/Lioxmenthol/SC-ASSASIN-2025/4392fc7410aa56e25eccbda055e8c8d5ab90f637/temp/AnehGamingOfficial-fj6bgsrg7cl3kor8dy4miuUPDATE%20YU%20ZHONG%20NEW%20SQUAD%20SKIN.zip-y1pzoiynmz8/AnehGamingOfficial.zip"
+},
+"5dd8ed5fb26883e08f4cfdf3165d470c6570f5f8": {
+"size": 2232761,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/claude_01.zip"
 },
 "5deaf4e46953f065052a429a34d3e349b6568ec8": {
 "size": 10270422,
@@ -2059,9 +2035,17 @@
 "size": 3264322,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/minotaur_02.zip"
 },
+"5f08670ee18bb8d2d4738634810780799e18dd29": {
+"size": 8454131,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/entropy_02.zip"
+},
 "5f17eb0ba2f817a3a8587808e109240d052dd783": {
 "size": 11947749,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/gloo_03.zip"
+},
+"5f281487ddc5d9cfe65b59b191b4a57ff7c7fc16": {
+"size": 16764636,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/sniper_06.zip"
 },
 "5f31302f3f487a26c0f1c750fd5b196f9bb42104": {
 "size": 2957715,
@@ -2083,10 +2067,6 @@
 "size": 11422518,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/aurora_04.zip"
 },
-"5fa26ad1a1174c30a5e123dc96b3439c9d189a73": {
-"size": 7937365,
-"url": "https://raw.githubusercontent.com/RyuDevGFX/version2/0f5d1dc44cd5fbe8eb5ae7c50f63dc622750c32f/Version_3.5/SKIN_REVAMP/Clint-sunsand.zip"
-},
 "5fc4dc324f1787118eac380bd688e823e2df5533": {
 "size": 56118614,
 "url": "https://raw.githubusercontent.com/RyuDevGFX/version2/0f5d1dc44cd5fbe8eb5ae7c50f63dc622750c32f/Version_3.13/SKINS_UPDATED/thamuz-restore.zip"
@@ -2107,10 +2087,6 @@
 "size": 6146552,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/lancelot_04.zip"
 },
-"60e18b4e7e1b7bda8adb0dec525bb27b6c66c672": {
-"size": 2840501,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/fanny_04.zip"
-},
 "6123523d828a3a7d75e6f27553dd1f65de4e64dd": {
 "size": 2538451,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/newfiremagic_09.zip"
@@ -2118,10 +2094,6 @@
 "6136a410e18257e08411cb8e3b5c3f49b9dc3c73": {
 "size": 5502333,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/wanwan_04.zip"
-},
-"613d73bf346c776b4d0a97838f73be0b21a6258d": {
-"size": 5767669,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/greckon_05.zip"
 },
 "61a16682adf0d52b489093588f560694bcf10b8d": {
 "size": 1983911,
@@ -2155,10 +2127,6 @@
 "size": 1845460,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/sniper_01.zip"
 },
-"63260c28e92dd01fb5a6650a3ccc6439cc36067e": {
-"size": 24257567,
-"url": "https://raw.githubusercontent.com/RyuDevGFX/version2/0f5d1dc44cd5fbe8eb5ae7c50f63dc622750c32f/Version_3.8/SKIN_UPCOMING/cici-pace.zip"
-},
 "632972a9ebefc7de1fa0943ae31389c5988e25e5": {
 "size": 866225,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Recal/61fdac8641a4da099d0897ed7971aa48fcbe6063/WAVE.zip"
@@ -2175,14 +2143,6 @@
 "size": 5994728,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/feilun_09.zip"
 },
-"63a270de29606a57a1d10ac2b0de1b5d9595e263": {
-"size": 2074950,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/birdman_03.zip"
-},
-"63b51f78f623660df17070f6383d8302757229d0": {
-"size": 2114977,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/hilda_02.zip"
-},
 "63cb2fd0ac0d3fb31a8d0189e224feebdb8ff320": {
 "size": 909586,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Recal/61fdac8641a4da099d0897ed7971aa48fcbe6063/BLAZING.zip"
@@ -2190,14 +2150,6 @@
 "64068fe00205583234f8c61a35340e80804d0cdf": {
 "size": 3910442,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/shooter_01.zip"
-},
-"64174fc527333b5cce3061cbb2c8d171fe128967": {
-"size": 3577894,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/fanny_05.zip"
-},
-"6459e41a86333b4e81c982492a748b1743c64a03": {
-"size": 1652749,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/huatufashi_01.zip"
 },
 "6496e4b67316250cbd4b14a0ec1ea5c8e3336b9b": {
 "size": 3717236,
@@ -2211,14 +2163,6 @@
 "size": 5633751,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/angela_11.zip"
 },
-"64bce41cdeb529122b76af153f7b71e85ed4e71d": {
-"size": 6549504,
-"url": "https://raw.githubusercontent.com/RyuDevGFX/version2/0f5d1dc44cd5fbe8eb5ae7c50f63dc622750c32f/Version_3.5/SKIN_REVAMP/nana-sundress.zip"
-},
-"6520712f5d2e91bfb25fbca3eaf6b9c6145e5f51": {
-"size": 5380853,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/baozhafashi_06.zip"
-},
 "65225a01ea8d2b7a7b83dabfba5d9926b0f5f1ea": {
 "size": 796241,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Recal/61fdac8641a4da099d0897ed7971aa48fcbe6063/M1%20EVOS.zip"
@@ -2231,53 +2175,37 @@
 "size": 23628176,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/blackdragon_04.zip"
 },
-"65cd4df4bef085d2a57b9f30d69db8dc17c73a1c": {
-"size": 2232761,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/claude_01.zip"
-},
 "65e5e464dd77affdf84ba0c0e57a9863d0aa1721": {
 "size": 61113,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/elimation/5563441a72f80b8f12f4cecb888f862564d988a9/ghost.zip"
-},
-"6628e7d3f98f91e05de331ee0d2078f9ae55d05f": {
-"size": 3263069,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/fireman_06.zip"
 },
 "663392c66d51933ff05d081771a382910fa79703": {
 "size": 14215958,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/shooter_08.zip"
 },
-"665fff2ccc38fd30cae98c514df11f7f830bfbad": {
-"size": 2330289,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/cowboy_03.zip"
-},
-"66702b73209b02375a2834cb3c9c7c102c537823": {
-"size": 2817749,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/birdman_01.zip"
-},
 "66750ac683ec987d713733a0192fc98c4536077f": {
 "size": 761888,
 "url": "https://raw.githubusercontent.com/RyuDevGFX/V53/d3612672f06a191de465c8d974f33427a7ee0af8/v78/dragon-recall.zip"
-},
-"6677f835ab8412f2d3faf0067c06c9b703b20d07": {
-"size": 3150813,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/chloe_04.zip"
 },
 "667d6a7eea46ea5f057dade4c39dc5d359188795": {
 "size": 12723689,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/greckon_10.zip"
 },
+"668ccadd64b4fc5c036c6ea00c7b3ea4e2102bfb": {
+"size": 5688234,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/couplemage_04.zip"
+},
 "668ed3bf810a3cb13b496e5252ba86f72886266e": {
 "size": 149170,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/new-update-emote/86bb911a3b84a7c59b709b4d1f929e359bfcfb61/vale.zip"
 },
-"66e2c8fe5734c5f4a3442d702ae3b93d04d3cf71": {
-"size": 25247534,
-"url": "https://raw.githubusercontent.com/RyuDevGFX/updated-skin-v2/e7be98725c44cb59d0124dca22e1eef99692be29/alice-wizardy-revamped.zip"
-},
 "672b76fedabef1588255f4b2a3d15de2d2fbd841": {
 "size": 2817451,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/walundina_01.zip"
+},
+"6751e4ba15df38f7f5b8b3002e8be12f5d711d42": {
+"size": 7504507,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/pofa_06.zip"
 },
 "675eec9349c02d984a53603a738746a910108d9d": {
 "size": 16566622,
@@ -2335,10 +2263,6 @@
 "size": 2346121,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/sdhunter_01.zip"
 },
-"68d78c1ecda3761be61cc77c6189c62bd292f461": {
-"size": 4500016,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/freya_03.zip"
-},
 "68dfcefaef977090863e64d20eb2d1a050d5c8ca": {
 "size": 15666851,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/fanny_11.zip"
@@ -2355,9 +2279,17 @@
 "size": 2912702,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/shooter_02.zip"
 },
+"6999f78400a1117e55a46dfa2e994bdb2b706d51": {
+"size": 4098714,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/entropy_03.zip"
+},
 "69b73a28d64b1deb9122ae4ba84bfe82ab5fb0a1": {
 "size": 6162832,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/alchemist_06.zip"
+},
+"69ba79b4f64ca8d56dc432299a62f751bd889b10": {
+"size": 2216954,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/gatot_01.zip"
 },
 "69c1d27e413277e6b93c64676f03326036066ae4": {
 "size": 4441689,
@@ -2367,17 +2299,13 @@
 "size": 10988887,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/sniper_08.zip"
 },
-"69f4175ba8b32fc4f29bba11bc9916feabb3745d": {
-"size": 6567291,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/alucard_09.zip"
+"6a06b9b291fd76352ff4124dd925490b854ece2d": {
+"size": 4442817,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/fashutanke_06.zip"
 },
 "6a29df88516c942df23f70475f99954752c8c427": {
 "size": 3263491,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/pofa_10.zip"
-},
-"6a691f976ae772929cc44039f72df65dc5d14469": {
-"size": 3615481,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/esmeralda_03.zip"
 },
 "6a91f6822efe7f78395924e109bc07483f07645b": {
 "size": 5833335,
@@ -2403,6 +2331,10 @@
 "size": 9370175,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/warrior_09.zip"
 },
+"6b7bc2f01bc92bd19206e1998683501a54c00e07": {
+"size": 3075690,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/beilanita_04.zip"
+},
 "6b81f716f2e2509654fdd3c507b6eb90c43fe39d": {
 "size": 2389550,
 "url": "https://raw.githubusercontent.com/lanz132/FIGHTER/3cea730bd76d0220b7ad3e3f51f0c370282beccd/1.zip"
@@ -2415,10 +2347,6 @@
 "size": 4351655,
 "url": "https://raw.githubusercontent.com/SourceBMT95/NEWFIGHTER/06e3b5e7c6af980501f3dfd96cad0c2bdfd8947f/BACKUP%20ALUCARD.zip"
 },
-"6beade706e82934e33d9bc06765699c3cbf8cc94": {
-"size": 7484368,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/pofa_06.zip"
-},
 "6bf6f9f8c6047d614ddc8cb329539119b99ef077": {
 "size": 4865567,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/wuzetian_01.zip"
@@ -2427,13 +2355,13 @@
 "size": 11405124,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/munaiyi_04.zip"
 },
-"6c626243387cccff4d95fa9a061471b870e6a43f": {
-"size": 4633258,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/shikongjianhao_05.zip"
+"6c8037f368ca733ba4c1327eddad65e74445975a": {
+"size": 4028997,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/hylos_03.zip"
 },
-"6c7cfcef0deb158c1c4a3cec569ae1636738281a": {
-"size": 3217448,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/greckon_02.zip"
+"6c82970ff59aa2947d995d429eb701acf446903a": {
+"size": 4273248,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/gatot_02.zip"
 },
 "6c96ba297ad258a6bb87dda44f5591295f38f67e": {
 "size": 5156458,
@@ -2450,6 +2378,10 @@
 "6ca039f5b5f66f2963d8fb394d25cc5471473dd4": {
 "size": 1226602,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Recal/61fdac8641a4da099d0897ed7971aa48fcbe6063/MOSKOV%20ABYYS.zip"
+},
+"6ca3d7f0295cdc5471076f51cf41008811a1a0f7": {
+"size": 4160844,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/zhaoyun_08.zip"
 },
 "6ccacc1032536eb932459a8799568bd7dbe4572c": {
 "size": 12661275,
@@ -2471,10 +2403,6 @@
 "size": 7731085,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/minotaur_07.zip"
 },
-"6d40c6740a51ee5129dcc9daa7c9bb4257dcfb0d": {
-"size": 3118964,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/digger_03.zip"
-},
 "6d95200bc5801a260b186996de04c4870c411bf9": {
 "size": 10160803,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/jubi_07.zip"
@@ -2486,6 +2414,10 @@
 "6e70ff16d9756c7bfab114d5670333acb3082765": {
 "size": 9422425,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/windmagic_05.zip"
+},
+"6e776af6dbd0f306d82a6fb0164f60b86ed69a4f": {
+"size": 1652749,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/huatufashi_01.zip"
 },
 "6ea2091ff49cab38493f4df4420279ecce3d76b5": {
 "size": 746662,
@@ -2502,6 +2434,10 @@
 "6f730c64d0ed5753e495f165510423feb41f5304": {
 "size": 3259690,
 "url": "https://raw.githubusercontent.com/SourceBMT95/NEWFIGHTER/06e3b5e7c6af980501f3dfd96cad0c2bdfd8947f/BACKUP%20BALMOND.zip"
+},
+"6f7467dc8ec0784f1f68f9a3ca5247be18bb0263": {
+"size": 2114977,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/hilda_02.zip"
 },
 "6fbbca96b420544b879a9b3eb758afee3baa571c": {
 "size": 10472004,
@@ -2539,21 +2475,17 @@
 "size": 3324425,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/gongjianshou_01.zip"
 },
-"714a1c02c95c52204cd2033687cdffeecfd5c3a0": {
-"size": 3570910,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/gloo_04.zip"
-},
 "716bef4426a750ce3ac0cd75902cc4eaff5335c3": {
 "size": 8213561,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/werewolf_04.zip"
 },
-"71a0c197a9649b206ebaff3c5c73d02699ecbb30": {
-"size": 4108140,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/esmeralda_08.zip"
-},
 "71af3551680d2ddfce62e912de075c21eae6000f": {
 "size": 20506,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Trail/f224c549c83b1c3394728cfb3180b61d9a4590fd/TRAIL%20GUSION%20LEGEND.zip"
+},
+"71af6c1ba852850cacb8941c637ce5a043e6326a": {
+"size": 4129273,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/fasha_06.zip"
 },
 "71b4d4ae18461510f2b3a8285e9d2f524671a4de": {
 "size": 208771,
@@ -2566,10 +2498,6 @@
 "72025bd77ec9e215f41b710afc3973b10f4b7c09": {
 "size": 2709351,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/joy_01.zip"
-},
-"727b2359c260b310cdc8d789116109b9ec6fd2cc": {
-"size": 5106337,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/feiden_05.zip"
 },
 "728db18f5ab10d15e5dd0066cf6a07768ecf8f5c": {
 "size": 2651475,
@@ -2599,6 +2527,14 @@
 "size": 5061892,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/xiongnv_03.zip"
 },
+"73dd5264c35d194a9dcb217ee6839cc65b4461c6": {
+"size": 6191190,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/entropy_05.zip"
+},
+"73e2b7e79150f86101e5ef2181126b614ce7d621": {
+"size": 2978970,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/couplemage_02.zip"
+},
 "73e549516add02a2e66ec2c2d71abff2f12386b1": {
 "size": 8928015,
 "url": "https://raw.githubusercontent.com/Cyypogi/Ass2/82e5223d4e3915daafe3099481bab3cd4a7c3a07/Natalia%20Back%20Up.zip"
@@ -2614,10 +2550,6 @@
 "7414fa479272bd8d44427af61813ca441f477905": {
 "size": 4582746,
 "url": "https://raw.githubusercontent.com/Lioxmenthol/Sc-Tank-2024/5753d2cc95b3e0da5a8f63c8c040b19aaa489a7c/baxiaori.zip"
-},
-"743729d7e3cd2b949414df7f4e301f5e363fb186": {
-"size": 37614925,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kagura_11.zip"
 },
 "7490ffb2a841914cdb1dafa1a4093767415c36d0": {
 "size": 4596552,
@@ -2650,10 +2582,6 @@
 "761c88b15b5db9c3818ec7e4743ef06a8da27046": {
 "size": 3432400,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/fanny_08.zip"
-},
-"76358d9398b59be5f089895e957aba39cbace8af": {
-"size": 4375885,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/beilanita_02.zip"
 },
 "769a43c7b51427d7487b04d02658e7cbe1201dd5": {
 "size": 10820724,
@@ -2691,6 +2619,10 @@
 "size": 5317283,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/newshuren_06.zip"
 },
+"779d2e04f5fd055a98e31d183d6e0c3c2e721d5e": {
+"size": 1748840,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/feiden_01.zip"
+},
 "77a6d8683459c12fe281a6354f1ddcd074d6a222": {
 "size": 3766917,
 "url": "https://raw.githubusercontent.com/SourceBMT95/NEWMAGE/e1237d5b20c30c29373842420fa0c66a82461dc0/BACKUP%20ESMERALDA.zip"
@@ -2707,10 +2639,6 @@
 "size": 2566921,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/moshushi_03.zip"
 },
-"78b73b0cc659df68d270aa1aa5b26d8d096babed": {
-"size": 19865917,
-"url": "https://raw.githubusercontent.com/RyuDevGFX/version2/0f5d1dc44cd5fbe8eb5ae7c50f63dc622750c32f/Version_3.12/SKIN_UPCOMING/leomord-lunar-fest.zip"
-},
 "78cb227cde7296c1566371a42baa4bf27e32a467": {
 "size": 3508213,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/shooter_09.zip"
@@ -2723,6 +2651,10 @@
 "size": 4025566,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mage_08.zip"
 },
+"79c9200873ee4fbdf4c26cbd0886c2e492eb701d": {
+"size": 3051691,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/guinevere_04.zip"
+},
 "79d11b2166a421604fca77415c69daa699c3e212": {
 "size": 11522190,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/chloe_02.zip"
@@ -2731,6 +2663,10 @@
 "size": 7462664,
 "url": "https://raw.githubusercontent.com/Hiro161123/Marksman/8f5e221197d9295f0d0c23a0e81aecf426b33791/BACKUP%20YSS.zip"
 },
+"7a2eac5ee8d3497c82d5d59a09e6753674cfc181": {
+"size": 37282952,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kagura_11.zip"
+},
 "7a88cbe8bc33310b3a3cb05e658ce59188548494": {
 "size": 5319190,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/selena_04.zip"
@@ -2738,6 +2674,10 @@
 "7aa81f33940f07da46616d08687864372134b6fc": {
 "size": 4010031,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/idun_05.zip"
+},
+"7ab19bf67dfbe9c64902bae187d4d02914fadce4": {
+"size": 3263069,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/fireman_06.zip"
 },
 "7ac9b3048089c377078a83617ab859e2ad13acee": {
 "size": 2616757,
@@ -2751,13 +2691,13 @@
 "size": 4991566,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/zhask_04.zip"
 },
+"7b11a19d95da8d2d3f1fa543c6ceadabce7c481d": {
+"size": 2995986,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/change_05.zip"
+},
 "7b23692098f25c16db411b6f10a013a1a89e049f": {
 "size": 12451745,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/magneticmage_05.zip"
-},
-"7b36649dfa6898c6181951dde33f82b938579ca1": {
-"size": 6893669,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/idun_01.zip"
 },
 "7b38b2c40c13e2c706b7872fc1cae403271a7a57": {
 "size": 4593661,
@@ -2770,6 +2710,10 @@
 "7b5c9f563b7c263b6562b9752b8c67c8473a2ba8": {
 "size": 110329,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/part15/b1705eedfd05470ee14c08393d59dd1fc7187723/new_evos.zip"
+},
+"7b5eab8bb740771d36e2af0915de651c4d59f588": {
+"size": 2840501,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/fanny_04.zip"
 },
 "7b5f164583892f813e58ea5e3cb4bf5bbda911b5": {
 "size": 2010914,
@@ -2791,10 +2735,6 @@
 "size": 3084095,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/fuwang_06.zip"
 },
-"7c8385ee06047a819d5acf08bade6a122fe730ce": {
-"size": 5392147,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/bbsheshou_03.zip"
-},
 "7c8a9a8b37948b98a4c2ce2932d0cff2ed3d8bd0": {
 "size": 7775072,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/change_04.zip"
@@ -2803,25 +2743,17 @@
 "size": 833508,
 "url": "https://raw.githubusercontent.com/RyuDevGFX/version2/0f5d1dc44cd5fbe8eb5ae7c50f63dc622750c32f/Version_3.4/SKIN_RECALL/mlbb_x_naruto_recall.zip"
 },
-"7cc80dac98a19905658e399871a66137d15c09b0": {
-"size": 5284068,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/couplemage_09.zip"
+"7ca34ffdaea169bc42f651329d399d383ae0e3b9": {
+"size": 4187399,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/fasha_03.zip"
 },
-"7cd90502c672aa574f4eac8f17c4f23175cc02b9": {
-"size": 21979188,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/lukas_02.zip"
-},
-"7d4c7cd0ba00e6ed8b76b41a6722159ac284e2a1": {
-"size": 7841868,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/budika_06.zip"
+"7d470c2f5003c3e83906863d5a2269aa2e2db6c5": {
+"size": 10425005,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/fuwang_04.zip"
 },
 "7d97eaa16856d66a3b418e6df8ab004df522ad8b": {
 "size": 6317579,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/digger_04.zip"
-},
-"7dd7d4c12ab2a6a44d2edf459b0d1bdeee7e7adb": {
-"size": 4728493,
-"url": "https://raw.githubusercontent.com/RyuDevGFX/version2/0f5d1dc44cd5fbe8eb5ae7c50f63dc622750c32f/Version_3.7/SKINS_UPCOMING/minsitthar-golden-gala.zip"
 },
 "7e0643260fb184e1d5be024ec5f19ba6bfd5e396": {
 "size": 67546,
@@ -2847,9 +2779,9 @@
 "size": 15763679,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/xiaohongmao_07.zip"
 },
-"7e9c0e67e41c9812da6e5dba94052e3d2ef386aa": {
-"size": 2908163,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/eudora_04.zip"
+"7eaa26081403f31386938ebc12d6555eba238ac4": {
+"size": 2440320,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/franco_03.zip"
 },
 "7ebdf9ee431b89c0476e6d0a8b716a6cf4bcc264": {
 "size": 12959124,
@@ -2871,13 +2803,9 @@
 "size": 24409161,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/gongjianshou_11.zip"
 },
-"7f6d8317ba1b650634e838d64ddd841b98947d1c": {
-"size": 15601574,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/shikongjianhao_03.zip"
-},
-"7f6ff066e6099a23e16253bfeef730dad7a99082": {
-"size": 3588871,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/digger_02.zip"
+"7f1b14444550ef780352c8e6a66da20bf0a307d2": {
+"size": 3678010,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/guinevere_06.zip"
 },
 "7f7aeb30a6059863e0d8fe55a41943f7a960dca1": {
 "size": 3981003,
@@ -2911,21 +2839,25 @@
 "size": 10156288,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/rider_04.zip"
 },
-"81097d7485c1d33541a265d1df09efe819d94276": {
-"size": 5788961,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/claude_04.zip"
+"812e7638785326878abea18dd6a16092530a5e4d": {
+"size": 19656712,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/fanny_12_t.zip"
 },
 "8130531f67aaab2dcae8bbd8057bcc7292d3922d": {
 "size": 11258277,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/yin_02.zip"
 },
+"81343c891bfde78a70f85fb7598d0b84430d3201": {
+"size": 2663237,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/franco_09.zip"
+},
 "8167220d7a140ff762a9b351bf46cfab0d645d1f": {
 "size": 11951478,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/ninja_09.zip"
 },
-"81dddbdaa9166d4970ed0290d53619e8888173a4": {
-"size": 2103543,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/shikongjianhao_02.zip"
+"81c3815c5b3f324bafd93da1a32f325e6066d10e": {
+"size": 2076996,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/feilun_02.zip"
 },
 "81e39cc436a1ca2e5224699fcc18a5aca11bca0b": {
 "size": 12532244,
@@ -2934,6 +2866,10 @@
 "82254c6c5148fdcda2267fabe3f0646783744b43": {
 "size": 5660730,
 "url": "https://raw.githubusercontent.com/SourceBMT95/NEWTANK/4f4c17712531ca41b8bb0f133f3505d43546881f/BACKUP%20KHUFRA.zip"
+},
+"827066813f8322c6fd9c8caf6782f47d1d09c050": {
+"size": 2479292,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/cowboy_10.zip"
 },
 "82a0583e2bb4e300cc2b4479f08dce9604d29525": {
 "size": 4683288,
@@ -2963,17 +2899,13 @@
 "size": 2813964,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/baozhafashi_01.zip"
 },
-"83b00075f4d368a9c90987cf5948b9e88ae10a58": {
-"size": 6121453,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/bbsheshou_08.zip"
-},
 "83d2410713824de8c129dc4d017d83c4b869c3e1": {
 "size": 103606,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/elimation/5563441a72f80b8f12f4cecb888f862564d988a9/superkill.zip"
 },
-"842d99136991dcc9c3a1e926186ef5ff7ec4d87e": {
-"size": 5459404,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/bbsheshou_01.zip"
+"8477362cccd8168abd108ef662eee04258a6bd82": {
+"size": 3664028,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/fasha_01.zip"
 },
 "84980a44ea01020601ec01d2238c84ac8d2efa32": {
 "size": 2396638,
@@ -2995,21 +2927,21 @@
 "size": 15181,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Trail/f224c549c83b1c3394728cfb3180b61d9a4590fd/TRAIL%20ALUCARD%20LEGEND.zip"
 },
+"85fe97a242a92044a80fc70acc18f10a5428fa53": {
+"size": 25703948,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/warrior_08.zip"
+},
 "860532a40c7ef8fcacadb4aa376e1d60bd123bca": {
 "size": 5588253,
 "url": "https://raw.githubusercontent.com/Mexi23/Oct2025/f4707de35820592a4f47f12d4fbb1bea3aa3812e/pacquito_backup.zip"
 },
-"862c8c8962d904789f8f4cc3ebf6245e760e4f1d": {
-"size": 5464824,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/cirrus_01.zip"
+"8616f0749e03ec906fe05f23bb8e0fef390a0991": {
+"size": 3500187,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/gregory_04.zip"
 },
 "86509e7eba4a20e1cdf4d4ef4b3e26aea4809b46": {
 "size": 5417978,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/rider_02.zip"
-},
-"866c7b65d9065609043e88872ef6eaccf731e8f9": {
-"size": 2369669,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/hylos_01.zip"
 },
 "86772f5a28f5e1c53b227f7db3710c1ce7ee0022": {
 "size": 109211,
@@ -3026,10 +2958,6 @@
 "86db7f1ab645cdbaf553c164666864b8e4ea2347": {
 "size": 14326392,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/melissa_04.zip"
-},
-"8713c43a7ef5e0ace685e1ec88a0a3163b634302": {
-"size": 5131184,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/alucard_05.zip"
 },
 "876726b6ae9c4160d329f82cf9fc8299d80cf64c": {
 "size": 3616615,
@@ -3059,9 +2987,9 @@
 "size": 5697267,
 "url": "https://raw.githubusercontent.com/RyuDevGFX/version2/0f5d1dc44cd5fbe8eb5ae7c50f63dc622750c32f/Version_3.4/SKIN_REVAMP/kimmy-revamp-backup.zip"
 },
-"888bc77b4a36bf1814c6fe4e99e47bf92be97cf2": {
-"size": 5022586,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/chloe_03.zip"
+"8878d4b2b211bf4d95d3b3855dc93997dfb0c009": {
+"size": 4511725,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/franco_04.zip"
 },
 "88e6c83c8ef3796b8aaae1ccf89e4da7550dbc92": {
 "size": 4262952,
@@ -3070,6 +2998,10 @@
 "88eef7bd2b75dc7c488b4bcdd3dacd3074d217c9": {
 "size": 8453799,
 "url": "https://raw.githubusercontent.com/missnapokita/June-2024-B-C-D/cb085ce7c30cafcfd0d79d683d4c4d33a5d19e52/bruno%20backup.zip"
+},
+"893931b228e9b2e70e06772e3f59f76d15776f79": {
+"size": 4003028,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/cici_01.zip"
 },
 "894069d7e9f4b52decca4a6b00d8946d5eb2f004": {
 "size": 11902265,
@@ -3087,9 +3019,17 @@
 "size": 503574,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/part-13/f97c57d6eb8ba2542cf803c9fd7256eed21ec834/newbackup_emote.zip"
 },
+"8a2668dfe6fa3a257ff2925050dc24706c71b6f5": {
+"size": 2843648,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/fanny_02.zip"
+},
 "8a4681d1f03e42dcef7a0806f4bf24c8509f553c": {
 "size": 4749469,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/lee_01.zip"
+},
+"8a6958b125bb8b68f3d949a8634d2e307e20b013": {
+"size": 6893669,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/idun_01.zip"
 },
 "8a6dcbacd05229057d8700915ab125234684261d": {
 "size": 99555,
@@ -3114,10 +3054,6 @@
 "8bfcedf060f9595774926c73cf9766c98515cea1": {
 "size": 11915892,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/angela_09.zip"
-},
-"8c482a6b8e588138a083ce43c9dac9140b9fe9a8": {
-"size": 4896079,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/chargingshooter_01.zip"
 },
 "8c8b4010f41762dcb4398aa215f7e06ccd313b44": {
 "size": 1733555,
@@ -3159,10 +3095,6 @@
 "size": 5014044,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/marcel_01.zip"
 },
-"8d90034ac7ce8070f316c62cf63c0d5262f9c374": {
-"size": 6191190,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/entropy_05.zip"
-},
 "8daee1618e320c2b107b4befe8cf7031b61f7b82": {
 "size": 4227493,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/wukong_02.zip"
@@ -3183,10 +3115,6 @@
 "size": 2459861,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/snow_08.zip"
 },
-"8e46133d3266678317275d1933db0fcc3bf4f15b": {
-"size": 4266846,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/feilun_08.zip"
-},
 "8e495f83f978aedc82d20f52350801de5ac3231c": {
 "size": 216956,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/All-Version-Ryumoto-Patcher/4609fb987c8aed5ae2286c951cb7259cba064e4f/Meme/AnpogikoTalga.zip"
@@ -3199,13 +3127,13 @@
 "size": 4398322,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/xiaohongmao_05.zip"
 },
+"8f44c62af741a7ad57fbf981f9d6d9796b2a01b8": {
+"size": 3541388,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/feilun_06.zip"
+},
 "8f4b6e6b11e0e4a55c8a69e637b9ff2e16464d6b": {
 "size": 45974,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/new-emote-m3/a1b0293fc76e858d81e1502253e953eb0653b7e3/M3%20EVOS%202.zip"
-},
-"8f7da4f0d9f06f034468e752013108d51e87da36": {
-"size": 4129273,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/fasha_06.zip"
 },
 "8f92801d7ddada72593158476ec88c61ebb94100": {
 "size": 16440630,
@@ -3214,6 +3142,10 @@
 "8fc6806da9ae180305d1c585234eb593f5bcec3d": {
 "size": 1965569,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/terizla_01.zip"
+},
+"902006265c72bcd293c00ab3113ba404b1daabf9": {
+"size": 3964111,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/cowboy_05.zip"
 },
 "9030a89b0301c2c499081475b2cb16d93cc10a15": {
 "size": 13195922,
@@ -3226,10 +3158,6 @@
 "908862e7f566e0e913ecf529181e472d32e3c719": {
 "size": 14247622,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/ninja_07.zip"
-},
-"908fcb14bba6e63b20f2fd151fdfd22568b07389": {
-"size": 4161135,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/zhaoyun_08.zip"
 },
 "90d65e865c884c727b2054daaecb5f3c73be94e3": {
 "size": 26613866,
@@ -3263,21 +3191,17 @@
 "size": 23847870,
 "url": "https://raw.githubusercontent.com/RyuDevGFX/updated-skin-v2/e7be98725c44cb59d0124dca22e1eef99692be29/helcurt-cyber-infiltrator.zip"
 },
-"91b7f5897deacb649edf13fa89eae883b449240b": {
-"size": 2530495,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/fuwang_03.zip"
-},
 "91ea5b17e18aba32130647a0d00a55e11f3b5258": {
 "size": 87442,
 "url": "https://raw.githubusercontent.com/RyuDevGFX/V53/d3612672f06a191de465c8d974f33427a7ee0af8/v60/Miya%20atomic%20pop%20emote.zip"
 },
+"922130cb25cb488815de25af5a020fff11b8cf90": {
+"size": 3532251,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/greckon_04.zip"
+},
 "923eed8b9bad74898d04b99ef764fae8d0944d1a": {
 "size": 4022223,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/angela_04.zip"
-},
-"925630d83ce9df74b7c287c7836326a30b447643": {
-"size": 5155288,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/gloo_01.zip"
 },
 "9299304364f22aa9bfa8cedf3ae18dc2e2cee240": {
 "size": 8960998,
@@ -3299,41 +3223,41 @@
 "size": 4086292,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/julian_01.zip"
 },
-"9389a185e79222b83dbac4f865df9c2989e42725": {
-"size": 3500366,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/gatot_04.zip"
+"9380eb78a11f98bc349464b494673e05f0f20788": {
+"size": 2103555,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/shikongjianhao_02.zip"
 },
 "93bda9615d31c5c4f00cac04e06329dbaa05cc86": {
 "size": 1916227,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/alucard_01.zip"
 },
+"93f66a44b73e68daf46eea86eee98c040aa603e5": {
+"size": 3777121,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/hylos_04.zip"
+},
+"94256a92924c13c6ed34c633926a4299a5acef05": {
+"size": 3055349,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/chip_03.zip"
+},
 "943f2a7b8e739e0b8121cb435ca44928667aab6c": {
 "size": 8858475,
 "url": "https://raw.githubusercontent.com/ifbal/Skins/a564c449fdb82118d5e88cbf72645f1a577371ce/Backup/Gusion4392.zip"
-},
-"945a5a36e1d49918e739dee74c28681c0dba5ce7": {
-"size": 3658110,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/hilda_03.zip"
 },
 "9482fffe1612bdd3a0fc0f2872e7681ee0645ffe": {
 "size": 5944383,
 "url": "https://raw.githubusercontent.com/Lioxmenthol/Sc-Support-2024/45d5c1c39e6613a1f59a072f5ed1ab7684c4a3c9/mathildaori.zip"
 },
+"949055f6229a1e51159a0474ccb748bd5fee853e": {
+"size": 4078049,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/greckon_06.zip"
+},
 "94b4cdb4e88da35c69af88a1a8b9f351c6aedd6c": {
 "size": 214262,
 "url": "https://raw.githubusercontent.com/RyuDevGFX/version2/0f5d1dc44cd5fbe8eb5ae7c50f63dc622750c32f/Version_3.12/ELIMINATION/sponge-bob.zip"
 },
-"94d2d22e9c8c81e448983c5e5d03e6cf2c40b21c": {
-"size": 4022728,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/fireman_03.zip"
-},
 "94e29e78ddd86955ed7c0dd826b47218d50dabcd": {
 "size": 12241156,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/wukong_07.zip"
-},
-"95142826e476289d98d65171c26e6272cdc6ad36": {
-"size": 4044613,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/blackdragon_02.zip"
 },
 "952fd28b4e15a1c8e7b7c724b36a0b76d9cb7dba": {
 "size": 10637820,
@@ -3343,9 +3267,13 @@
 "size": 8259707,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/leomord_08.zip"
 },
-"959652a755753f6437db88230781a20f9be2d130": {
-"size": 7217893,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/blackdragon_08.zip"
+"9541aaaa4fcadda206af2b2c4de7117e9b79313d": {
+"size": 5764347,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/fashutanke_05.zip"
+},
+"957834142ae3ae51c5bf4afbe8562bcd95ef2f8b": {
+"size": 3570910,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/gloo_04.zip"
 },
 "95b1412a4ffe8576cfcdd1854e139809f9623bd4": {
 "size": 22742,
@@ -3354,6 +3282,10 @@
 "95bee4887bea36c7f72127d438dc360dce66f760": {
 "size": 8342588,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/xuanwu_06.zip"
+},
+"95cc74d21b5dda4ec99001eb5c8d18753f1ef3ed": {
+"size": 2520916,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/eudora_06.zip"
 },
 "95dc8c65b51762a19cbf6f57f8bd2cc254a0c918": {
 "size": 77384,
@@ -3374,10 +3306,6 @@
 "96eeb728e73f1e7063c06f48f92c44a2b89a83ab": {
 "size": 8684906,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/cowboy_08.zip"
-},
-"96fbfa66ac9609ddf6cda39addf65574db8f6206": {
-"size": 1995886,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/fashutanke_01.zip"
 },
 "970e86270be808da28c51b61714e9483002a1c9e": {
 "size": 5487703,
@@ -3419,10 +3347,6 @@
 "size": 13154740,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/diyasi_08.zip"
 },
-"985506aa3eab85acb2d6f793f36bb8eb6c078729": {
-"size": 4196829,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/fasha_07.zip"
-},
 "9866e65f1ec8fb4b115fb5383815aa24f0e95df5": {
 "size": 9096454,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/obsidia_02.zip"
@@ -3438,6 +3362,10 @@
 "98ba6339c7d520e1ea6cc98ac015a8bc1df802aa": {
 "size": 8347631,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/balancemagic_04.zip"
+},
+"98d085c3ffcab9bdbd0284129491b5dbce3a7893": {
+"size": 4534429,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/dori_01.zip"
 },
 "98e1fa03a04ed4b2b169313b1a976f00c090a321": {
 "size": 26017189,
@@ -3455,17 +3383,13 @@
 "size": 1936521,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/shooter_04.zip"
 },
+"9990b3f86ab701746e66488a6b2d859e397f9c32": {
+"size": 10176897,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/xiongmao_07.zip"
+},
 "999387b7dfcc0c65034f27fa32facc78159d6238": {
 "size": 172520,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/new-update-emote/86bb911a3b84a7c59b709b4d1f929e359bfcfb61/bumble%20bee.zip"
-},
-"99b5a15970c4c8c441e376a6fc7b202bb36940cf": {
-"size": 1164073,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/fanny_01.zip"
-},
-"99c421dae6d3ed44bf40c9203963c7a07054941f": {
-"size": 4028997,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/hylos_03.zip"
 },
 "9a80d4d8e2706ae238150020ea483a41c5994d4d": {
 "size": 56445,
@@ -3487,9 +3411,9 @@
 "size": 73759,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/All-Version-Ryumoto-Patcher/4609fb987c8aed5ae2286c951cb7259cba064e4f/v36/upcoming%20skins/MPLemote/ONIC%20Sorry%20UWU.zip"
 },
-"9b71c9ba01450a18a106905d87aae3576dbe4cfa": {
-"size": 4187399,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/fasha_03.zip"
+"9b8b057d3b54e98d148a1f6819b99e80555c86e4": {
+"size": 8034544,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/shooter_07.zip"
 },
 "9ba94d1bb944e87b40aabdabae162dc7aa96f570": {
 "size": 8466892,
@@ -3499,10 +3423,6 @@
 "size": 15654540,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/xavier_05.zip"
 },
-"9c08f48f91b86c1cb21fb06a58fef4b28b6090ff": {
-"size": 2828448,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/huatufashi_02.zip"
-},
 "9c2aabea2682085721313f80928b844affe6c5d7": {
 "size": 7178926,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/bbsheshou_06.zip"
@@ -3511,10 +3431,6 @@
 "size": 3550304,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/zhaoyun_03.zip"
 },
-"9c42517190f5c1a06bb24d13955356ffe96d5505": {
-"size": 18791078,
-"url": "https://raw.githubusercontent.com/RyuDevGFX/updated-skin-v2/e7be98725c44cb59d0124dca22e1eef99692be29/aldous-realm-watcher-optimized.zip"
-},
 "9c76b5d9966d4c9aeaf79e72973dd4a9d2f1eecb": {
 "size": 12008431,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/julian_06.zip"
@@ -3522,10 +3438,6 @@
 "9cd5f428b8e11f2bc60bf8a5ac7963e60dd6887c": {
 "size": 3277918,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/assassin_05.zip"
-},
-"9cfcb9b3dacf86fd3d7d4ff4333d00dcd496d30e": {
-"size": 2797061,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/eudora_05.zip"
 },
 "9d00dd61094aaa10bb5ab7ce8ca5e8ea32426dcb": {
 "size": 11235761,
@@ -3547,10 +3459,6 @@
 "size": 10794487,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/beilanita_07.zip"
 },
-"9e56c154b7f1ca6bd8f97bd7e1b704b4a6bae13b": {
-"size": 2663237,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/franco_09.zip"
-},
 "9e65583cfbbc9af37f0ea35f5244a53a3006ed53": {
 "size": 11579925,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/newfiremagic_08.zip"
@@ -3571,6 +3479,10 @@
 "size": 4226016,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kyanzittha_02.zip"
 },
+"9f082d5687c6e7198b2de57c371ec74efcc996b6": {
+"size": 3600391,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/cici_02.zip"
+},
 "9f5056ad520d17e5d2d00b7349e9dce67e373293": {
 "size": 8360165,
 "url": "https://raw.githubusercontent.com/Lioxmenthol/Sc-Support-2024/45d5c1c39e6613a1f59a072f5ed1ab7684c4a3c9/angelaori.zip"
@@ -3579,9 +3491,9 @@
 "size": 11420165,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/zhask_03.zip"
 },
-"9f7f522769c9695cd95ed54f87646fb155971746": {
-"size": 6549504,
-"url": "https://raw.githubusercontent.com/RyuDevGFX/version2/0f5d1dc44cd5fbe8eb5ae7c50f63dc622750c32f/Version_3.5/SKIN_REVAMP/fanny-lifeguard-revamp.zip"
+"9fd008dfae5ce7754f24a38bcc735548a4d27414": {
+"size": 21976408,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/lukas_02.zip"
 },
 "a00c059ff976809dd8cd8beb1cf48e055cbf4cbe": {
 "size": 811809,
@@ -3631,6 +3543,14 @@
 "size": 130687,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/All-Version-Ryumoto-Patcher/4609fb987c8aed5ae2286c951cb7259cba064e4f/Meme/Goju%20Satoru%20-%20I%27ll%20murder%20you.zip"
 },
+"a1e49a979463f8a948da0e86510e7d5731689ec4": {
+"size": 17002717,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/sniper_06_t.zip"
+},
+"a1e4c7a7a046b7680c370ed563794c33be6cb3e5": {
+"size": 1355274,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/guinevere_01.zip"
+},
 "a20ac3f547fa3e043bb5b5ab847502a27d1c360e": {
 "size": 7679748,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/kagura_02.zip"
@@ -3675,6 +3595,10 @@
 "size": 5571221,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/minotaur_06.zip"
 },
+"a3c92f695a909e897d7f08073a7d99e144ba6edb": {
+"size": 3690147,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/claude_06.zip"
+},
 "a3e03f2edf8102a116dfd442a6caf12b3d7547d1": {
 "size": 6552212,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/nvqishi_09.zip"
@@ -3691,21 +3615,21 @@
 "size": 12731606,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/lapulapu_08.zip"
 },
+"a490fa8a2ccbb28f8c7bb45bcff5c846802a0676": {
+"size": 4500016,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/freya_03.zip"
+},
+"a4a812fefc710d444d6f5199562821b91d35cce8": {
+"size": 2478537,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/entropy_01.zip"
+},
 "a4f68deab8a47d7aeb2877fdb0cc7c6338dadc78": {
 "size": 16943801,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/sniper_10.zip"
 },
-"a57ef4950c9557d29444ed8ac072fb828dc9bcff": {
-"size": 2724398,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/shikongjianhao_04.zip"
-},
-"a62fbb89ebce5c672491c5ddb92d95e7d21741d2": {
-"size": 5764347,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/fashutanke_05.zip"
-},
-"a63ea0eb60129fbf7594b1cdcceb28f26aea3d62": {
-"size": 5786466,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/bbsheshou_02.zip"
+"a54031cbd6a7919572cae0fd99b986f3dfa5d5aa": {
+"size": 2073282,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/franco_07.zip"
 },
 "a6482816af5bbfe1327a96d2c7adbc5b6ba7b463": {
 "size": 10408364,
@@ -3731,9 +3655,17 @@
 "size": 7223162,
 "url": "https://raw.githubusercontent.com/missnapokita/June2024-K-L-M/743946b3139e3dda89f74bef497f9020bada791a/masha%20backup.zip"
 },
+"a71207d625736ff10df6513a3d0ef8972e827f18": {
+"size": 3632778,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/digger_05.zip"
+},
 "a71cb356e49a2d44c022941062eb05ebaf399287": {
 "size": 1244616,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Recal/61fdac8641a4da099d0897ed7971aa48fcbe6063/LUNOX%20LEGEND.zip"
+},
+"a7230f4172d3773df6cf48afb954a1fa0c16733a": {
+"size": 3028293,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/desertwarrior_04.zip"
 },
 "a728d89ae88dec42faa26f147f19c8cee3da0ae0": {
 "size": 10889527,
@@ -3775,9 +3707,21 @@
 "size": 5602568,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/angel_06.zip"
 },
+"a89b7e8ab64497a91318d19740e88df75ee06af6": {
+"size": 1232950,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/couplemage_01.zip"
+},
 "a89ea8f040c3f1058c148de9a8d3bca808a06f65": {
 "size": 106469,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/All-Version-Ryumoto-Patcher/4609fb987c8aed5ae2286c951cb7259cba064e4f/Meme/Sakuna%20-%20Man%20You%27re%20boring.zip"
+},
+"a8beda66805394832c041914f2463685cac363cd": {
+"size": 5155288,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/gloo_01.zip"
+},
+"a8de992c1fc705ac3ee9f64069e2da600a9bbc3d": {
+"size": 6032897,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/birdman_02.zip"
 },
 "a8e04dc1da6882e24451ac99127ee866406ed80e": {
 "size": 5533810,
@@ -3786,10 +3730,6 @@
 "a9370fca029d8ae5cc7db19029b31f6549810cd5": {
 "size": 55328,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/All-Version-Ryumoto-Patcher/4609fb987c8aed5ae2286c951cb7259cba064e4f/v38/Lesley%20Anual%20Starlight.zip"
-},
-"a97d708a2be352f55de86ad53c4bf692821d95c1": {
-"size": 5903287,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/budika_02.zip"
 },
 "aa27a260eebc70fe8925eb629111719a9140a651": {
 "size": 9866015,
@@ -3823,10 +3763,6 @@
 "size": 61984,
 "url": "https://raw.githubusercontent.com/RyuDevGFX/V53/d3612672f06a191de465c8d974f33427a7ee0af8/v60/mellisa%20jjk%20emote.zip"
 },
-"acc16bdd72a5a032889d27298e21875bd8770538": {
-"size": 8973142,
-"url": "https://raw.githubusercontent.com/RyuDevGFX/version2/0f5d1dc44cd5fbe8eb5ae7c50f63dc622750c32f/Version_3.5/SKIN_REVAMP/claude-lifeguard.zip"
-},
 "acc228b8ef3f3fc16098866c7152cfb069f7e859": {
 "size": 5139876,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/desertwarrior_03.zip"
@@ -3843,9 +3779,13 @@
 "size": 1566882,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/zhaoyun_07.zip"
 },
-"ad50f7d482a1ecdfd008b4b6bfedad1e20910785": {
-"size": 2923194,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/esmeralda_04.zip"
+"ad2f39206506ecaf5355cbe89241d6ac1c22114a": {
+"size": 4839259,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/freya_05.zip"
+},
+"ad537db36188218675dd2052c00b2f592355c6cc": {
+"size": 5788961,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/claude_04.zip"
 },
 "adfc5734ffc5ba17ca3b7a243c3e439be07ab35f": {
 "size": 2630364,
@@ -3859,13 +3799,13 @@
 "size": 2208087,
 "url": "https://raw.githubusercontent.com/BANGMAMET1995/MAGE_ABC/7005f5507835fb9d7b8436a4ff5baa8871d2f30d/BACKUP%20YVE.zip"
 },
-"aeeebdf01111ce696dbe4b7d2b2c95bb28027618": {
-"size": 5325655,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/eudora_10.zip"
-},
 "af04185d5908594b9fe67a1eca275a5da83b355c": {
 "size": 100029,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/All-Version-Ryumoto-Patcher/4609fb987c8aed5ae2286c951cb7259cba064e4f/Meme/Goju%20Satoru%20-%20You%27re%20weak.zip"
+},
+"af0c4782b3afe3620d0eaedb05811016c90fa995": {
+"size": 6540956,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/angel_04.zip"
 },
 "af364a7080c5f114c7490d730218c497e7b19ac0": {
 "size": 3724748,
@@ -3874,6 +3814,10 @@
 "af49467fc87a3700ff65ecac7008871ab2be4d60": {
 "size": 4911245,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/nvqishi_06.zip"
+},
+"af78feb1eaaaf1a4b11353c62cf906c9eba66e1c": {
+"size": 1359750,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/desertwarrior_01.zip"
 },
 "af8262543bb75b58681cc9ffe8ac1dc6b472863c": {
 "size": 3170624,
@@ -3886,6 +3830,10 @@
 "afc9d681a56ce11ab5e0263d4868e246aa27e7d4": {
 "size": 8887176,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/odette_05.zip"
+},
+"b054a331e19468b930e2ffa5f02f5cc1d7ad5033": {
+"size": 2573499,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/beilanita_01.zip"
 },
 "b05c17229c5c9b12ef3725038ca94ac4138e9ec8": {
 "size": 10871000,
@@ -3903,10 +3851,6 @@
 "size": 3114210,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/asura_02.zip"
 },
-"b07d934f351e001b9fb1a2383eefdbc1a295b664": {
-"size": 6032897,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/birdman_02.zip"
-},
 "b0e864ae367e57ab92fd4abf2a955980ef96e685": {
 "size": 6836905,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/asura_09.zip"
@@ -3923,13 +3867,13 @@
 "size": 1022928,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Recal/61fdac8641a4da099d0897ed7971aa48fcbe6063/RECALL%20M5%20PRIMER.zip"
 },
-"b20063bfc8cc8162479cfb0b6e8cbcea4e866cc4": {
-"size": 2277207,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/feilun_03.zip"
-},
 "b23b1dee1de7182d6c3bc3a0fffd175e8da43b33": {
 "size": 3191148,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/jimmy_08.zip"
+},
+"b25bd57acacc80b4a5068d374b3993c94622206c": {
+"size": 2369669,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/hylos_01.zip"
 },
 "b29832b9803511bf15a4b23a361e2ce927e96565": {
 "size": 3535077,
@@ -3963,6 +3907,10 @@
 "size": 8687286,
 "url": "https://raw.githubusercontent.com/RyuDevGFX/version2/0f5d1dc44cd5fbe8eb5ae7c50f63dc622750c32f/Version_3.13/SKINS_UPCOMING/obsidian-backup.zip"
 },
+"b3c3417e445cf9294fe6561ee209f548e7d8fc9f": {
+"size": 5284068,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/couplemage_09.zip"
+},
 "b3db86a56e33601acaa93d96b7839f7065b02abb": {
 "size": 5127592,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mage_05.zip"
@@ -3970,10 +3918,6 @@
 "b44fade21da80164a24a7dcd1b126c61549ef79a": {
 "size": 6001917,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/newfiremagic_04.zip"
-},
-"b462532d63b9d02427bcc0265bde60c00c43ef8e": {
-"size": 3459902,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/chip_02.zip"
 },
 "b46ffced7902212376153fa96859df38321e32f8": {
 "size": 44625,
@@ -3999,13 +3943,13 @@
 "size": 7463123,
 "url": "https://raw.githubusercontent.com/azizboy2007/imissyou/0e918c4f609da747251bda76312ba8673b24b424/harley%20glimmering%20koi.zip"
 },
-"b490ba8fe4ff94bd42787dbde449cdbccc0157f0": {
-"size": 3468253,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/fashutanke_02.zip"
-},
 "b4ab00858d2285932c58ad71913075508f2dbbd3": {
 "size": 15591227,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/zhaoyun_09.zip"
+},
+"b4d56bce0d8665de50b336b5c66fdcbdc5f65135": {
+"size": 4266846,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/feilun_08.zip"
 },
 "b4d7a9dd77f06a107f45f5101bfbedf693cbde45": {
 "size": 92438,
@@ -4014,10 +3958,6 @@
 "b5055c9fea1da9177f1d4cc0a1985583cc64cf8d": {
 "size": 12166558,
 "url": "https://raw.githubusercontent.com/Lioxmenthol/Sc-Fighter-2024/47d6cb02f5ed47862913458a39a88499114e1eef/rubyori.zip"
-},
-"b565881d87bf7a67ee88f448492eba7c1c90529e": {
-"size": 3500187,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/gregory_04.zip"
 },
 "b598aba4b0619f1f8f2e091d5453c4020ed2a949": {
 "size": 5389822,
@@ -4042,6 +3982,10 @@
 "b68187cef4ba2ec24e499350a55177d021f05ece": {
 "size": 11633328,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/zeo_05.zip"
+},
+"b6aa422e9f0ac4a3f96ed5cf95dc5395e72e6cd5": {
+"size": 2406593,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/fuwang_02.zip"
 },
 "b6ab1cb8853ddcdd895dda2d3e9f42c2fb8172c9": {
 "size": 4167403,
@@ -4071,14 +4015,6 @@
 "size": 7884859,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/jubi_05.zip"
 },
-"b73d6f521f5cd94d30652d8c6ce49fafc5c6d1ae": {
-"size": 5387871,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/guinevere_05.zip"
-},
-"b73df5cf2f38621e89dce21bd012feccce81f4ac": {
-"size": 6541639,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/angel_04.zip"
-},
 "b7413ffca12393fa38cebcf75d505aa244cc87a8": {
 "size": 116467,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/new-update-emote/86bb911a3b84a7c59b709b4d1f929e359bfcfb61/geekfam.zip"
@@ -4087,13 +4023,9 @@
 "size": 4519289,
 "url": "https://raw.githubusercontent.com/lanz132/FIGHTER/3cea730bd76d0220b7ad3e3f51f0c370282beccd/87.zip"
 },
-"b79c7cb183896e3825c14baa92f35aba0a4cfb8c": {
-"size": 3788010,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/change_10.zip"
-},
-"b7c0311571f557ed3c8c93c295ece6f624f82bbd": {
-"size": 3287397,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/cowboy_04.zip"
+"b7a7eb58ca276d0ed52bdb5e2c1137d5dd46d062": {
+"size": 3877959,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/baozhafashi_03.zip"
 },
 "b7c41e0fb5d5adafc1d4bd5d8a1b5e2c51a4bbed": {
 "size": 2903397,
@@ -4103,9 +4035,17 @@
 "size": 97954,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/new-update-emote/86bb911a3b84a7c59b709b4d1f929e359bfcfb61/carry%20me%20to%20the%20end.zip"
 },
+"b8d4e7cd9d47d2b9f3e596dfe7cd60c23097ff3e": {
+"size": 2923194,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/esmeralda_04.zip"
+},
 "b8e2388f3b58594e3b257751720531efdca78449": {
 "size": 10706472,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/esmeralda_07.zip"
+},
+"b8fa297ef27ac0535ddf1a077774a0ce660e9bea": {
+"size": 19762450,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/gongjianshou_02.zip"
 },
 "b90f5a3f417015bacfb546b088057bf9cec51e30": {
 "size": 7334667,
@@ -4123,21 +4063,9 @@
 "size": 956143,
 "url": "https://raw.githubusercontent.com/RyuDevGFX/version2/0f5d1dc44cd5fbe8eb5ae7c50f63dc622750c32f/Version_3.4/SKIN_RECALL/converg-blade-recall.zip"
 },
-"b9e689ec550f6cd1cafec643277debd23c02ebff": {
-"size": 2592919,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/change_03.zip"
-},
 "b9e93ed6950a8af32d45d95e79c2d63c57c20b6a": {
 "size": 11456875,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/minotaur_04.zip"
-},
-"ba1657818372a698851f2a82565be0f55fd2bb60": {
-"size": 7301281,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/angel_02.zip"
-},
-"ba467e081a818c77fff0c18a80b3de1ec02eba34": {
-"size": 4619304,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/hilda_05.zip"
 },
 "ba755ac430e033ad1bdbbaf5178e9a59a94e904a": {
 "size": 1676527,
@@ -4147,13 +4075,13 @@
 "size": 5492485,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/kongfu_14.zip"
 },
-"babed087e0f3b515199214dbe2f2d80e20bcb9a3": {
-"size": 4534429,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/dori_01.zip"
-},
 "bac572e1921df3dfc1290624688e5b41c25e454c": {
 "size": 6157243,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/gregory_05.zip"
+},
+"bacee393342eb12467543eacf131a14ef391f03c": {
+"size": 5464824,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/cirrus_01.zip"
 },
 "baf27293a4866ba89e85b01c7e8f271215ce551a": {
 "size": 146557,
@@ -4162,6 +4090,10 @@
 "bb04c58287361ea1249e876e225df98a1b76165a": {
 "size": 11997459,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/zeo_11.zip"
+},
+"bb06e7af91adf361b475a95c214b392bee095f38": {
+"size": 2745294,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/gatot_07.zip"
 },
 "bb2343ebe4caa89b75fbf5157a69d299755c91e4": {
 "size": 6940733,
@@ -4175,25 +4107,25 @@
 "size": 13790771,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/qiuyuan_09.zip"
 },
+"bb9313ada08f8b77cc8cc017292cef2e6d959556": {
+"size": 4584380,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/cowboy_01.zip"
+},
 "bb937abd292207e9e3f690982b5ab9a1b7b56c93": {
 "size": 54626,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/new-update-emote/86bb911a3b84a7c59b709b4d1f929e359bfcfb61/nxp.zip"
+},
+"bc03435e87608fe828cb216152344d62c0a35807": {
+"size": 1397644,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/feilun_01.zip"
 },
 "bc208b03150d63f3969910857447e027eae1c987": {
 "size": 81760,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/All-Version-Ryumoto-Patcher/4609fb987c8aed5ae2286c951cb7259cba064e4f/v38/Kagura%20Exorcist%20emote.zip"
 },
-"bc6bd9d287bd0f1f5b74f1f4b6dbb58ad947ec2e": {
-"size": 25481188,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/warrior_08.zip"
-},
 "bca7297ec32e9005c96ecf26c618d6c51cca4c46": {
 "size": 3665272,
 "url": "https://raw.githubusercontent.com/missnapokita/anime_aug26/48478a3b1fda08d82123da8f89d304af39fce141/aldous%20saitama.zip"
-},
-"bcacd7b23c5f979a59542e8a6694015d35b84094": {
-"size": 1397644,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/feilun_01.zip"
 },
 "bce138a51d55751743306dda9260c650c02120b8": {
 "size": 82419,
@@ -4207,9 +4139,13 @@
 "size": 115075,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/part15/b1705eedfd05470ee14c08393d59dd1fc7187723/new_redc.zip"
 },
-"bd69b50a183ee6206cce08946d6f673b8c1dc36e": {
-"size": 5311475,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/entropy_08.zip"
+"bd40b0560841c95d0ba960eadfc412a8f82c3049": {
+"size": 5903287,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/budika_02.zip"
+},
+"bd4b8c36f485277fd44587d2b311b2cd7ec147db": {
+"size": 3118964,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/digger_03.zip"
 },
 "bd75cffd37035bbd224a8ef20b25d34a3ffab7ed": {
 "size": 5310629,
@@ -4235,13 +4171,13 @@
 "size": 1057752,
 "url": "https://raw.githubusercontent.com/RyuDevGFX/V53/d3612672f06a191de465c8d974f33427a7ee0af8/v94/Aot-recall.zip"
 },
+"be3e2ffb3c8d6aad5e3768003affd8ec8c8b9847": {
+"size": 5387871,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/guinevere_05.zip"
+},
 "be5c7a559fa56a058b21ec0abaf0bc6e39884e87": {
 "size": 3612685,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/fuwang_09.zip"
-},
-"be9587ca85b5b3f78b5a1fe217a043e6b248daf6": {
-"size": 2479292,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/cowboy_10.zip"
 },
 "bea49eff9e604af87516e5e27984b3f2a957bd8a": {
 "size": 4703198,
@@ -4259,10 +4195,6 @@
 "size": 12420798,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/alice_07.zip"
 },
-"bf9f52f24092f490f81b4ee28b53f834b23cc9b3": {
-"size": 6406610,
-"url": "https://raw.githubusercontent.com/tin0521/ff/a1be7fcd99fa6dfba54ce71e47bb165f244d0b13/pacquito_fulgent.zip"
-},
 "bfa4c3af15798ae99265136102bf95541d64ae9c": {
 "size": 11309,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Trail/f224c549c83b1c3394728cfb3180b61d9a4590fd/TRAIL%20YIN%20STARLIGHT.zip"
@@ -4271,17 +4203,21 @@
 "size": 905543,
 "url": "https://raw.githubusercontent.com/RyuDevGFX/version2/0f5d1dc44cd5fbe8eb5ae7c50f63dc622750c32f/Version_2.7/Recalls/TLID-RECALL.zip"
 },
+"bfec5c6b8eb370057620e8a8aca6be502e0a286a": {
+"size": 23034033,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mike_12.zip"
+},
 "bff4eb62e8302160e7ed85b3eef07182a6ef7a7d": {
 "size": 3601868,
 "url": "https://raw.githubusercontent.com/SourceBMT95/NEWTANK/4f4c17712531ca41b8bb0f133f3505d43546881f/BACKUP%20MINOTOUR.zip"
 },
+"c007d778afc729dbb9e4b4197acb068be7ac05dc": {
+"size": 5000187,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/beilanita_06.zip"
+},
 "c0168c2844ba93ffe14cc273ac60d11b8043dde8": {
 "size": 3885355,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/lapulapu_03.zip"
-},
-"c035916b7b9340724e1d828fecc70631c9d2ceea": {
-"size": 15727659,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/bane_07.zip"
 },
 "c03c43c77cf9367bfcb81c61dcbb66140e2e10cc": {
 "size": 3698660,
@@ -4299,10 +4235,6 @@
 "size": 14108363,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/budika_04.zip"
 },
-"c123500b1244bdca15819029c176e3f2255845b4": {
-"size": 2728422,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/fuwang_01.zip"
-},
 "c1303d616bd05153062c1b7fac4259da54018db0": {
 "size": 5751771,
 "url": "https://raw.githubusercontent.com/SourceBMT95/NEWMAGE/e1237d5b20c30c29373842420fa0c66a82461dc0/BACKUP%20ODETTE.zip"
@@ -4310,6 +4242,10 @@
 "c13f876bb380e0f127bda40d9e98eb3c8495234b": {
 "size": 539255,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/All-Version-Ryumoto-Patcher/4609fb987c8aed5ae2286c951cb7259cba064e4f/v37/effects/Aspirant%20Elimination.zip"
+},
+"c18506e5f469bf70a3c0af7399794311016ed660": {
+"size": 7841868,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/budika_06.zip"
 },
 "c1b41872adec2cdd03618283a47573f23e940abd": {
 "size": 2309887,
@@ -4346,6 +4282,14 @@
 "c30a693b6b60899906a234d46a1af82deb128ab7": {
 "size": 4871221,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/alchemist_05.zip"
+},
+"c30e879030c32e507efd71aa4830221167e647cb": {
+"size": 3446721,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/greckon_07.zip"
+},
+"c31c8887b6621153e067a7534f16669d2ead4279": {
+"size": 12452602,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/baozhafashi_05.zip"
 },
 "c3330d716ed3c3e1bd1e7962d56eecc4954aaa51": {
 "size": 8317215,
@@ -4443,6 +4387,10 @@
 "size": 6161995,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/zhaoyun_11.zip"
 },
+"c76fd95ceca114a43120df0f2a928bd8af8392d7": {
+"size": 5786466,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/bbsheshou_02.zip"
+},
 "c77e57ea4a8516d68420b656a0721039ea751358": {
 "size": 7731149,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/balancemagic_07.zip"
@@ -4455,6 +4403,10 @@
 "size": 2305515,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/snow_01.zip"
 },
+"c7b8048f7c8e083efd8dbb29ee748289f64d7bfc": {
+"size": 2811361,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/feilun_04.zip"
+},
 "c7cb96acb6372caf283ed8c2bafe9d87d15d4c7c": {
 "size": 7262732,
 "url": "https://raw.githubusercontent.com/tin0521/assn/4e6c78e8f29120e40df790ba83ccc96aecade78c/aamon_backup.zip"
@@ -4466,14 +4418,6 @@
 "c7ddfa84fbb89d6bfa9f285c5c8dc371ef521cd7": {
 "size": 6003364,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/alchemist_03.zip"
-},
-"c7e095d7035dc7b1969590fef9627e567056a252": {
-"size": 6214735,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/freya_07.zip"
-},
-"c7e83c12ee75e9be8799df1b73cb515bb591e8ad": {
-"size": 2361532,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/franco_01.zip"
 },
 "c8768814349102021d770301cedf4a3801965c17": {
 "size": 15204424,
@@ -4519,6 +4463,10 @@
 "size": 1613721,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Recal/61fdac8641a4da099d0897ed7971aa48fcbe6063/KOF.zip"
 },
+"ca58c96311ddb170f80dee788e756800655fb451": {
+"size": 1743933,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/digger_01.zip"
+},
 "cadfcaee7e231a978704491add06aa180232ec21": {
 "size": 11323141,
 "url": "https://raw.githubusercontent.com/Mexi23/New-jujustu-updated/5d2c57e883c5173726752590a1ec92e2d9ca5fe8/Yin%20NEW%20JUJUSTU%20SKIN.zip"
@@ -4538,10 +4486,6 @@
 "cc68ce7db9dc6759e9278a7d1dabf2807063af4e": {
 "size": 14316444,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mike_06.zip"
-},
-"cc97d9d02f2c850a57543c696681350903c147a5": {
-"size": 2843648,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/fanny_02.zip"
 },
 "cc9a6a0eeadd330705cb2c2990617048c4e086c2": {
 "size": 8033785,
@@ -4635,10 +4579,6 @@
 "size": 3753569,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/munaiyi_02.zip"
 },
-"cf466374c6d9255c948d005abee32044b5a94871": {
-"size": 10345410,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/nextninjagirl_05.zip"
-},
 "cf7dadd5c2f33b42fee0b04e2aa5db4083af3bc1": {
 "size": 14942519,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/ixia_04.zip"
@@ -4659,17 +4599,9 @@
 "size": 5594017,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/leomord_03.zip"
 },
-"d0ad11c576619fac9c5503ac05155c89ea80494a": {
-"size": 3939556,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/claude_02.zip"
-},
 "d14ce230f1c61c4d9ada659d3222e4ed3b1437ae": {
 "size": 842404,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Recal/61fdac8641a4da099d0897ed7971aa48fcbe6063/ZODIAC.zip"
-},
-"d16384fa0f2f5092505a3ae311d090901d4c91bd": {
-"size": 12452602,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/baozhafashi_05.zip"
 },
 "d181b361c9629f4907ff8307a33a68ddcb9ff7eb": {
 "size": 15957925,
@@ -4715,6 +4647,10 @@
 "size": 6704064,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/franco_11.zip"
 },
+"d3b727fd7cd9b04efc9adece7fddf2ebe3148554": {
+"size": 48848210,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/obsidia_03.zip"
+},
 "d42469d5cc675f9c69304d0ceb1446977a4ff501": {
 "size": 11496539,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/werewolf_07.zip"
@@ -4734,10 +4670,6 @@
 "d54b4676d60ba8a63ca4e3c3099316176e470519": {
 "size": 12029853,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/melissa_02.zip"
-},
-"d564de6df9833ff40a474cb2366acb65ecf354c3": {
-"size": 3416296,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/fireman_02.zip"
 },
 "d57c19e5da0a48afdd7a98e7e4717ebed1e735d4": {
 "size": 60583,
@@ -4763,10 +4695,6 @@
 "size": 6238913,
 "url": "https://raw.githubusercontent.com/Hiro161123/Assassin/af7c325839d07711340c9ddf48ea6fe510b77be8/BACKUP%20JOY.zip"
 },
-"d5f27369b8ccaef16cd8fb2c6332e8e4abeb2ea5": {
-"size": 2076996,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/feilun_02.zip"
-},
 "d621f2a61b30b07c1da6221ec116d4cfa77a2229": {
 "size": 2961618,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mike_01.zip"
@@ -4779,13 +4707,13 @@
 "size": 4304773,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/wanwan_08.zip"
 },
-"d684e3b777e418a3bf3237291faaa41d97955d64": {
-"size": 1359750,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/desertwarrior_01.zip"
-},
 "d70f5a0c28170313a755589c76a23fa688150888": {
 "size": 18323,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Trail/f224c549c83b1c3394728cfb3180b61d9a4590fd/TRAIL%20SABER%20STARLIGHT.zip"
+},
+"d7924dad3229800dfde9b77d4933f38e881fb6ac": {
+"size": 4092887,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/esmeralda_02.zip"
 },
 "d7c5e8b422e99018fd8fc66ef1ad3e94da3ef2ac": {
 "size": 70236,
@@ -4822,6 +4750,10 @@
 "d9f538029eb317bb177a61e73c7dc77c2c66f417": {
 "size": 7187406,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/xinghunfashi_06.zip"
+},
+"da0337b625db2c56c552dcabb3b605f3a272baca": {
+"size": 5917243,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/freya_06.zip"
 },
 "da19cbbb8dba79a4bddd84d2dd751b12d8c23eaa": {
 "size": 1870365,
@@ -4883,13 +4815,9 @@
 "size": 13045679,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/xiongnv_06.zip"
 },
-"dc0d0405d5922308e3535fcea8bb1ee74bc8bebc": {
-"size": 4488359,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/change_11.zip"
-},
-"dc6b1c7aaa348df00a4ed11e8691228bcf8c4ca6": {
-"size": 2974775,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/hylos_05.zip"
+"dbd0ee523325a5eb2235f7ee2749f7c9ed0d1768": {
+"size": 3472816,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/fanny_07.zip"
 },
 "dcf92f82ef09ce379e41e1bf81264361592959ca": {
 "size": 6993539,
@@ -4923,18 +4851,6 @@
 "size": 1847648,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/nextninjagirl_01.zip"
 },
-"de39152ccf3f291ca83d2055f1830269e5e1a9e8": {
-"size": 25758829,
-"url": "https://raw.githubusercontent.com/RyuDevGFX/version2/0f5d1dc44cd5fbe8eb5ae7c50f63dc622750c32f/Version_3.2/Upcoming%20Skins/joy-hyperlight-runner.zip"
-},
-"de443750e00d98d06b6828bab6138b0e177be3f3": {
-"size": 3964111,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/cowboy_05.zip"
-},
-"dec535d58afa622166de9d093db43940e6112385": {
-"size": 3472816,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/fanny_07.zip"
-},
 "defe92e51d148c920d37c457597c190cfaf34d5b": {
 "size": 8393425,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/moshushi_06.zip"
@@ -4955,6 +4871,10 @@
 "size": 11238566,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/bbsheshou_04.zip"
 },
+"e040fd50f20290401b6cba5861cc4074be396621": {
+"size": 6567215,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/alucard_09.zip"
+},
 "e08e09a6e6e49113b0707e53746bbc7d1a394ee4": {
 "size": 63102,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/v27/01ca42d86b77bb825fe9ee8ce43cacffedd20e6f/m3%20%28%20respawn%20%29.zip"
@@ -4963,17 +4883,9 @@
 "size": 8854448,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kongfu_09.zip"
 },
-"e0c25879f1fe4c157a3e0f5c908a37563177cdba": {
-"size": 2844420,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/guinevere_03.zip"
-},
 "e10abbe227c668ccf9b14a180d7d48d14f2c97b9": {
 "size": 11095464,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/sniper_12.zip"
-},
-"e115aa707827d05a4e1e5094692e35835ca26386": {
-"size": 3075690,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/beilanita_04.zip"
 },
 "e118be17594ba74b0f0dfd3e1da8624f9adc828f": {
 "size": 2822761,
@@ -4986,6 +4898,10 @@
 "e1738ee51f1e51eaee15c2eb2da0e0d899c06904": {
 "size": 876626,
 "url": "https://raw.githubusercontent.com/RyuDevGFX/version2/0f5d1dc44cd5fbe8eb5ae7c50f63dc622750c32f/Version_2.7/Recalls/TNC-RECALL.zip"
+},
+"e1797ec9d88d84954bc332e7273a67fa60daa55c": {
+"size": 2219063,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/hilda_01.zip"
 },
 "e1a2f5206da2b0a1419c33bb43ed6ec309d1f719": {
 "size": 18534085,
@@ -5051,6 +4967,10 @@
 "size": 5561628,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/argus_06.zip"
 },
+"e3996c3dd80d5bfc9b7f797a8adcd85acf16f7a2": {
+"size": 5062126,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/budika_03.zip"
+},
 "e3a913c807d080dc1099852ca100e589617e866c": {
 "size": 2425329,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/balancemagic_02.zip"
@@ -5075,6 +4995,10 @@
 "size": 3081214,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/xiongmao_06.zip"
 },
+"e48af159c6afd48603121ba0e61e341279de45de": {
+"size": 9624734,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/hilda_04.zip"
+},
 "e48b5597b85c70885daa346e87467d38d74285b5": {
 "size": 53854,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/new-update-emote/86bb911a3b84a7c59b709b4d1f929e359bfcfb61/exe.zip"
@@ -5087,9 +5011,17 @@
 "size": 5746629,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/angel_07.zip"
 },
+"e4deaa4f5564ce36df95588187126d98861546a5": {
+"size": 1995886,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/fashutanke_01.zip"
+},
 "e51b4ab29fb34866d95087ad3ec5d48190e4ec44": {
 "size": 1241458,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Recal/61fdac8641a4da099d0897ed7971aa48fcbe6063/MWORLD.zip"
+},
+"e52b5a0d839925f9653f33966aff1316eb6b5456": {
+"size": 4196829,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/fasha_07.zip"
 },
 "e54a72a31e2f2f28cd52b9c155c1a0a59ead0888": {
 "size": 5005618,
@@ -5111,6 +5043,14 @@
 "size": 3205397,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/zhask_05.zip"
 },
+"e61ec55e7ba43498c1230404f23a0e4774cf2f38": {
+"size": 3615481,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/esmeralda_03.zip"
+},
+"e654b74424f0f31101ec80dda23adb1ab1878a93": {
+"size": 2576577,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/desertwarrior_02.zip"
+},
 "e6564f978889026d79e4efcb9fdce412bb90c236": {
 "size": 62376,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/All-Version-Ryumoto-Patcher/4609fb987c8aed5ae2286c951cb7259cba064e4f/v36/upcoming%20skins/MPLemote/Bigetron%20Ayo%20Coba%20Lagi.zip"
@@ -5127,17 +5067,9 @@
 "size": 8822762,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/lancelot_09.zip"
 },
-"e6e4fa039ca610688c8e4a7154910431323e8aa9": {
-"size": 3246924,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/fasha_04.zip"
-},
 "e6ef59278fa1429be7c7179b6e5b207a34797ee2": {
 "size": 11914946,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/nana_07.zip"
-},
-"e7007c670aee71cf988fd1152d3b8352ce057a21": {
-"size": 19662746,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/fanny_12.zip"
 },
 "e7461b441eb7b11b4b0c4daa252f4d4ff7a9b53c": {
 "size": 2201625,
@@ -5147,10 +5079,6 @@
 "size": 6375075,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/lanbote_10.zip"
 },
-"e7b02f3f1dfa9c48cbb6fe148bf5ba3fc68dc65d": {
-"size": 9809355,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/alucard_03.zip"
-},
 "e7fa6b84ebd88bacbfb35cab776c0a1cc186d667": {
 "size": 1198500,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Recal/61fdac8641a4da099d0897ed7971aa48fcbe6063/LESLEY%20LEGEND.zip"
@@ -5158,10 +5086,6 @@
 "e8085f1bcdafb6e7eeca3cb757f82031c2b3cf61": {
 "size": 11823386,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/sniper_04.zip"
-},
-"e833e3d400b2f09a0ba5c4f896e30c2d9b6749d1": {
-"size": 4511725,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/franco_04.zip"
 },
 "e83ab5724f97b16b4b4d67c9164795c2381d44cd": {
 "size": 7927488,
@@ -5175,21 +5099,13 @@
 "size": 6560526,
 "url": "https://raw.githubusercontent.com/RyuDevGFX/version2/0f5d1dc44cd5fbe8eb5ae7c50f63dc622750c32f/skin-to-skin/argus/ligth-of-dawn.zip"
 },
-"e8c7f0e8e93eeaad842017f108bd3be2cc92affa": {
-"size": 5435648,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/freya_02.zip"
-},
 "e8e46ecb0e0c26d5fa01531f600163c7896b8907": {
 "size": 15318275,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/warrior_07.zip"
 },
-"e9200bb58b62c7f8734942bd631e553194c2aef0": {
-"size": 4584380,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/cowboy_01.zip"
-},
-"e982a53b5daea659c9b57eaab5e2d39b0a3526f4": {
-"size": 7645735,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/shikongjianhao_08.zip"
+"e984e41f8bb7e86a490d498b525c65ea6040f72c": {
+"size": 2817749,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/birdman_01.zip"
 },
 "e9aa92fdd6e9b4c67a735ef7d3227463947ecd44": {
 "size": 2472489,
@@ -5198,14 +5114,6 @@
 "e9b5514675d72b89ca52d2575821b3e5903449be": {
 "size": 3776230,
 "url": "https://raw.githubusercontent.com/SourceBMT95/NEWMAGE/e1237d5b20c30c29373842420fa0c66a82461dc0/BACKUP%20CYCLOPS.zip"
-},
-"e9cc8b276be614e698e088e5fbcbfbd29718b9dd": {
-"size": 2978970,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/couplemage_02.zip"
-},
-"e9f4840333d84ea388b0c07c019e4a575bec54b1": {
-"size": 47837705,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/obsidia_03.zip"
 },
 "ea034e96a6ab5a78da3a4403474de518ec08a486": {
 "size": 732812,
@@ -5218,6 +5126,10 @@
 "ea52a8f4fa60a3e0e9929d5cda50b587d34d87f4": {
 "size": 7201177,
 "url": "https://raw.githubusercontent.com/SourceBMT95/NEWFIGHTER/06e3b5e7c6af980501f3dfd96cad0c2bdfd8947f/BACKUP%20ROGER.zip"
+},
+"eabf05f4347a4b02cb7f9f9d9758ffa8b72a6245": {
+"size": 3312392,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/hylos_02.zip"
 },
 "eafb1212b8b94f7d48b514fda718081fa77bf360": {
 "size": 3552764,
@@ -5271,10 +5183,6 @@
 "size": 16449334,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/xinghunfashi_09.zip"
 },
-"ec6826d2ef68ef4dd0c57953030ba74d9c544d85": {
-"size": 4605608,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/guinevere_09.zip"
-},
 "ec695faf621fbfe571e13d862fc7a543f6dab558": {
 "size": 3403735,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/lapulapu_04.zip"
@@ -5327,13 +5235,13 @@
 "size": 77081,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/All-Version-Ryumoto-Patcher/4609fb987c8aed5ae2286c951cb7259cba064e4f/v35/echo%20ph%20mpl%20s10.zip"
 },
+"ee5e4dc4800db10d74a87008f6706466f5338204": {
+"size": 15531696,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/shikongjianhao_03_t.zip"
+},
 "ee65370eeca1451ea03214873ff729ba417fe3d1": {
 "size": 47933,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/new-emote-m3/a1b0293fc76e858d81e1502253e953eb0653b7e3/m3%20bdl.zip"
-},
-"ee696f7cdb3953d6221ccb17d7f4a268f5734f95": {
-"size": 4839259,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/freya_05.zip"
 },
 "ee94e7bea06d8a47f3c0efaa04b959096c599b74": {
 "size": 15648917,
@@ -5371,25 +5279,25 @@
 "size": 62254,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/All-Version-Ryumoto-Patcher/4609fb987c8aed5ae2286c951cb7259cba064e4f/V29/Emote/Starscream%20emote.zip"
 },
-"f04ea93bc178e3c3dd372cdbe83bf13d1825a178": {
-"size": 2440320,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/franco_03.zip"
-},
 "f07a62ba539912f7b6aaf5946475c5982b7b4902": {
 "size": 6655728,
 "url": "https://raw.githubusercontent.com/RyuDevGFX/V53/d3612672f06a191de465c8d974f33427a7ee0af8/2.3/ling-backup.zip"
 },
-"f0bfc30e186bcb07726735f18894b9a255cfe882": {
-"size": 4011347,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/eudora_02.zip"
+"f0a5545affd673fe1bf8bdde2b8d5a0f4e0282f3": {
+"size": 4896079,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/chargingshooter_01.zip"
 },
-"f0cc552d4d0169cc10d26f5a96f1e0580848f5eb": {
-"size": 1748840,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/feiden_01.zip"
+"f0c47acf20016f7f5839b8a3886faa54ff9b881e": {
+"size": 1164073,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/fanny_01.zip"
 },
 "f0e5166caf5b22a4e0371d6de20205ee6d496c76": {
 "size": 12531559,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/lancelot_11.zip"
+},
+"f119d0db8558fb351a6f258d18005f0956873d6d": {
+"size": 3468253,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/fashutanke_02.zip"
 },
 "f16955aa8b2f607abedc047c281bf15ac1f434bf": {
 "size": 9331587,
@@ -5411,6 +5319,18 @@
 "size": 985813,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Recal/61fdac8641a4da099d0897ed7971aa48fcbe6063/ETERNAL.zip"
 },
+"f2805a8eeea628a58ed5a8f46cc15f58cb6e9c54": {
+"size": 4108140,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/esmeralda_08.zip"
+},
+"f2860a88d30a3456899d2e77228f58a6fc6bb69b": {
+"size": 4605608,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/guinevere_09.zip"
+},
+"f2883b684c1f56bc555fdb1d576555701d7191ad": {
+"size": 11845009,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mike_09.zip"
+},
 "f2921c3b4489314b5803951615f0618b906b7fda": {
 "size": 18089521,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/fasha_10.zip"
@@ -5430,10 +5350,6 @@
 "f34f961ecc134d2198bb1fc483d37eabd290e32e": {
 "size": 4747410,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/assassin_01.zip"
-},
-"f361cb13c95fdb337570065c58654fda9402ce34": {
-"size": 7108867,
-"url": "https://raw.githubusercontent.com/tin0521/mm/62a613b2babb149ec5b116bd5495159ccff16d58/bruno_streethype.zip"
 },
 "f36b382034209ab592c2ec4f1603003b1aecde86": {
 "size": 4045492,
@@ -5515,6 +5431,14 @@
 "size": 11518229,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/franco_05.zip"
 },
+"f5ed793e5fb425d2e27039a0985b0da72a3cfbd1": {
+"size": 15850571,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/bane_07.zip"
+},
+"f605a7d9818aae739c326119ba657a42abe6a918": {
+"size": 3793183,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/couplemage_03.zip"
+},
 "f60b699f0244449c0ad0e0706874ae187e5bb89f": {
 "size": 11609390,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/bbsheshou_05.zip"
@@ -5531,13 +5455,13 @@
 "size": 4588933,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/moshushi_10.zip"
 },
-"f66f76aef7892982b0cd6ef1f3887dc980ae5792": {
-"size": 5552957,
-"url": "https://raw.githubusercontent.com/tin0521/mge/c53a258e43a3558211e7aaf29a1f335a25e49cc5/harley_starcaster.zip"
-},
 "f67eb986909a1727b98e26b339a379cddc71d79a": {
 "size": 8072498,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kongfu_11.zip"
+},
+"f6ba6ae2fcc859ca8324e4d1755f16b47dd88aff": {
+"size": 2592919,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/change_03.zip"
 },
 "f6c46d2a5464fa5255134df3ce2a73549aeb4aa7": {
 "size": 13485971,
@@ -5550,10 +5474,6 @@
 "f6fb66a089d41f6a696e000948bd11dec3678272": {
 "size": 10340180,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/zeo_07.zip"
-},
-"f73c8dd67d67dcb4a1d240b7e6a7d3a9412f5b8a": {
-"size": 2832434,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/franco_02.zip"
 },
 "f74c1807ddfa352ea80fcbf8a20122273f1d0d06": {
 "size": 47498,
@@ -5583,10 +5503,6 @@
 "size": 8051399,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/feilun_07.zip"
 },
-"f8098756e4debae4dcec8b22df7082922504cc3c": {
-"size": 4341065,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/blackdragon_01.zip"
-},
 "f81134491becd5ef665f6dd440e7cfba8f24db43": {
 "size": 14044239,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mike_07.zip"
@@ -5599,6 +5515,10 @@
 "size": 78797,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/All-Version-Ryumoto-Patcher/4609fb987c8aed5ae2286c951cb7259cba064e4f/v36/upcoming%20skins/MPLemote/AURA%20NT%20Kadang%20-%20Kadang.zip"
 },
+"f896dcaf30122c2115e726b41b6ac9a9350de95b": {
+"size": 5022586,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/chloe_03.zip"
+},
 "f97c955f3c09a7d95797344b73c4b6f105e57f02": {
 "size": 3885095,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/mechwarrior_07.zip"
@@ -5606,10 +5526,6 @@
 "f97fe77826635ddb28c3bfe9bc6d3d842c501869": {
 "size": 5602389,
 "url": "https://raw.githubusercontent.com/tin0521/tnk/8c04562ba21a089a03bfe279d23f7ffc5286c422/baxia_s30.zip"
-},
-"f9a80a61494eb4251b17a1d498386d9bd84d7f17": {
-"size": 2406631,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/fuwang_02.zip"
 },
 "f9da12280c81a42a6d5ff9451f53cd30961c136f": {
 "size": 5657540,
@@ -5651,6 +5567,10 @@
 "size": 931995,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/kongfu_01.zip"
 },
+"fb3371514b05e6a90414fe9863441b7794a25b7e": {
+"size": 5682323,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/cowboy_02.zip"
+},
 "fb42838af11434cea10128c0f71c750051593c9a": {
 "size": 12526506,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/lee_04.zip"
@@ -5658,14 +5578,6 @@
 "fb5f976a57e79c82a77cf6217d3bda2ed9e61f9e": {
 "size": 14501,
 "url": "https://raw.githubusercontent.com/SourceBMT95/Trail/f224c549c83b1c3394728cfb3180b61d9a4590fd/TRAIL%20ALPHA%20STARLIGHT.zip"
-},
-"fb70bf4e1db80c21356ec9e14da1738f72e8ec66": {
-"size": 9624741,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/hilda_04.zip"
-},
-"fbe60e17888fbd1c821c3a517128c96117d713d9": {
-"size": 3055349,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/chip_03.zip"
 },
 "fc039bd08fc1c80254ae53a233be1ef5c0239b95": {
 "size": 11150668,
@@ -5739,10 +5651,6 @@
 "size": 268426,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/All-Version-Ryumoto-Patcher/4609fb987c8aed5ae2286c951cb7259cba064e4f/v34/sukuna%20script.zip"
 },
-"fe94fb52f7135cef4787f1b78b2caaa90699a906": {
-"size": 3410046,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/diyasi_03.zip"
-},
 "feb94fda772eea8d422921871aba8fe126909fef": {
 "size": 16610428,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/freya_12.zip"
@@ -5762,6 +5670,10 @@
 "ff2b38366e0a633f6e3b304f031ed4762d0f239d": {
 "size": 2849075,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/nvqishi_01.zip"
+},
+"ff432ee6bcff975d7784769f30915f481758ab29": {
+"size": 4375885,
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/beilanita_02.zip"
 },
 "ff446dfb40b113146e31c7cff7e842512c8e8a31": {
 "size": 3090973,

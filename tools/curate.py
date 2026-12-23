@@ -5,6 +5,7 @@ Scores are static evidence (archive contents and dates), not in-game tests.
 import datetime, gzip, sys
 from collections import Counter, defaultdict
 from common import *
+import fixes
 from inspect_packages import load_index
 from find_candidates import words, JUNK
 
@@ -155,8 +156,9 @@ def main(v2=False):
                     by_blob[sha].append((r, path, size))
     match, by_tier = load(DATA / "matches.json", {}), load(DATA / "matches_tier.json", {})
     by_content = load(DATA / "matches_content.json", {})
-    heroes = load(CATALOG / "heroes.json")
-    dumps = {(x["hero"], x["skin"]): x for x in load(DATA / dumps_name, [])}
+    heroes = fixes.apply(load(CATALOG / "heroes.json"))
+    built = load(DATA / dumps_name, [])
+    dumps = {(x["hero"], x["skin"]): x for x in built if not x.get("form")}
     used_dumps = []
     art = load(DATA / "artwork.json", {})
     focus = load(DATA / "art_focus.json", {})   # {art file: where the face is, 0 left .. 1 right}; new art stays centred
@@ -354,6 +356,20 @@ def main(v2=False):
         packages[x["url"]] = {"size": x["size"], "blob": x["sha"], "files": x["files"], "score": 100,
                               "built": x.get("built", ""), "health": "good",
                               "notes": ["custom skin: " + (x.get("author") or "community")]}
+
+    # Transformed forms built from the game files: packages of their own, shown on the app's Transforms tab.
+    for x in built:
+        h = by_id.get(x["hero"])
+        base = h and next((s for s in h["skins"] if s["id"] == x["skin"]), None)
+        if not x.get("form") or not base:
+            continue
+        h.setdefault("transforms", []).append({
+            "name": x["title"], "stage": x.get("stage", ""), "base": x["skin"],
+            "image": base.get("image", ""), "sc": x["url"],
+        })
+        packages[x["url"]] = {"size": x["size"], "blob": x["sha"], "files": x["files"], "score": 100,
+                              "built": x["built"], "health": "good", "notes": ["built from the game's own files"]}
+        used_dumps.append(x)
 
     lists = {}
     for l in LISTS:

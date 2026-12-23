@@ -1,12 +1,12 @@
 # Curation report
 
-Generated 2026-12-21T14:54:53+00:00 by `tools/curate.py`.
+Generated 2026-12-23T05:32:10+00:00 by `tools/curate.py`.
 
 Scores come from archive contents and dates. They are not in-game tests.
 
-- Selected packages: **1445** unique files, 8.9 GB, 36 with a second source
-- Complete 1298, partial 3, older build 144
-- Skins filled from new sources: **217**; upgraded: **70**; still without a package: 58
+- Selected packages: **1423** unique files, 8.7 GB, 36 with a second source
+- Complete 1278, partial 1, older build 144
+- Skins filled from new sources: **217**; upgraded: **64**; still without a package: 57
 - Entries removed as broken or wrong: 5
 
 ## Changed packages
@@ -21,14 +21,11 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Argus / Dark Angel | upgraded | 68 → 90 | RyuDevGFX/version2/skin-to-skin/argus/ligth-of-dawn.zip | content |
 | Atlas / Ocean Gladiator | upgraded | 58 → 84 | tin0521/tnk/atlas_backup.zip | fuller copy, 4 more parts |
 | Barats / Dino Rider | added | 0 → 87 | missnapokita/anime_aug26/barats colossal titan.zip | content |
-| Baxia / Ba-tender | upgraded | 63 → 89 | tin0521/tnk/baxia_batender.zip | content |
 | Baxia / Mystic Tortoise | upgraded | 53 → 76 | Lioxmenthol/Sc-Tank-2024/baxiaori.zip | content |
 | Baxia / S30 | upgraded | 63 → 79 | tin0521/tnk/baxia_s30.zip | name |
 | Belerick / Guard of Nature | upgraded | 53 → 76 | missnapokita/June-2024-B-C-D/belerick backup.zip | fuller copy, 1 more parts |
 | Benedetta / Shadow Ranger | upgraded | 68 → 86 | ifbal/Assasin/Backup/Benedetta.zip | content |
-| Benedetta / Street Blow | upgraded | 68 → 86 | Cyypogi/Ass2/Benedetta Starlight.zip | tier |
 | Bruno / The Protector | upgraded | 68 → 86 | missnapokita/June-2024-B-C-D/bruno backup.zip | fuller copy, 43 more parts |
-| Bruno / Urban Hype | upgraded | 78 → 94 | tin0521/mm/bruno_streethype.zip | content |
 | Carmilla / Shadow of Twilight | added | 0 → 89 | Lioxmenthol/SC-SUPPORT-2025/UPDATE CARMILA FLOWER BUTTERFLY.zip | content |
 | Chip / Phase Technician | upgraded | 76 → 89 | Lioxmenthol/SC-ASSASIN-2025/temp/AnehGamingOfficial-90g40cwc2o6g37ocrvqgiUPDATE CHIP ORI.zip-o01s8926qg9/AnehGamingOfficial.zip | content |
 | Chou / Kung-Fu Boy | upgraded | 68 → 84 | lanz132/FIGHTER/1.zip | content |
@@ -45,7 +42,6 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Gusion / Holy Blade | upgraded | 68 → 86 | ifbal/Skins/Backup/Gusion4392.zip | fuller copy, 46 more parts |
 | Hanabi / Scarlet Flower | upgraded | 68 → 86 | Lioxmenthol/Sc-Marksman-2024/hanabiRemove.zip | content |
 | Harley / Glimmering Koi | added | 0 → 90 | azizboy2007/imissyou/harley glimmering koi.zip | name |
-| Harley / Starcaster | upgraded | 53 → 94 | tin0521/mge/harley_starcaster.zip | name |
 | Hayabusa / Crimson Shadow | upgraded | 76 → 86 | ifbal/Skins/Backup/Hayabusa1239.zip | fuller copy, 42 more parts |
 | Hilda / Power of Megalith | upgraded | 62 → 76 | ifbal/Skins/Backup/Hilda2588.zip | content |
 | Irithel / Jungle Heart | upgraded | 68 → 86 | missnapokita/June2024-H-I-J/irithel backup.zip | fuller copy, 27 more parts |
@@ -65,12 +61,10 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Masha / Wild-oats Fist | upgraded | 76 → 86 | missnapokita/June2024-K-L-M/masha backup.zip | fuller copy, 40 more parts |
 | Mathilda / Swift Plume | upgraded | 58 → 86 | Lioxmenthol/Sc-Support-2024/mathildaori.zip | content |
 | Melissa / Cursed Needle | upgraded | 68 → 84 | lanz132/MARKSMAN/145.zip | content |
-| Melissa / Cursewalker | upgraded | 68 → 86 | missnapokita/June2024-K-L-M/melissa starlight.zip | tier |
 | Minotaur / Son of Minos | added | 0 → 68 | SourceBMT95/NEWTANK/BACKUP MINOTOUR.zip | name |
 | Moskov / Spear of Quiescence | upgraded | 76 → 86 | ifbal/Skins/Backup/Moskov3959.zip | fuller copy, 75 more parts |
 | Natalia / Bright Claw | upgraded | 63 → 86 | Cyypogi/Ass2/Natalia Back Up.zip | content |
 | Nolan / Cosmic Wayfinder | upgraded | 57 → 86 | ifbal/Skins/Backup/Nolan3911.zip | content |
-| Paquito / Fulgent Punch | upgraded | 68 → 94 | tin0521/ff/pacquito_fulgent.zip | content |
 | Paquito / The Heavenly Fist | upgraded | 76 → 84 | Mexi23/Oct2025/pacquito_backup.zip | fuller copy, 1 more parts |
 | Pharsa / Wings of Vengeance | upgraded | 68 → 86 | ifbal/Skins/Backup/Pharsa1502.zip | content |
 | Popol and Kupa / Iceland Companions | upgraded | 68 → 86 | Lioxmenthol/Sc-Marksman-2024/PopolkupaCompanions.zip | content |
@@ -101,7 +95,7 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Fredrinn / Rogue Appraiser | contains a different hero: franco | https://github.com/RyuDevGFX/version2/raw/main/Version_3.5/SKIN_UPDATE/franco-legends.zip |
 | Gatotkaca / Iron Steel | contains a different hero: feiden | https://github.com/RyuDevGFX/version2/raw/main/Version_3.5/SKIN_UPDATE/fredrin-sparkle.zip |
 | Kalea / Surging Wave | contains a different hero: aulus | https://github.com/XXXRAINIER09/All-Version-Ryumoto-Patcher/raw/main/v38/UpcomingSkins/Aulus%20Backup%20%5B%20NEW%20%5D.zip |
-| Phoveus / Shadow of Dread | contains a different hero: nana, nanabianshen | https://github.com/RyuDevGFX/version2/raw/main/Version_3.4/SKIN_UPDATED/nana_mistbender.zip |
+| Phoveus / Chains of Sin | contains a different hero: nana, nanabianshen | https://github.com/RyuDevGFX/version2/raw/main/Version_3.4/SKIN_UPDATED/nana_mistbender.zip |
 | respawn: Bren Esport | not found | https://github.com/XXXRAINIER09/new-update-emote/raw/main/Bren%20spawn.zip |
 
 ## Kept with warnings
@@ -519,7 +513,6 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Hehe1111111/bang-bang/nextninjagirl_07.zip | built from the game's own files |
 | Hehe1111111/bang-bang/nextninjagirl_08.zip | built from the game's own files |
 | Hehe1111111/bang-bang/nextninjagirl_09.zip | built from the game's own files |
-| RyuDevGFX/version2/hanabi-golden-month.zip | contains a different hero: baozhafashi, hulu (file name says otherwise) |
 | Hehe1111111/bang-bang/nextninjagirl_10.zip | built from the game's own files |
 | Hehe1111111/bang-bang/nextninjagirl_11.zip | built from the game's own files |
 | Hehe1111111/bang-bang/nextninjagirl_12.zip | built from the game's own files |
@@ -850,7 +843,6 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Hehe1111111/bang-bang/nana_03.zip | built from the game's own files |
 | Hehe1111111/bang-bang/nana_04.zip | built from the game's own files |
 | Hehe1111111/bang-bang/nana_05.zip | built from the game's own files |
-| RyuDevGFX/version2/nana-sundress.zip | contains a different hero: fanny (file name says otherwise) |
 | Hehe1111111/bang-bang/nana_07.zip | built from the game's own files |
 | Hehe1111111/bang-bang/nana_08.zip | built from the game's own files |
 | Hehe1111111/bang-bang/nana_09.zip | built from the game's own files |
@@ -875,7 +867,6 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Hehe1111111/bang-bang/nolanosborne_01.zip | built from the game's own files |
 | Hehe1111111/bang-bang/nolanosborne_02.zip | built from the game's own files |
 | Hehe1111111/bang-bang/nolanosborne_03.zip | built from the game's own files |
-| SourceBMT95/NEWASSASSIN/BASIC%20SKIN%20NOLAN.zip | no skill effects |
 | Hehe1111111/bang-bang/nolanosborne_04.zip | built from the game's own files |
 | Hehe1111111/bang-bang/jufa_02.zip | built from the game's own files |
 | Hehe1111111/bang-bang/jufa_03.zip | built from the game's own files |
@@ -914,7 +905,6 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Hehe1111111/bang-bang/fasha_08.zip | built from the game's own files |
 | Hehe1111111/bang-bang/fasha_09.zip | built from the game's own files |
 | Hehe1111111/bang-bang/fasha_10.zip | built from the game's own files |
-| RyuDevGFX/UpdatedSkins/Phoveus%20Horror%20Bringer.zip | no skill effects |
 | Hehe1111111/bang-bang/phoveus_03.zip | built from the game's own files |
 | Hehe1111111/bang-bang/phoveus_01.zip | built from the game's own files |
 | Hehe1111111/bang-bang/bbsheshou_01.zip | built from the game's own files |
@@ -1124,6 +1114,12 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Hehe1111111/bang-bang/zhaoyun_11.zip | built from the game's own files |
 | Hehe1111111/bang-bang/zhaoyun_13.zip | built from the game's own files |
 | Hehe1111111/bang-bang/custom_mike_soul_vessel.zip | custom skin: Community |
+| Hehe1111111/bang-bang/alucard_06_t.zip | built from the game's own files |
+| Hehe1111111/bang-bang/fanny_12_t.zip | built from the game's own files |
+| Hehe1111111/bang-bang/kagura_11_t.zip | built from the game's own files |
+| Hehe1111111/bang-bang/shikongjianhao_03_t.zip | built from the game's own files |
+| Hehe1111111/bang-bang/sniper_06_t.zip | built from the game's own files |
+| Hehe1111111/bang-bang/warrior_08_t.zip | built from the game's own files |
 | RyuDevGFX/version2/m6-glory-trail.zip | overwrites game manifest files |
 | SourceBMT95/Recal/BACKUP%20RECALL.zip | overwrites game manifest files |
 | RyuDevGFX/version2/kinshin-recall.zip | overwrites game manifest files |
