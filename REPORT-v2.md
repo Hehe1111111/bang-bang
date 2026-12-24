@@ -1,12 +1,12 @@
 # Curation report
 
-Generated 2026-12-23T05:32:10+00:00 by `tools/curate.py`.
+Generated 2026-12-24T01:10:44+00:00 by `tools/curate.py`.
 
 Scores come from archive contents and dates. They are not in-game tests.
 
-- Selected packages: **1423** unique files, 8.7 GB, 36 with a second source
-- Complete 1278, partial 1, older build 144
-- Skins filled from new sources: **217**; upgraded: **64**; still without a package: 57
+- Selected packages: **1417** unique files, 9.2 GB, 36 with a second source
+- Complete 1273, partial 1, older build 143
+- Skins filled from new sources: **214**; upgraded: **63**; still without a package: 60
 - Entries removed as broken or wrong: 5
 
 ## Changed packages
@@ -22,7 +22,6 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Atlas / Ocean Gladiator | upgraded | 58 → 84 | tin0521/tnk/atlas_backup.zip | fuller copy, 4 more parts |
 | Barats / Dino Rider | added | 0 → 87 | missnapokita/anime_aug26/barats colossal titan.zip | content |
 | Baxia / Mystic Tortoise | upgraded | 53 → 76 | Lioxmenthol/Sc-Tank-2024/baxiaori.zip | content |
-| Baxia / S30 | upgraded | 63 → 79 | tin0521/tnk/baxia_s30.zip | name |
 | Belerick / Guard of Nature | upgraded | 53 → 76 | missnapokita/June-2024-B-C-D/belerick backup.zip | fuller copy, 1 more parts |
 | Benedetta / Shadow Ranger | upgraded | 68 → 86 | ifbal/Assasin/Backup/Benedetta.zip | content |
 | Bruno / The Protector | upgraded | 68 → 86 | missnapokita/June-2024-B-C-D/bruno backup.zip | fuller copy, 43 more parts |
@@ -70,7 +69,6 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Popol and Kupa / Iceland Companions | upgraded | 68 → 86 | Lioxmenthol/Sc-Marksman-2024/PopolkupaCompanions.zip | content |
 | Rafaela / Wings of Holiness | upgraded | 68 → 94 | JhoweeMylab/New-skin2025/Rafaela Lunar Fest - Default.zip | content |
 | Ruby / Little Red Hood | upgraded | 70 → 86 | Lioxmenthol/Sc-Fighter-2024/rubyori.zip | content |
-| Saber / Steel of Hound | added | 0 → 58 | pleaset/Ap2/SaberEpic_New.zip | content |
 | Saber / Wandering Sword | upgraded | 67 → 83 | tin0521/assn/saber_backup.zip | fuller copy, 2 more parts |
 | Selena / Abyssal Witch | upgraded | 60 → 86 | ifbal/Skins/Backup/Selena887.zip | content |
 | Selena / Wraith Butterfly | upgraded | 55 → 86 | tin0521/mge/selena_wraith.zip | content |
@@ -80,8 +78,6 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Vexana / Shimmer of Hope | upgraded | 68 → 76 | missnapokita/June2024-W-X-Y/vexana backup.zip | fuller copy, 2 more parts |
 | Wanwan / Agile Tiger | upgraded | 84 → 78 | lanz132/BACKUP/20.zip | fuller copy, 32 more parts |
 | X.Borg / Firaga Armor | upgraded | 68 → 84 | tin0521/ff/xborg_backup.zip | fuller copy, 1 more parts |
-| Xavier / Holotech Artificer | added | 0 → 78 | Mexi23/New-jujustu-updated/Xavier NEW JUJUSTU SKIN.zip | content |
-| Yin / Immortal Guardian | added | 0 → 68 | Mexi23/New-jujustu-updated/Yin NEW JUJUSTU SKIN.zip | content |
 | Yin / Martial Genius | upgraded | 68 → 86 | ifbal/Assasin/Backup/Yin.zip | content |
 | Yu Zhong / Black Dragon | upgraded | 76 → 94 | Lioxmenthol/SC-ASSASIN-2025/temp/AnehGamingOfficial-fj6bgsrg7cl3kor8dy4miuUPDATE YU ZHONG NEW SQUAD SKIN.zip-y1pzoiynmz8/AnehGamingOfficial.zip | content |
 | Zhask / Death's Omen | added | 0 → 63 | lanz132/1.59/ZHASK PAINTED.zip | tier |

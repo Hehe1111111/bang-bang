@@ -1,12 +1,12 @@
 # Curation report
 
-Generated 2026-12-23T05:31:58+00:00 by `tools/curate.py`.
+Generated 2026-12-24T01:10:31+00:00 by `tools/curate.py`.
 
 Scores come from archive contents and dates. They are not in-game tests.
 
-- Selected packages: **1363** unique files, 11.6 GB, 135 with a second source
-- Complete 1154, partial 42, older build 167
-- Skins filled from new sources: **189**; upgraded: **547**; still without a package: 111
+- Selected packages: **1356** unique files, 11.5 GB, 135 with a second source
+- Complete 1148, partial 42, older build 166
+- Skins filled from new sources: **185**; upgraded: **546**; still without a package: 115
 - Entries removed as broken or wrong: 7
 
 ## Changed packages
@@ -95,7 +95,6 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Baxia / Aegis of Honor | added | 0 → 100 | azizboy2007/imissyou/Baxia Aegis of honor.zip | name |
 | Baxia / Badass Roller | upgraded | 53 → 86 | missnapokita/June-2024-B-C-D/baxia elite.zip | tier |
 | Baxia / Mystic Tortoise | upgraded | 53 → 76 | Lioxmenthol/Sc-Tank-2024/baxiaori.zip | content |
-| Baxia / S30 | upgraded | 63 → 79 | tin0521/tnk/baxia_s30.zip | name |
 | Beatrix / Blitz Attack | upgraded | 63 → 86 | missnapokita/June-2024-B-C-D/beatrix elite.zip | tier |
 | Beatrix / Light Chaser | upgraded | 68 → 86 | missnapokita/June-2024-B-C-D/beatrix m4.zip | tier |
 | Beatrix / Space Agent | upgraded | 68 → 100 | azizboy2007/imissyou/beatrix frost fire.zip | content |
@@ -577,7 +576,6 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Saber / Iron Hound | upgraded | 51 → 86 | missnapokita/June2024-R-S-T/saber starlight iron.zip | content |
 | Saber / Onimaru | upgraded | 78 → 94 | JhoweeMylab/New-skin2025/Saber Revamp.zip | content |
 | Saber / S.A.B.E.R. Regulator | upgraded | 78 → 94 | tin0521/assn/saber_regulator.zip | content |
-| Saber / Steel of Hound | added | 0 → 58 | pleaset/Ap2/SaberEpic_New.zip | content |
 | Saber / Wandering Sword | upgraded | 67 → 83 | tin0521/assn/saber_backup.zip | fuller copy, 2 more parts |
 | Selena / Abyssal Witch | upgraded | 60 → 86 | ifbal/Skins/Backup/Selena887.zip | content |
 | Selena / Double Identity | upgraded | 68 → 89 | tin0521/mge/selena_double.zip | content |
@@ -652,7 +650,6 @@ Scores come from archive contents and dates. They are not in-game tests.
 | X.Borg / Graffiti Fashion | upgraded | 68 → 84 | tin0521/ff/xborg_graffiti.zip | content |
 | X.Borg / Moto Drifter | upgraded | 68 → 84 | tin0521/ff/xborg_motodrifter.zip | content |
 | X.Borg / Tesla Maniac | upgraded | 68 → 86 | missnapokita/June2024-W-X-Y/xborg 11.11.zip | content |
-| Xavier / Holotech Artificer | added | 0 → 78 | Mexi23/New-jujustu-updated/Xavier NEW JUJUSTU SKIN.zip | content |
 | Xavier / Verdict of Light | added | 0 → 56 | tin0521/mage/xavier_basic.zip | content |
 | Yi Sun-shin / Apocalypse Agent | upgraded | 53 → 79 | tin0521/mm/yss_apocalypse.zip | content |
 | Yi Sun-shin / Azure Sentry | upgraded | 63 → 89 | tin0521/mm/yss_azure.zip | content |
@@ -662,7 +659,6 @@ Scores come from archive contents and dates. They are not in-game tests.
 | Yi Sun-shin / Surging Torrent | upgraded | 78 → 94 | tin0521/mm/yss_s31.zip | content |
 | Yin / Eren | upgraded | 86 → 100 | azizboy2007/KAIZERUSDSKTOP2026/CUSTOM YIN EREN TITAN.zip | name |
 | Yin / Eternal Guardian | upgraded | 68 → 86 | missnapokita/June2024-W-X-Y/yin starlight.zip | content |
-| Yin / Immortal Guardian | added | 0 → 68 | Mexi23/New-jujustu-updated/Yin NEW JUJUSTU SKIN.zip | content |
 | Yin / M-World Yin | upgraded | 68 → 84 | azizboy2007/ZXHub-F1/Yin Mworld.zip | content |
 | Yin / Martial Genius | upgraded | 68 → 86 | ifbal/Assasin/Backup/Yin.zip | content |
 | Yu Zhong / Black Dragon | upgraded | 76 → 94 | Lioxmenthol/SC-ASSASIN-2025/temp/AnehGamingOfficial-fj6bgsrg7cl3kor8dy4miuUPDATE YU ZHONG NEW SQUAD SKIN.zip-y1pzoiynmz8/AnehGamingOfficial.zip | content |
@@ -782,7 +778,6 @@ Scores come from archive contents and dates. They are not in-game tests.
 | RyuDevGFX/version2/lukas%20basic%20skin.zip | no skill effects |
 | Hehe1111111/bang-bang/balancemagic_01.zip | built from the game's own files |
 | tin0521/mage/louyi_basic.zip | no skill effects |
-| Hehe1111111/bang-bang/asura_09.zip | built from the game's own files |
 | tin0521/fighter/masha_basic.zip | no skill effects |
 | tin0521/support/mathilda_basic.zip | no skill effects |
 | Hehe1111111/bang-bang/madierda_04.zip | built from the game's own files |

@@ -5,6 +5,7 @@ Scores are static evidence (archive contents and dates), not in-game tests.
 import datetime, gzip, sys
 from collections import Counter, defaultdict
 from common import *
+import duplicates
 import fixes
 from inspect_packages import load_index
 from find_candidates import words, JUNK
@@ -272,6 +273,7 @@ def main(v2=False):
         info = h["heroInfo"]; names = {s["id"]: s["name"] for s in h["skins"]}
         links = {d["skinInfo"]: d for d in h.get("defaultSkins") or []}
         hid = info["id"]
+        cut = fixes.unlinked(info["name"])
         foreign = {c for i, c in main_code.items() if i != hid}
         codes = {c for c, n in votes[hid].items() if n >= 3} - foreign | {main_code[hid]}
         codes |= {re.sub(r"[^a-z0-9]", "", info["name"].lower())}
@@ -279,7 +281,7 @@ def main(v2=False):
                 if (c := locate(d.get("sc"))) and idx.get(c[3], {}).get("files")}
         for sid, name in names.items():
             label = f"{info['name']} / {name}"; d = links.get(sid)
-            if x := dumps.get((hid, sid)):
+            if (x := dumps.get((hid, sid))) and (sid, fixes.file_of(x["url"])) not in cut:
                 if d is None:
                     d = {"skinInfo": sid}
                     h.setdefault("defaultSkins", []).append(d)
@@ -297,7 +299,7 @@ def main(v2=False):
             for source, pool in (("name", match.get(key, [])), ("tier", by_tier.get(key, [])), ("content", by_content.get(key, []))):
                 for c in pool:
                     pkg = idx.get(c[3])
-                    if not pkg or (cur and c[3] == cur[3]):
+                    if not pkg or (cur and c[3] == cur[3]) or (sid, c[1].rsplit("/", 1)[-1]) in cut:
                         continue
                     f = facts(pkg) if "files" in pkg else None
                     # Must replace the default slot of this hero, like the app expects.
@@ -315,7 +317,7 @@ def main(v2=False):
             base = best if take else (cur, now) if now[0] else None
             more = base and fullest(*base, codes, foreign, hid, name, list(names.values()),
                                     [x for i, x in held.items() if i != sid and x[0] != base[0][3]])
-            if more:
+            if more and (sid, more[1][1].rsplit("/", 1)[-1]) not in cut:
                 best, how, take = more[1:], f"fuller copy, {more[0][0]} more parts", True
             if take:
                 if d is None:
@@ -397,6 +399,8 @@ def main(v2=False):
     health = Counter(p["health"] for p in packages.values())
     now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat()
     clean_images(heroes); clean_images(lists)
+    if duplicates.run(heroes, packages, idx):   # nothing is written: the published catalog stays
+        sys.exit(1)
     cat = {"schema": 1, "generated": now, "heroes": heroes, "lists": lists, "packages": packages}
     out = ROOT / "dist" / catalog_name; out.parent.mkdir(exist_ok=True)
     out.write_bytes(gzip.compress(json.dumps(cat, ensure_ascii=False, separators=(",", ":")).encode(), 9, mtime=0))

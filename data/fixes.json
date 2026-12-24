@@ -223,6 +223,27 @@
    "name": "Golden Month",
    "keep": 15,
    "reason": "same art and game slot; old name of the renamed skin"
+  },
+  {
+   "hero": "Grock",
+   "id": 8,
+   "name": "Titanic illusion",
+   "keep": 11,
+   "reason": "same skin: mirrored picture of Tremor of the Deep and the pack installs game skin 09"
+  },
+  {
+   "hero": "Baxia",
+   "id": 6,
+   "name": "S30",
+   "keep": 5,
+   "reason": "same skin: its picture is a crop of Black Tortoise, the season 30 skin"
+  },
+  {
+   "hero": "Granger",
+   "id": 14,
+   "name": "Soul Vessel",
+   "keep": "custom Soul Vessel",
+   "reason": "same fan-made skin as the entry on the Custom tab; no picture"
   }
  ],
  "rename": [
@@ -279,6 +300,84 @@
    "hero": "Dori",
    "id": 2,
    "url": "https://static.wikia.nocookie.net/mobile-legends/images/7/7d/Dori_%28Seabreeze_Whimsy%29.jpg/revision/latest/scale-to-width-down/1000"
+  },
+  {
+   "hero": "Pharsa",
+   "id": 2,
+   "url": "https://static.wikia.nocookie.net/mobile-legends/images/e/eb/Pharsa_%28Seasworn_Oracle%29.jpg/revision/latest/scale-to-width-down/1000"
+  },
+  {
+   "hero": "X.Borg",
+   "id": 8,
+   "url": "https://static.wikia.nocookie.net/mobile-legends/images/3/33/X.Borg_%28Invoker%27s_Flame%29.jpg/revision/latest/scale-to-width-down/1000"
+  },
+  {
+   "hero": "Lapu-Lapu",
+   "id": 7,
+   "url": "https://static.wikia.nocookie.net/mobile-legends/images/9/91/Lapu-Lapu_Son_of_the_Wild.png/revision/latest/scale-to-width-down/1000"
+  },
+  {
+   "hero": "Miya",
+   "id": 4,
+   "url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a2/Miya_%28Captain_Thorns%29.jpg/revision/latest/scale-to-width-down/1000"
+  },
+  {
+   "hero": "Karrie",
+   "id": 2,
+   "url": "https://static.wikia.nocookie.net/mobile-legends/images/9/97/Karrie_Rising_Star.jpg/revision/latest/scale-to-width-down/1000"
+  },
+  {
+   "hero": "Tigreal",
+   "id": 2,
+   "url": "https://static.wikia.nocookie.net/mobile-legends/images/3/38/Tigreal_%28Dark_Guardian%29.jpg/revision/latest/scale-to-width-down/1000"
+  },
+  {
+   "hero": "Natan",
+   "id": 2,
+   "url": "https://static.wikia.nocookie.net/mobile-legends/images/3/3e/Natan_%28Time_Wielder%29.jpg/revision/latest/scale-to-width-down/1000"
+  },
+  {
+   "hero": "Silvanna",
+   "id": 6,
+   "url": "https://static.wikia.nocookie.net/mobile-legends/images/9/90/Silvanna_Future_Cop.jpg/revision/latest/scale-to-width-down/1000"
+  }
+ ],
+ "unlink": [
+  {
+   "hero": "Xavier",
+   "id": 7,
+   "file": "Xavier NEW JUJUSTU SKIN.zip",
+   "reason": "installs Satoru Gojo (game skin 02, already entry 3), not Holotech Artificer"
+  },
+  {
+   "hero": "Yin",
+   "id": 8,
+   "file": "Yin NEW JUJUSTU SKIN.zip",
+   "reason": "2023 pack of the Yuji Itadori collab, not Immortal Guardian"
+  },
+  {
+   "hero": "Saber",
+   "id": 10,
+   "file": "SaberEpic_New.zip",
+   "reason": "2021 pack that installs Force Warrior (game skin 02); Steel of Hound is a recolour of Iron Hound"
+  },
+  {
+   "hero": "Martis",
+   "id": 10,
+   "file": "asura_09.zip",
+   "reason": "v1 only: asura_09 is Wild Renegade, not Warlord King (asura_08)"
+  },
+  {
+   "hero": "Saber",
+   "id": 10,
+   "file": "SaberEp_New.zip",
+   "reason": "2021 pack, older than Steel of Hound, found by shared content only"
+  },
+  {
+   "hero": "Saber",
+   "id": 10,
+   "file": "SaberLegend_New.zip",
+   "reason": "2021 pack, older than Steel of Hound, found by shared content only"
   }
  ],
  "hero": {

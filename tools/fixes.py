@@ -1,18 +1,29 @@
 """Hand corrections that every catalog build must keep, from data/fixes.json.
 
 Usage: fixes.py [built catalog.json.gz ...]
-Applies them to data/catalog/heroes.json and to the given built catalogs (in place, no network).
+Applies them to data/catalog/heroes.json and to the given built catalogs (in place), then runs duplicates.py on them.
 curate.py applies them on every build; skins.py does not add a removed or renamed skin back.
 
 remove: {hero, id, name, keep, reason}   rename: {hero, id, was, name}
 image:  {hero, id, url}                  hero:   {name: {info: {...heroInfo}, skill: {...}}}
+unlink: {hero, id, file, reason}         a package that installs another skin: never link this file to this skin again
 """
-import datetime, gzip, sys
+import datetime, gzip, sys, urllib.parse
 from common import *
 
 
 def fixes():
     return load(DATA / "fixes.json", {})
+
+
+def file_of(url):
+    return urllib.parse.unquote((url or "").rsplit("/", 1)[-1])
+
+
+def unlinked(hero, fix=None):
+    """(skin id, package file name) pairs that must not be linked."""
+    fix = fixes() if fix is None else fix
+    return {(x["id"], x["file"]) for x in fix.get("unlink", []) if x["hero"] == hero}
 
 
 def apply(heroes, fix=None):
@@ -24,7 +35,9 @@ def apply(heroes, fix=None):
         gone = {(x["id"], x["name"]) for x in mine("remove")}
         ids = {s["id"] for s in h["skins"] if (s["id"], s["name"]) in gone}
         h["skins"] = [s for s in h["skins"] if s["id"] not in ids]
-        h["defaultSkins"] = [d for d in h.get("defaultSkins") or [] if d["skinInfo"] not in ids]
+        cut = unlinked(name, fix)
+        h["defaultSkins"] = [d for d in h.get("defaultSkins") or []
+                             if d["skinInfo"] not in ids and (d["skinInfo"], file_of(d.get("sc"))) not in cut]
         h["skinToSkin"] = [g for g in h.get("skinToSkin") or [] if not any(s["skinInfo"] in ids for s in g)]
         skins = {s["id"]: s for s in h["skins"]}
         for x in mine("rename"):
@@ -90,6 +103,9 @@ def main():
         print("heroes.json updated")
     for name in sys.argv[1:]:
         print(name, "updated" if patch_catalog(Path(name), fix) else "unchanged")
+    if sys.argv[1:]:
+        import duplicates
+        duplicates.main()
 
 
 if __name__ == "__main__":

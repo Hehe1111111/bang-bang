@@ -2978,12 +2978,6 @@
         "id": 5
       },
       {
-        "name": "S30",
-        "image": "https://raw.githubusercontent.com/RyuDevGFX/version2/main/Version_3.13/UPDATED_LANDSCAPE_IMAGE/baxia-s30.legends.jpg",
-        "type": "Updated Skin",
-        "id": 6
-      },
-      {
         "name": "Dauntless Shield",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/98/Baxia_Dauntless_Shield.png/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
@@ -3010,10 +3004,6 @@
       {
         "skinInfo": 3,
         "sc": "https://github.com/BANGMAMET1995/SC_TANK2021/raw/main/BAXIA%20ELITE.zip"
-      },
-      {
-        "skinInfo": 6,
-        "sc": "https://github.com/RyuDevGFX/V53/raw/main/v78/BaxiaS30.zip"
       },
       {
         "skinInfo": 7,
@@ -8613,12 +8603,6 @@
         "id": 13
       },
       {
-        "name": "Soul Vessel",
-        "image": "https://via.placeholder.com/475x270.png?text=New+Skin",
-        "type": "Updated Skin",
-        "id": 14
-      },
-      {
         "name": "Stormfire Ascendant",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b8/Granger_Stormfire_Ascendant.png/revision/latest/scale-to-width-down/1000",
         "type": "Painted Skin",
@@ -8751,10 +8735,6 @@
       {
         "skinInfo": 13,
         "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_4.0/UPCOMING%20SKINS/granger-thunder-ascendants.zip"
-      },
-      {
-        "skinInfo": 14,
-        "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.12/SKIN_UPCOMING/granger-soul-vessels.zip"
       }
     ]
   },
@@ -8868,12 +8848,6 @@
         "id": 7
       },
       {
-        "name": "Titanic illusion",
-        "image": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/IMG/grock-titanic-illusion.jpg",
-        "type": "Updated Skin",
-        "id": 8
-      },
-      {
         "name": "Wasteland Psycho",
         "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/cb/Grock_%28Wasteland_Psycho%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "New Skin",
@@ -8892,38 +8866,7 @@
         "id": 12
       }
     ],
-    "skinToSkin": [
-      [
-        {
-          "skinInfo": 7,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/fredrinn/renegade-backup.zip"
-        },
-        {
-          "skinInfo": 8,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/grock/ancient-to-titan.zip"
-        }
-      ],
-      [
-        {
-          "skinInfo": 3,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/fredrinn/renegade-backup.zip"
-        },
-        {
-          "skinInfo": 8,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/grock/castle-guard-to-titan.zip"
-        }
-      ],
-      [
-        {
-          "skinInfo": 2,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/fredrinn/renegade-backup.zip"
-        },
-        {
-          "skinInfo": 8,
-          "sc": "https://github.com/RyuDevGFX/version2/raw/main/skin-to-skin/grock/grave-to-titan.zip"
-        }
-      ]
-    ],
+    "skinToSkin": [],
     "defaultSkins": [
       {
         "skinInfo": 1,
@@ -8952,10 +8895,6 @@
       {
         "skinInfo": 7,
         "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/SKINS_UPDATED/grock-ancient-golem.zip"
-      },
-      {
-        "skinInfo": 8,
-        "sc": "https://github.com/RyuDevGFX/version2/raw/main/Version_3.13/SKINS_UPDATED/grock-titanic-illusion.zip"
       }
     ]
   },
@@ -12969,7 +12908,7 @@
       },
       {
         "name": "Rising Star",
-        "image": "https://liquipedia.net/commons/images/thumb/0/05/Karrie_Rising_Star_Skin.jpg/475px-Karrie_Rising_Star_Skin.jpg",
+        "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/97/Karrie_Rising_Star.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Basic Skin",
         "id": 2
       },
@@ -14050,7 +13989,7 @@
       },
       {
         "name": "Son of the Wild",
-        "image": "https://l",
+        "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/91/Lapu-Lapu_Son_of_the_Wild.png/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 7
       }
@@ -17109,7 +17048,7 @@
       },
       {
         "name": "Captain Thorns",
-        "image": "https://liquipedia.net/commons/images/8/83/Miya_Captain_Thorns_Skin.jpg",
+        "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a2/Miya_%28Captain_Thorns%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Starlight Skin",
         "id": 4
       },
@@ -17962,7 +17901,7 @@
       },
       {
         "name": "Time Wielder",
-        "image": "https://liquipedia.net/commons/images/thumb/8/81/Natan_Time_Wielder_Skin.jpg/475px-Natan_Time_Wielder_Skin.jpg",
+        "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/3e/Natan_%28Time_Wielder%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Basic Skin",
         "id": 2
       },
@@ -19003,7 +18942,7 @@
       },
       {
         "name": "Seasworn Oracle",
-        "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/cb/Pharsa_%28Seasworn_Seeker%29.jpg/revision/latest/scale-to-width-down/1000",
+        "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/eb/Pharsa_%28Seasworn_Oracle%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "All Star Skin",
         "id": 2
       },
@@ -20558,7 +20497,7 @@
       },
       {
         "name": "Future Cop",
-        "image": "https://liquipedia.net/commons/images/thumb/6/6d/Silvanna_Future_Cop_Skin.jpg/475px-Silvanna_Future_Cop_Skin.jpg",
+        "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/90/Silvanna_Future_Cop.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Elite Skin",
         "id": 6
       },
@@ -21520,7 +21459,7 @@
       },
       {
         "name": "Dark Guardian",
-        "image": "https://liquipedia.net/commons/images/thumb/f/f9/Tigreal_Dark_Guardian_Skin.jpg/475px-Tigreal_Dark_Guardian_Skin.jpg",
+        "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/38/Tigreal_%28Dark_Guardian%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Elite Skin",
         "id": 2
       },
@@ -22984,7 +22923,7 @@
       },
       {
         "name": "Invoker's Flame",
-        "image": "https://liquipedia.net/commons/images/thumb/a/ad/X.Borg_Bumblebee_Skin.jpg/475px-X.Borg_Bumblebee_Skin.jpg",
+        "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/33/X.Borg_%28Invoker%27s_Flame%29.jpg/revision/latest/scale-to-width-down/1000",
         "type": "Updated Skin",
         "id": 8
       }

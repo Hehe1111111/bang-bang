@@ -1,8 +1,8 @@
-import gzip, io, json, os, sys, unittest, zipfile
+import base64, gzip, io, json, os, sys, unittest, zipfile
 from pathlib import Path
 from unittest import mock
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
-import common, curate, fixes, inspect_packages as ip, discover, guard, verify_urls, artwork, find_candidates, match_content as mc
+import common, curate, duplicates, fixes, inspect_packages as ip, discover, guard, verify_urls, artwork, find_candidates, match_content as mc
 
 def pkg(files, built="2026-05", **k):
     return {"files": [[f, 10, "0"] for f in files], "built": built, "size": 1, **k}
@@ -201,6 +201,72 @@ class Fixes(unittest.TestCase):
         fixes.apply([hero], fix)
         self.assertEqual([2, []], [hero["skins"][0]["id"], hero["defaultSkins"]])
         self.assertEqual(["Old"], fixes.dropped_names("A", fix))
+
+    def test_an_unlinked_package_leaves_only_its_own_skin(self):
+        hero = {"heroInfo": {"name": "A"}, "skins": [{"id": 1, "name": "One"}, {"id": 2, "name": "Two"}],
+                "defaultSkins": [{"skinInfo": 1, "sc": "https://x/a%20b.zip"}, {"skinInfo": 2, "sc": "https://x/a%20b.zip"}]}
+        fix = {"unlink": [{"hero": "A", "id": 2, "file": "a b.zip"}]}
+        fixes.apply([hero], fix)
+        self.assertEqual([d["skinInfo"] for d in hero["defaultSkins"]], [1])
+
+
+def picture(fill):
+    return base64.b64encode(bytes(fill(i // 3 % 8, i // 3 // 8) for i in range(192))).decode()
+
+
+class Duplicates(unittest.TestCase):
+    def hero(self, *skins, **extra):
+        return {"heroInfo": {"name": "Ling"}, "skins": [dict(id=i + 1, type="", **s) for i, s in enumerate(skins)], **extra}
+
+    def found(self, hero, hashes=None, packages=None, allow=None, index=None):
+        return duplicates.check([hero], packages or {}, hashes or {}, allow or {}, index)
+
+    def test_names(self):
+        two = lambda a, b: self.found(self.hero({"name": a}, {"name": b}))
+        self.assertTrue(two("Night Shade", "Nightshade Ling"))
+        self.assertTrue(two("Blade of Rakshasa", "Blade of Rakshasha"))
+        self.assertFalse(two("Ryu (Outfit 1)", "Ryu (Outfit 2)"))
+        self.assertFalse(two("Smouldering Fortress", "Sundering Fortress"))
+
+    def test_pictures(self):
+        left = picture(lambda x, y: x * 30)
+        hashes = {"a": left, "b": picture(lambda x, y: x * 30 + 6), "mirrored": picture(lambda x, y: (7 - x) * 30),
+                  "other": picture(lambda x, y: 255 - y * 30), "copy": left}
+        two = lambda x, y, allow=None: self.found(
+            self.hero({"name": "First", "image": x}, {"name": "Second", "image": y}), hashes, allow=allow)
+        recolour = {"pairs": [{"hero": "Ling", "a": "Second", "b": "First"}]}
+        for near in ("b", "mirrored"):
+            self.assertEqual(len(two("a", near)), 1, near)
+        self.assertFalse(two("a", "other"))
+        self.assertFalse(two("a", "b", recolour))
+        self.assertTrue(two("a", "copy", recolour))     # an identical picture is never a recolour
+        self.assertTrue(two("same.jpg", "same.jpg", recolour))
+
+    def test_ids_packages_and_game_skins(self):
+        hero = self.hero({"name": "Default"}, {"name": "Red"}, {"name": "Blue"}, {"name": "Green"})
+        ours = "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/feiyan_03.zip"
+        hero["defaultSkins"] = [{"skinInfo": 2, "sc": ours}, {"skinInfo": 3, "sc": "https://x/pack.zip"},
+                                {"skinInfo": 4, "sc": "https://x/same.zip"}]
+        index = {"p": {"files": [["Art/android/zzp1_f/zzp1_feiyan_hit_skin03_add.unity3d"], ["Art/android/h/hero_feiyan_skin.unity3d"]]}}
+        packages = {ours: {"blob": "o"}, "https://x/pack.zip": {"blob": "p"}, "https://x/same.zip": {"blob": "p"}}
+        out = self.found(hero, packages=packages, index=index)
+        self.assertEqual(sum("install the same game skin (03)" in line for line in out), 2)
+        self.assertEqual(sum("use the same package" in line for line in out), 1)
+        hero["skins"][3]["id"] = 3
+        self.assertIn("Ling: skin id 3 is used 2 times", self.found(hero))
+
+    def test_a_final_form_shows_its_base_picture(self):
+        hero = self.hero({"name": "Inferno", "image": "a.jpg"},
+                         transforms=[{"name": "Inferno (Final form)", "base": 1, "image": "a.jpg", "sc": "t"}])
+        self.assertFalse(self.found(hero))
+        hero["transforms"].append(dict(hero["transforms"][0], sc="u"))
+        self.assertTrue(self.found(hero))
+
+    def test_published_catalogs_have_no_duplicates(self):
+        hashes = common.load(duplicates.HASHES, {})
+        for name in ("catalog.json.gz", "catalog-v2.json.gz"):
+            cat = json.loads(gzip.decompress((common.ROOT / "dist" / name).read_bytes()))
+            self.assertEqual(duplicates.check(cat["heroes"], cat["packages"], hashes), [], name)
 
 
 if __name__ == "__main__":

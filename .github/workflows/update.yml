@@ -18,6 +18,9 @@ jobs:
       - uses: actions/checkout@v5
       - name: Fetch the package index
         run: gh release download index -p packages.json.gz -D data --clobber || echo "no index release yet, using the committed copy"
+      # duplicates.py compares pictures; curate.py stops before writing dist/ when a hero has a skin twice.
+      - name: Install Pillow
+        run: python3 -m pip install -q pillow || python3 -m pip install -q --break-system-packages pillow
       - name: Remember the published catalog
         run: cp dist/catalog.json.gz "$RUNNER_TEMP/old.json.gz"
       # Dead sources or a flaky API are reported in the summary and data/monitor.md; they never fail the run.
@@ -84,8 +87,9 @@ jobs:
         if: always() && steps.final.outputs.ok != 'true'
         run: |
           gh label create monitor --force >/dev/null
-          { echo "The weekly update did not publish dist/ (the catalog lost more than 5% of its packages, or tests failed)."
+          { echo "The weekly update did not publish dist/ (a hero has a skin twice, more than 5% of packages were lost, or tests failed)."
             echo; echo "Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"; echo
+            if [ -f data/duplicates.txt ]; then echo "Duplicate skins:"; head -c 5000 data/duplicates.txt; echo; fi
             head -c 20000 data/monitor.md; } > body.md
           n=$(gh issue list --label monitor --state open --json number --jq '.[0].number')
           if [ -n "$n" ]; then gh issue comment "$n" -F body.md; else gh issue create -t "Catalog update not published" -l monitor -F body.md; fi
