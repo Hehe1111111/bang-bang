@@ -3291,10 +3291,6 @@
 "size": 15540005,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/snow_09.zip"
 },
-"98070623fe3a4375aad081e41c35a3a438e7e54a": {
-"size": 11658071,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/rider_06.zip"
-},
 "9813816378db64b760a133e017952ebb643a8660": {
 "size": 8398423,
 "url": "https://raw.githubusercontent.com/ifbal/Skins/a564c449fdb82118d5e88cbf72645f1a577371ce/Backup/Hayabusa1239.zip"
@@ -5666,5 +5662,9 @@
 "67fc618e61f04407c4bcc112032d974158da26eb": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/chargingshooter_07.zip",
 "size": 14380726
+},
+"9827eb708a6cba3403557b49e4859183e899a7a1": {
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/rider_06.zip",
+"size": 11659469
 }
 }
