@@ -9944,160 +9944,160 @@
   "skin": 8,
   "name": "Zilong / Loyal Spear",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/zhaoyun_07.zip",
-  "size": 1566882,
-  "sha": "ad1b73fde0d78fcdff87e15adeb01bf3fbacf950",
-  "files": 6,
-  "built": "2026-12-20"
+  "size": 1664869,
+  "sha": "dae63ddd0f08b34ee5f8522a6b27419b3253057a",
+  "files": 7,
+  "built": "2026-12-24"
  },
  {
   "hero": 132,
   "skin": 9,
   "name": "Zilong / Summer Waves",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/zhaoyun_08.zip",
-  "size": 4160844,
-  "sha": "6ca3d7f0295cdc5471076f51cf41008811a1a0f7",
-  "files": 24,
-  "built": "2026-12-23"
+  "size": 5017845,
+  "sha": "69fc4fead89e5373ca97a93e4be93fc7e0af5318",
+  "files": 26,
+  "built": "2026-12-24"
  },
  {
   "hero": 132,
   "skin": 10,
   "name": "Zilong / Empyrean Paladin",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/zhaoyun_09.zip",
-  "size": 15591227,
-  "sha": "b4ab00858d2285932c58ad71913075508f2dbbd3",
-  "files": 42,
-  "built": "2026-12-21"
+  "size": 16996846,
+  "sha": "d5d580be0a4099efeb0c9b0f3ba24a7c6f4162e3",
+  "files": 45,
+  "built": "2026-12-24"
  },
  {
   "hero": 132,
   "skin": 11,
   "name": "Zilong / Storm Rider",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/zhaoyun_10.zip",
-  "size": 5626150,
-  "sha": "4de297012e98e845cb3fd30ad449c8ae342783e2",
-  "files": 26,
-  "built": "2026-12-21"
+  "size": 5921646,
+  "sha": "49e6fb98389e4a5d6d68433bf7a981b461bca098",
+  "files": 27,
+  "built": "2026-12-24"
  },
  {
   "hero": 132,
   "skin": 12,
   "name": "Zilong / Dragon of Prosperity",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/zhaoyun_11.zip",
-  "size": 6161995,
-  "sha": "c7573b50321078271cc94e7af749217698348299",
-  "files": 27,
-  "built": "2026-12-21"
+  "size": 7704492,
+  "sha": "c5406c031c2306634a7b64ad8f9b7c75c5f92872",
+  "files": 30,
+  "built": "2026-12-24"
  },
  {
   "hero": 132,
   "skin": 13,
   "name": "Zilong / Ascendant of Flame",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/zhaoyun_12.zip",
-  "size": 8752372,
-  "sha": "1ca62223706bc0a1c4b2036009b52003a8f2187f",
-  "files": 27,
-  "built": "2026-12-21"
+  "size": 10658479,
+  "sha": "46144718e47e60a49830d8d5ae578dd411a5ae01",
+  "files": 30,
+  "built": "2026-12-24"
  },
  {
   "hero": 132,
   "skin": 14,
   "name": "Zilong / Aang",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/zhaoyun_13.zip",
-  "size": 10010001,
-  "sha": "b61380b816fc729452cbe771e5ab40d1b50afe86",
-  "files": 54,
-  "built": "2026-12-21"
+  "size": 12322486,
+  "sha": "993e463bfc349c742543166ea573bdad395174e7",
+  "files": 57,
+  "built": "2026-12-24"
  },
  {
   "hero": 130,
   "skin": 2,
   "name": "Zhask / Crystallized Predator",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/zhask_01.zip",
-  "size": 2507205,
-  "sha": "1b406a6af3908d39f08526ff06fdf96205ca5b85",
+  "size": 2551967,
+  "sha": "2a4d744909cc1e7b59eb7e58abe05b823a1de481",
   "files": 13,
-  "built": "2026-12-20"
+  "built": "2026-12-24"
  },
  {
   "hero": 130,
   "skin": 3,
   "name": "Zhask / Bone Flamen",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/zhask_02.zip",
-  "size": 11466571,
-  "sha": "a2aed76b8108685665657b546aaab78ecdd44d1b",
-  "files": 53,
-  "built": "2026-12-21"
+  "size": 11062428,
+  "sha": "44f68cf036a2dacd0f5ff86be8f30a51b475228b",
+  "files": 57,
+  "built": "2026-12-24"
  },
  {
   "hero": 130,
   "skin": 4,
   "name": "Zhask / Cancer",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/zhask_03.zip",
-  "size": 11420165,
-  "sha": "9f734e368cd3d0f1a848684449753c82c1eb091f",
-  "files": 50,
-  "built": "2026-12-21"
+  "size": 11104779,
+  "sha": "f8eab8d5fd2ef33332dfeeaa911c50feed05f7b5",
+  "files": 53,
+  "built": "2026-12-24"
  },
  {
   "hero": 130,
   "skin": 5,
   "name": "Zhask / Extraterrestrial",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/zhask_04.zip",
-  "size": 4991566,
-  "sha": "7ae67c48a1e3e821f1932ffc68a2b25acafff749",
+  "size": 5097905,
+  "sha": "dce2b90d4ebaa04439c9d23c900a5a31f1536e91",
   "files": 45,
-  "built": "2026-12-20"
+  "built": "2026-12-24"
  },
  {
   "hero": 130,
   "skin": 6,
   "name": "Zhask / Death's Shadow",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/zhask_05.zip",
-  "size": 3205397,
-  "sha": "e5ed61b849ab53bb9f1a0037586fb1e5b4610b27",
-  "files": 44,
-  "built": "2026-12-20"
+  "size": 3841828,
+  "sha": "96fc60ef5d185a813a77b92ce0a236551637f0fe",
+  "files": 45,
+  "built": "2026-12-24"
  },
  {
   "hero": 130,
   "skin": 7,
   "name": "Zhask / Icespawn Scourge",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/zhask_07.zip",
-  "size": 3239644,
-  "sha": "54e7f1a5c774b1995a10c41ea3c4afd99a1e264c",
+  "size": 3298579,
+  "sha": "239bc4e7614c159a4895a78b791e301219557863",
   "files": 46,
-  "built": "2026-12-20"
+  "built": "2026-12-24"
  },
  {
   "hero": 131,
   "skin": 2,
   "name": "Zhuxin / Ethereal Serenity",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/zhuxin_01.zip",
-  "size": 2973881,
-  "sha": "e8510eafbd827366bdfe7ed8cea677f203af9481",
+  "size": 2989565,
+  "sha": "7e52e50725b17a1f5b8989a7161f9e471c8f3a10",
   "files": 6,
-  "built": "2026-12-20"
+  "built": "2026-12-24"
  },
  {
   "hero": 131,
   "skin": 3,
   "name": "Zhuxin / Emberwisp Mystic",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/zhuxin_02.zip",
-  "size": 4421361,
-  "sha": "b1617582facbc675985e1f33e41a6c58142eba9b",
-  "files": 36,
-  "built": "2026-12-21"
+  "size": 5512815,
+  "sha": "fad34388a2d45450d8e883db4d85cc849156e071",
+  "files": 38,
+  "built": "2026-12-24"
  },
  {
   "hero": 131,
   "skin": 4,
   "name": "Zhuxin / P.ACE Zhuxin",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/zhuxin_04.zip",
-  "size": 14281986,
-  "sha": "37fc908686b38961073200054b38db591ef6d916",
-  "files": 45,
-  "built": "2026-12-21"
+  "size": 15233937,
+  "sha": "af1d438ce4dcae728c00e05d103c478520087c59",
+  "files": 46,
+  "built": "2026-12-24"
  },
  {
   "hero": 6,
