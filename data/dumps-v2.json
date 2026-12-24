@@ -1994,990 +1994,990 @@
   "skin": 7,
   "name": "Cici / P.ACE Cici",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/cici_03.zip",
-  "size": 13177349,
-  "sha": "33a957ccecc96c22cc4dc36aade7839442885863",
-  "files": 45,
-  "built": "2026-12-24"
+  "size": 13198639,
+  "sha": "c7c8320c20d0e51e96e93893e09a78e28669888e",
+  "files": 44,
+  "built": "2026-12-25"
  },
  {
   "hero": 111,
   "skin": 2,
   "name": "Sora / Azure Cloud",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/cirrus_01.zip",
-  "size": 5495013,
-  "sha": "ebfe8cac2614139f000ba8ea405fdf7dbc4f7896",
-  "files": 8,
-  "built": "2026-12-24"
+  "size": 5482904,
+  "sha": "58fd0f6242cb4a2a2a05589ccf249a8cbd3d8773",
+  "files": 7,
+  "built": "2026-12-25"
  },
  {
   "hero": 29,
   "skin": 2,
   "name": "Claude / Golden Bullet",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/claude_01.zip",
-  "size": 2271342,
-  "sha": "4be9f2b28ccbb0695476b26b07bb7c9dca415c46",
-  "files": 6,
-  "built": "2026-12-24"
+  "size": 2248894,
+  "sha": "bfa404d8a185bd5fee4204e32366bee2346e55d0",
+  "files": 5,
+  "built": "2026-12-25"
  },
  {
   "hero": 29,
   "skin": 3,
   "name": "Claude / Plunderous Pirate",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/claude_02.zip",
-  "size": 4081781,
-  "sha": "1363ef71410f40851ee2e2d3de38113c64c54fd9",
-  "files": 23,
-  "built": "2026-12-24"
+  "size": 4126814,
+  "sha": "d51daa90a9c3cf5a2aa50b3ce212b6f0e4de5d25",
+  "files": 25,
+  "built": "2026-12-25"
  },
  {
   "hero": 29,
   "skin": 4,
   "name": "Claude / Mecha Dragon",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/claude_03.zip",
-  "size": 12834822,
-  "sha": "c1a4e4f1fb91084095bd7065c18bc6abb6fe523b",
-  "files": 38,
-  "built": "2026-12-24"
+  "size": 12837827,
+  "sha": "afb82ba8ce93e1371bf6282c5f98dcfe48935d36",
+  "files": 37,
+  "built": "2026-12-25"
  },
  {
   "hero": 29,
   "skin": 13,
   "name": "Claude / Summer Chill",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/claude_04.zip",
-  "size": 7353703,
-  "sha": "5d783d33317f50d727bb24190001f11d31273d4d",
-  "files": 31,
-  "built": "2026-12-24"
+  "size": 7398036,
+  "sha": "f8ca6a6e8a30854554510fd886b447fcdc89e2d2",
+  "files": 33,
+  "built": "2026-12-25"
  },
  {
   "hero": 29,
   "skin": 6,
   "name": "Claude / Christmas Carnival",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/claude_05.zip",
-  "size": 3734179,
-  "sha": "c171812ffec70d7d7f4d7649f36bfcd85b5c2c4e",
-  "files": 26,
-  "built": "2026-12-24"
+  "size": 3778875,
+  "sha": "8e2a15322addd1559ee570c3420f27265f399a7c",
+  "files": 28,
+  "built": "2026-12-25"
  },
  {
   "hero": 29,
   "skin": 7,
   "name": "Claude / Earth's Mightiest",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/claude_06.zip",
-  "size": 3956535,
-  "sha": "2cecd58d1d5ae869fef4d2a208a500bdb7c1757d",
-  "files": 25,
-  "built": "2026-12-24"
+  "size": 4001061,
+  "sha": "b93e32311acea341bd6e2d925399b9ba8483594f",
+  "files": 27,
+  "built": "2026-12-25"
  },
  {
   "hero": 29,
   "skin": 8,
   "name": "Claude / Blazing Trace",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/claude_07.zip",
-  "size": 9929662,
-  "sha": "778cc368c4b9a95bdfc68be3f5eb15911a83f4d6",
-  "files": 36,
-  "built": "2026-12-24"
+  "size": 9906948,
+  "sha": "6f88892df0d7301c6768e17910dee8e97a4ae75b",
+  "files": 35,
+  "built": "2026-12-25"
  },
  {
   "hero": 29,
   "skin": 9,
   "name": "Claude / Bad Bro",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/claude_08.zip",
-  "size": 11012605,
-  "sha": "dc2cf0766b9a3f0a31bf1ecb0a06616967a404ec",
+  "size": 11008197,
+  "sha": "b4d81c1278df5f251e0116a0d8f0fa027d2d1c90",
   "files": 40,
-  "built": "2026-12-24"
+  "built": "2026-12-25"
  },
  {
   "hero": 29,
   "skin": 10,
   "name": "Claude / Heart Aflame",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/claude_09.zip",
-  "size": 12750853,
-  "sha": "bf0e8ace17896b8931b3ac924b5369e88992d01d",
-  "files": 32,
-  "built": "2026-12-24"
+  "size": 14768633,
+  "sha": "309345338bd5670a11870f2306c89cdcf2e51257",
+  "files": 37,
+  "built": "2026-12-25"
  },
  {
   "hero": 29,
   "skin": 11,
   "name": "Claude / Challenger's Spark",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/claude_10.zip",
-  "size": 12423826,
-  "sha": "6db4e9f71c3168de05916da83ded0993ff7d42bd",
-  "files": 37,
-  "built": "2026-12-24"
+  "size": 12410193,
+  "sha": "3061f8ba18380605206e6a9246f7f8faf8ee05d3",
+  "files": 36,
+  "built": "2026-12-25"
  },
  {
   "hero": 29,
   "skin": 12,
   "name": "Claude / Cosmic Blaze",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/claude_11.zip",
-  "size": 17932254,
-  "sha": "2752c2396a73e28675ac16a8d533c7c09f84dc88",
+  "size": 17909432,
+  "sha": "6b3c20010e41fc2bb885e5a1d5a085be30990e99",
   "files": 58,
-  "built": "2026-12-24"
+  "built": "2026-12-25"
  },
  {
   "hero": 24,
   "skin": 2,
   "name": "Cecilion / Wisteria Count",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/couplemage_01.zip",
-  "size": 1264037,
-  "sha": "9aa01e463967631189a78ae6750d170eac3b6048",
-  "files": 6,
-  "built": "2026-12-24"
+  "size": 1242244,
+  "sha": "278a0b7c215be2e9c07096adf7cb451d8adc9acd",
+  "files": 5,
+  "built": "2026-12-25"
  },
  {
   "hero": 24,
   "skin": 3,
   "name": "Cecilion / The Illusionist",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/couplemage_02.zip",
-  "size": 3027457,
-  "sha": "0c7231e2c3c5eb01dfc549a75852c019865e758e",
-  "files": 32,
-  "built": "2026-12-24"
+  "size": 3098472,
+  "sha": "e792b1ab64ff2c8783085bd801157ec74fe1e317",
+  "files": 34,
+  "built": "2026-12-25"
  },
  {
   "hero": 24,
   "skin": 4,
   "name": "Cecilion / Phantom Count",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/couplemage_03.zip",
-  "size": 3893651,
-  "sha": "9301e98dc4a239fa6cb239329107e4535b9ca756",
-  "files": 32,
-  "built": "2026-12-24"
+  "size": 3964329,
+  "sha": "65ecd6cf49a66a618b8fac42ee9f8747f54f8a8a",
+  "files": 34,
+  "built": "2026-12-25"
  },
  {
   "hero": 24,
   "skin": 5,
   "name": "Cecilion / Stargazer",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/couplemage_04.zip",
-  "size": 6272861,
-  "sha": "e1df677c62568869b34cd5159f92db622a9fa185",
-  "files": 32,
-  "built": "2026-12-24"
+  "size": 6344244,
+  "sha": "5fb1b6c11625009cfcfd0b0e03e99596a979cfcd",
+  "files": 34,
+  "built": "2026-12-25"
  },
  {
   "hero": 24,
   "skin": 7,
   "name": "Cecilion / Crimson Wings",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/couplemage_05.zip",
-  "size": 13025544,
-  "sha": "f3849a6e36366a13326ec411ff9aa774c0169845",
-  "files": 39,
-  "built": "2026-12-24"
+  "size": 13003286,
+  "sha": "5c4ab60c2ec82a4e0a47156f3d9e6a90790e7b86",
+  "files": 38,
+  "built": "2026-12-25"
  },
  {
   "hero": 24,
   "skin": 6,
   "name": "Cecilion / Hisoka",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/couplemage_06.zip",
-  "size": 10610562,
-  "sha": "f025a33051a0af0bd44a20f5acf82e06cbbb603c",
+  "size": 10610356,
+  "sha": "a5fedf66a854fd3e2bfc86ce9cd956c461f165a4",
   "files": 57,
-  "built": "2026-12-24"
+  "built": "2026-12-25"
  },
  {
   "hero": 24,
   "skin": 8,
   "name": "Cecilion / Vessel of Gluttony",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/couplemage_07.zip",
-  "size": 18750802,
-  "sha": "857f9678fb76c8ef9253e84540a9cd930e0e2151",
+  "size": 18728641,
+  "sha": "2c1694a937405e3193268f25beec9d6757fd209c",
   "files": 52,
-  "built": "2026-12-24"
+  "built": "2026-12-25"
  },
  {
   "hero": 24,
   "skin": 9,
   "name": "Cecilion / Plumed Sage",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/couplemage_09.zip",
-  "size": 5348076,
-  "sha": "f693ebe8f8184e0d66c226841beb28b13322c850",
-  "files": 34,
-  "built": "2026-12-24"
+  "size": 5419494,
+  "sha": "5408529b205ffefc33cc9b43c402fabc83c01b67",
+  "files": 36,
+  "built": "2026-12-25"
  },
  {
   "hero": 30,
   "skin": 13,
   "name": "Clint / Summer Blast",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/cowboy_01.zip",
-  "size": 5812365,
-  "sha": "19752a30dd0d7990edd16943d8ba2cc179fd015b",
-  "files": 29,
-  "built": "2026-12-24"
+  "size": 5780894,
+  "sha": "2dbb2960341f44f19e636e93d0677f34b8e0f153",
+  "files": 28,
+  "built": "2026-12-25"
  },
  {
   "hero": 30,
   "skin": 3,
   "name": "Clint / Guns and Roses",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/cowboy_02.zip",
-  "size": 6734572,
-  "sha": "eab81b38f34fb41fead17973ed6f8cb0cfb69827",
-  "files": 29,
-  "built": "2026-12-24"
+  "size": 6703180,
+  "sha": "f719b29f0b0dd0542a822ce1b378ff4f0c83d5c9",
+  "files": 28,
+  "built": "2026-12-25"
  },
  {
   "hero": 30,
   "skin": 4,
   "name": "Clint / Rock and Roll",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/cowboy_03.zip",
-  "size": 2369509,
-  "sha": "a02a5fafae80ff0e4b01b4399d5dfdc30ae02e4f",
-  "files": 27,
-  "built": "2026-12-24"
+  "size": 2338887,
+  "sha": "e8fb94f70e972842eae68e6caab64bf4dae74587",
+  "files": 26,
+  "built": "2026-12-25"
  },
  {
   "hero": 30,
   "skin": 5,
   "name": "Clint / Badminton Champion",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/cowboy_04.zip",
-  "size": 3365846,
-  "sha": "9987d8d3010554452e38af5f1a5d161567b68b85",
-  "files": 28,
-  "built": "2026-12-24"
+  "size": 3333599,
+  "sha": "109654c042419ae61d0fea5e3d083b357b41b402",
+  "files": 27,
+  "built": "2026-12-25"
  },
  {
   "hero": 30,
   "skin": 6,
   "name": "Clint / Witch Hunter",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/cowboy_05.zip",
-  "size": 4003624,
-  "sha": "f93de6f5007b45086b11834bc450850adf807d97",
-  "files": 28,
-  "built": "2026-12-24"
+  "size": 3972127,
+  "sha": "6080adad6d4d6b2cb6a6fb09c2b0bb94b090b03c",
+  "files": 27,
+  "built": "2026-12-25"
  },
  {
   "hero": 30,
   "skin": 7,
   "name": "Clint / Shadow Omen",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/cowboy_06.zip",
-  "size": 4639652,
-  "sha": "3f3fadb67a54458fbb1cc00f3727bbad0a402ff8",
-  "files": 32,
-  "built": "2026-12-24"
+  "size": 4613008,
+  "sha": "07276cc844dc83e639a4df42c19e626b9b457b10",
+  "files": 34,
+  "built": "2026-12-25"
  },
  {
   "hero": 30,
   "skin": 8,
   "name": "Clint / Operator CL",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/cowboy_07.zip",
-  "size": 3957564,
-  "sha": "9cb11055762c72d5af060d9337a88520ea9ba6c3",
-  "files": 29,
-  "built": "2026-12-24"
+  "size": 3925450,
+  "sha": "23310d069f9f81fc8fd5509972439655d6b376ac",
+  "files": 28,
+  "built": "2026-12-25"
  },
  {
   "hero": 30,
   "skin": 9,
   "name": "Clint / Crimson Blast",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/cowboy_08.zip",
-  "size": 10300410,
-  "sha": "4d50f9dd739f81d6e97b0e54327f2d76a8f892f9",
-  "files": 44,
-  "built": "2026-12-24"
+  "size": 10268417,
+  "sha": "f8f46ded3395948727d7fae65f14a8940c557f07",
+  "files": 43,
+  "built": "2026-12-25"
  },
  {
   "hero": 30,
   "skin": 10,
   "name": "Clint / Captain of the Reefs",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/cowboy_09.zip",
-  "size": 5689873,
-  "sha": "79f093043acd2582808f6b5ad75a996e3d5a616f",
-  "files": 30,
-  "built": "2026-12-24"
+  "size": 7162843,
+  "sha": "c103e91d1dbb6bc239b84830c4d3246249801a1f",
+  "files": 32,
+  "built": "2026-12-25"
  },
  {
   "hero": 30,
   "skin": 14,
   "name": "Clint / Scarlet Musketeer",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/cowboy_10.zip",
-  "size": 2507496,
-  "sha": "4fa44f7efdb19d10d5ff4efb05661dbad35f2212",
-  "files": 10,
-  "built": "2026-12-24"
+  "size": 2475723,
+  "sha": "6c4694d830bff59e604bc62b6917ac181350e60b",
+  "files": 9,
+  "built": "2026-12-25"
  },
  {
   "hero": 30,
   "skin": 11,
   "name": "Clint / Dragon's Maw",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/cowboy_11.zip",
-  "size": 10401121,
-  "sha": "7b8a4b4c8da433370308672dc1229652dd3e8ce4",
-  "files": 42,
-  "built": "2026-12-24"
+  "size": 10369181,
+  "sha": "dcfbd10de39302c847a66b72f1069feacd897e36",
+  "files": 41,
+  "built": "2026-12-25"
  },
  {
   "hero": 30,
   "skin": 12,
   "name": "Clint / Vessel of Ruin",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/cowboy_12.zip",
-  "size": 20525696,
-  "sha": "0007f93912fb1ea88752b6e5a22f68093233c7ef",
+  "size": 20548951,
+  "sha": "881c31c48dff683e04c747c866ef0ea91dda15d8",
   "files": 57,
-  "built": "2026-12-24"
+  "built": "2026-12-25"
  },
  {
   "hero": 71,
   "skin": 2,
   "name": "Khaleed / Prince of Sand",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/desertwarrior_01.zip",
-  "size": 1398573,
-  "sha": "3ec774ccd4cee05ec5668a0f0d92d8e207254ecf",
-  "files": 6,
-  "built": "2026-12-24"
+  "size": 1377199,
+  "sha": "19cc94a14b19dce9bf8c35a26ab2b10d81bccb3f",
+  "files": 5,
+  "built": "2026-12-25"
  },
  {
   "hero": 71,
   "skin": 3,
   "name": "Khaleed / Crescent Scimitar",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/desertwarrior_02.zip",
-  "size": 2632641,
-  "sha": "2da0220c8c4630b8c1b3e09242f9e52fe05e67d6",
-  "files": 36,
-  "built": "2026-12-24"
+  "size": 2679074,
+  "sha": "1bdd7956adadcb49cceb4623bee125c68d7b738c",
+  "files": 38,
+  "built": "2026-12-25"
  },
  {
   "hero": 71,
   "skin": 4,
   "name": "Khaleed / Wave Strider",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/desertwarrior_03.zip",
-  "size": 6305240,
-  "sha": "0a68e9308622d57247edc963e978d3aa4ee85317",
-  "files": 38,
-  "built": "2026-12-24"
+  "size": 7318492,
+  "sha": "1dbb770e5ddbfdd78b951d6848f9b00dcea8f18f",
+  "files": 43,
+  "built": "2026-12-25"
  },
  {
   "hero": 71,
   "skin": 5,
   "name": "Khaleed / Desert Salamander",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/desertwarrior_04.zip",
-  "size": 3090717,
-  "sha": "82a5fb9268d35ee6dae34e25ef5dc2878e38d3e9",
-  "files": 36,
-  "built": "2026-12-24"
+  "size": 3122993,
+  "sha": "66b476c5943da8c0b56145aeab791016ee746a4d",
+  "files": 38,
+  "built": "2026-12-25"
  },
  {
   "hero": 32,
   "skin": 2,
   "name": "Diggie / Pigeoneer",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/digger_01.zip",
-  "size": 1795323,
-  "sha": "b8cde401fc4d5dc34021cdca5dbfb17921033859",
-  "files": 6,
-  "built": "2026-12-24"
+  "size": 2027928,
+  "sha": "38ff756d48f05ac07515f403356446b33bdf6631",
+  "files": 9,
+  "built": "2026-12-25"
  },
  {
   "hero": 32,
   "skin": 3,
   "name": "Diggie / Constellation",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/digger_02.zip",
-  "size": 3635875,
-  "sha": "51bcda937a87ea98bc48ad03116b7cf92e83f726",
-  "files": 29,
-  "built": "2026-12-24"
+  "size": 3713183,
+  "sha": "bb3682e566f5e0acd1e65a2a6ac1e21b169e4c06",
+  "files": 31,
+  "built": "2026-12-25"
  },
  {
   "hero": 32,
   "skin": 4,
   "name": "Diggie / Circus Clown",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/digger_03.zip",
-  "size": 3171776,
-  "sha": "2385ba1433796f5fd2bf31f6e81f957b47ba32da",
-  "files": 30,
-  "built": "2026-12-24"
+  "size": 3150111,
+  "sha": "4595e828f81bddd4d43248e526ead4fa17027ed4",
+  "files": 29,
+  "built": "2026-12-25"
  },
  {
   "hero": 32,
   "skin": 5,
   "name": "Diggie / Fairytaler",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/digger_04.zip",
-  "size": 6458279,
-  "sha": "653f271ab4a6da820904e3299b1f0a3558771278",
-  "files": 36,
-  "built": "2026-12-24"
+  "size": 6513536,
+  "sha": "9f341e1fc8c380d6b66c57c4a9ac421804f01580",
+  "files": 38,
+  "built": "2026-12-25"
  },
  {
   "hero": 32,
   "skin": 6,
   "name": "Diggie / Underwood Steward",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/digger_05.zip",
-  "size": 3733386,
-  "sha": "56fe57d000322534420c47993ec48bed5ec8cba5",
-  "files": 33,
-  "built": "2026-12-24"
+  "size": 3810496,
+  "sha": "1a528d81cbabf3386e40d2077123f5558d63f57d",
+  "files": 35,
+  "built": "2026-12-25"
  },
  {
   "hero": 33,
   "skin": 2,
   "name": "Dyrroth / Scalebore",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/diyasi_01.zip",
-  "size": 2940410,
-  "sha": "0d32bd1a40848e86bca65252ad81a38d85ec2316",
-  "files": 14,
-  "built": "2026-12-24"
+  "size": 2917508,
+  "sha": "f210180eac692023ff583e204db56a603b9eb7c5",
+  "files": 13,
+  "built": "2026-12-25"
  },
  {
   "hero": 33,
   "skin": 3,
   "name": "Dyrroth / Orochi Chris",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/diyasi_02.zip",
-  "size": 8789775,
-  "sha": "6654659497e8c5f52c3d81a7b7cf08280e7acec0",
-  "files": 52,
-  "built": "2026-12-24"
+  "size": 8894441,
+  "sha": "47f27f115c9d534a688cec640f98e1a25db7bc02",
+  "files": 53,
+  "built": "2026-12-25"
  },
  {
   "hero": 33,
   "skin": 4,
   "name": "Dyrroth / Ruins Scavenger",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/diyasi_03.zip",
-  "size": 3494764,
-  "sha": "ec36876dd5aa203e77cac70869f3e8c31e3d9218",
-  "files": 42,
-  "built": "2026-12-24"
+  "size": 3558512,
+  "sha": "58bf1627154edb4c0b0379274782c0d3b276e3c3",
+  "files": 44,
+  "built": "2026-12-25"
  },
  {
   "hero": 33,
   "skin": 5,
   "name": "Dyrroth / V.E.N.O.M. Cobra",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/diyasi_05.zip",
-  "size": 11501224,
-  "sha": "8df8625d16f03a0263d0b209e6785c85aadf6421",
+  "size": 11503868,
+  "sha": "46495fa87bd986219db0ae68e12e920404373faf",
   "files": 56,
-  "built": "2026-12-24"
+  "built": "2026-12-25"
  },
  {
   "hero": 33,
   "skin": 6,
   "name": "Dyrroth / Naraka Flame",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/diyasi_06.zip",
-  "size": 13548763,
-  "sha": "6281059bf07dfa4fc9cc9dc2d88226d52cc9ae2e",
+  "size": 13556665,
+  "sha": "f78d07f7536d4b58a472cb5948db3c3697d79941",
   "files": 48,
-  "built": "2026-12-24"
+  "built": "2026-12-25"
  },
  {
   "hero": 33,
   "skin": 7,
   "name": "Dyrroth / Gon",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/diyasi_07.zip",
-  "size": 9158001,
-  "sha": "52a78eba7d4f080de01d4982aced3e73f7671001",
-  "files": 68,
-  "built": "2026-12-24"
+  "size": 9142356,
+  "sha": "bb2eeccd42b0dcd59a5571ac97d449653a0f07fc",
+  "files": 69,
+  "built": "2026-12-25"
  },
  {
   "hero": 33,
   "skin": 9,
   "name": "Dyrroth / Guile (Outfit 2)",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/diyasi_08.zip",
-  "size": 14559123,
-  "sha": "7a03b6443919fb0efef09dd1e76ccd22200481de",
-  "files": 58,
-  "built": "2026-12-24"
+  "size": 14545679,
+  "sha": "ae79699102339ad2b0989a5a6bf72274084f27d8",
+  "files": 59,
+  "built": "2026-12-25"
  },
  {
   "hero": 134,
   "skin": 2,
   "name": "Dori / Seabreeze Whimsy",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/dori_01.zip",
-  "size": 4569590,
-  "sha": "9c88eac070cd1ef5c3202fc1ba9851f6d534f879",
-  "files": 6,
-  "built": "2026-12-24"
+  "size": 4538561,
+  "sha": "fa34d89130e953b7df84f63845d31b2e87b94864",
+  "files": 5,
+  "built": "2026-12-25"
  },
  {
   "hero": 96,
   "skin": 2,
   "name": "Natan / Time Wielder",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/entropy_01.zip",
-  "size": 2506463,
-  "sha": "cbbd3ab762c94ad91ec2354ad4c73c3e873ece53",
-  "files": 6,
-  "built": "2026-12-24"
+  "size": 2484048,
+  "sha": "e58cde3b5e0e3360091f7a5b8cb5a900dc36d6a0",
+  "files": 5,
+  "built": "2026-12-25"
  },
  {
   "hero": 96,
   "skin": 3,
   "name": "Natan / Chaos Hunter",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/entropy_02.zip",
-  "size": 8555269,
-  "sha": "aebc1f9c27ca95a4c82d3afb555aa1009e5cbe8c",
-  "files": 62,
-  "built": "2026-12-24"
+  "size": 8623993,
+  "sha": "8953f45f16307029ea05aab913929534d5f4144b",
+  "files": 64,
+  "built": "2026-12-25"
  },
  {
   "hero": 96,
   "skin": 4,
   "name": "Natan / Captain Chrono",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/entropy_03.zip",
-  "size": 4676517,
-  "sha": "b204067bdc9de3e064ab749e560fd49e7f7d55b4",
-  "files": 63,
-  "built": "2026-12-24"
+  "size": 4745519,
+  "sha": "7bb0ed7d4c400e9a93e632a456e495cb38291fff",
+  "files": 65,
+  "built": "2026-12-25"
  },
  {
   "hero": 96,
   "skin": 5,
   "name": "Natan / Tidal Lord",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/entropy_04.zip",
-  "size": 12531094,
-  "sha": "bf9e2d194056433456b5f669e8a52fc950078aba",
-  "files": 69,
-  "built": "2026-12-24"
+  "size": 12509021,
+  "sha": "4ecc16dba0a4ed7f3e1a7b3044959563fc23df88",
+  "files": 68,
+  "built": "2026-12-25"
  },
  {
   "hero": 96,
   "skin": 6,
   "name": "Natan / Temporal Vortex",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/entropy_05.zip",
-  "size": 6466141,
-  "sha": "ee3b2d86e9ca9eed123538fb44aef951b1bb34e0",
-  "files": 62,
-  "built": "2026-12-24"
+  "size": 6443780,
+  "sha": "17017d8daa45a837d6257a5ed87488280fe2a4d7",
+  "files": 61,
+  "built": "2026-12-25"
  },
  {
   "hero": 96,
   "skin": 7,
   "name": "Natan / Archon of Knowledge",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/entropy_06.zip",
-  "size": 12939336,
-  "sha": "8dedbe6cf2d7504a22a50376c224cdc6f7f19f84",
-  "files": 72,
-  "built": "2026-12-24"
+  "size": 12916999,
+  "sha": "8df7e6f8a9b3e16909a0750c88b49969928fb1c2",
+  "files": 71,
+  "built": "2026-12-25"
  },
  {
   "hero": 96,
   "skin": 8,
   "name": "Natan / Sanguine Steward",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/entropy_07.zip",
-  "size": 12756337,
-  "sha": "50137061ac0050392f344abd040e51e6f602b138",
-  "files": 73,
-  "built": "2026-12-24"
+  "size": 12734031,
+  "sha": "a5415af79cd9ef8c8960cba7f37601363e454d19",
+  "files": 72,
+  "built": "2026-12-25"
  },
  {
   "hero": 96,
   "skin": 9,
   "name": "Natan / Tempus Admiral",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/entropy_08.zip",
-  "size": 5372793,
-  "sha": "c4a0b684db5dd049887b726dfa331020d3f9a5b8",
-  "files": 55,
-  "built": "2026-12-24"
+  "size": 5349971,
+  "sha": "32dd4f0c850f33caace521fda343500ee2da776a",
+  "files": 54,
+  "built": "2026-12-25"
  },
  {
   "hero": 35,
   "skin": 2,
   "name": "Esmeralda / Ruddy Dusk",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/esmeralda_01.zip",
-  "size": 2456895,
-  "sha": "e80a88c82d8c29402d2a5e14fcd0ee025e258355",
-  "files": 6,
-  "built": "2026-12-24"
+  "size": 2434636,
+  "sha": "1d21968c11412611b73d7a001abcdd691541e040",
+  "files": 5,
+  "built": "2026-12-25"
  },
  {
   "hero": 35,
   "skin": 3,
   "name": "Esmeralda / Poison Vine",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/esmeralda_02.zip",
-  "size": 4208465,
-  "sha": "71be51fed3a3fa32bae4987079841dd25d72c549",
-  "files": 37,
-  "built": "2026-12-24"
+  "size": 4253197,
+  "sha": "7def3390f6a52e97fb324915b0da921dd792c7f6",
+  "files": 39,
+  "built": "2026-12-25"
  },
  {
   "hero": 35,
   "skin": 4,
   "name": "Esmeralda / Lady Thief",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/esmeralda_03.zip",
-  "size": 3730233,
-  "sha": "643e54ca80016bea11a709662900d10b576979e9",
-  "files": 37,
-  "built": "2026-12-24"
+  "size": 3797419,
+  "sha": "9a96314e14f8914967f8e9972fceccef6b3ec7b6",
+  "files": 39,
+  "built": "2026-12-25"
  },
  {
   "hero": 35,
   "skin": 5,
   "name": "Esmeralda / Cleopatra",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/esmeralda_04.zip",
-  "size": 3060009,
-  "sha": "8f1039a762d9f7789ef4de120e096926d1081b7b",
-  "files": 37,
-  "built": "2026-12-24"
+  "size": 3126750,
+  "sha": "ae26c2c907e2eb2de44c3a5d7e2c23c79377b82a",
+  "files": 39,
+  "built": "2026-12-25"
  },
  {
   "hero": 35,
   "skin": 6,
   "name": "Esmeralda / Blazing Shadow",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/esmeralda_05.zip",
-  "size": 10428520,
-  "sha": "42c96d26b264cc4a92d6ffb0532ccacf9a339e53",
-  "files": 45,
-  "built": "2026-12-24"
+  "size": 10423750,
+  "sha": "6e56c3a746d77efa73827345f330fc7847ccbb2f",
+  "files": 44,
+  "built": "2026-12-25"
  },
  {
   "hero": 35,
   "skin": 7,
   "name": "Esmeralda / The Foreseer",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/esmeralda_06.zip",
-  "size": 8949080,
-  "sha": "3828ce15b85b1983e56ea427518a12b9b86af581",
-  "files": 48,
-  "built": "2026-12-24"
+  "size": 8926954,
+  "sha": "05afa2eef0e55ccdbf9acdeaff5c7af6ce846625",
+  "files": 47,
+  "built": "2026-12-25"
  },
  {
   "hero": 35,
   "skin": 8,
   "name": "Esmeralda / Light Envoy",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/esmeralda_07.zip",
-  "size": 11362393,
-  "sha": "c1ea6f8979995bd939c65b81fc763bf1d246bdb7",
-  "files": 47,
-  "built": "2026-12-24"
+  "size": 11340273,
+  "sha": "2917b90833445db126d831aff95d34ed5865efcd",
+  "files": 46,
+  "built": "2026-12-25"
  },
  {
   "hero": 35,
   "skin": 10,
   "name": "Esmeralda / Astral Muse",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/esmeralda_08.zip",
-  "size": 4334257,
-  "sha": "0e33ec16b725fac8993f1cc5b784e99888f7f472",
-  "files": 39,
-  "built": "2026-12-24"
+  "size": 4378665,
+  "sha": "3e7ff165b6994be631ed09fc6f66967580a986e7",
+  "files": 41,
+  "built": "2026-12-25"
  },
  {
   "hero": 35,
   "skin": 11,
   "name": "Esmeralda / Petal's Razor",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/esmeralda_09.zip",
-  "size": 6169307,
-  "sha": "47194271e75ee6e644823d63e198f8fcf8f4d397",
-  "files": 37,
-  "built": "2026-12-24"
+  "size": 6235876,
+  "sha": "33e148e8f9483e62deb3177ab951f2c9c68e8966",
+  "files": 39,
+  "built": "2026-12-25"
  },
  {
   "hero": 37,
   "skin": 10,
   "name": "Eudora / Lightning Magister",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/eudora_01.zip",
-  "size": 3847879,
-  "sha": "bf814c50f52ce7ee12340eb61754549267cba414",
-  "files": 6,
-  "built": "2026-12-24"
+  "size": 3814695,
+  "sha": "8f732a74f8a8bf6b94371309d0ca903ed47575fb",
+  "files": 5,
+  "built": "2026-12-25"
  },
  {
   "hero": 37,
   "skin": 3,
   "name": "Eudora / Christmas Carnival",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/eudora_02.zip",
-  "size": 4774507,
-  "sha": "16ecd6e60275a39477f9d60995d8fd88fd5e4ec7",
-  "files": 33,
-  "built": "2026-12-24"
+  "size": 4820586,
+  "sha": "4fe4a67fbc471104a84712d9ee1b175e446ed0ae",
+  "files": 35,
+  "built": "2026-12-25"
  },
  {
   "hero": 37,
   "skin": 4,
   "name": "Eudora / Emerald Enchantress",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/eudora_03.zip",
-  "size": 12195771,
-  "sha": "584f229427deb3374120aca2308dc92f260be7d6",
-  "files": 47,
-  "built": "2026-12-24"
+  "size": 12191539,
+  "sha": "5bbdedda4eeab1c670347196355a9e272d8f5598",
+  "files": 46,
+  "built": "2026-12-25"
  },
  {
   "hero": 37,
   "skin": 5,
   "name": "Eudora / Vivo Selfie Goddess",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/eudora_04.zip",
-  "size": 3019129,
-  "sha": "f271a96b8a0e6f873d0c036c50dd50903f4bbafe",
-  "files": 33,
-  "built": "2026-12-24"
+  "size": 2986374,
+  "sha": "6554fa649a2a2c091b28e225c2ada185896a2993",
+  "files": 32,
+  "built": "2026-12-25"
  },
  {
   "hero": 37,
   "skin": 6,
   "name": "Eudora / Countess Scarlet",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/eudora_05.zip",
-  "size": 2853893,
-  "sha": "760517c2846b8c2bf947a2e95acd556ea1a5e8db",
-  "files": 32,
-  "built": "2026-12-24"
+  "size": 2881689,
+  "sha": "634ee1019651844637dbfdd7bc47485a978e42ae",
+  "files": 34,
+  "built": "2026-12-25"
  },
  {
   "hero": 37,
   "skin": 7,
   "name": "Eudora / Cosmic Voyage",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/eudora_06.zip",
-  "size": 3155494,
-  "sha": "e722b72cd5be23b764eaaded8512eee9507fad87",
-  "files": 33,
-  "built": "2026-12-24"
+  "size": 3202034,
+  "sha": "1e2283cd2d77009b702a0d108ac107efc9fff149",
+  "files": 35,
+  "built": "2026-12-25"
  },
  {
   "hero": 37,
   "skin": 8,
   "name": "Eudora / Atomic Pop Eudora",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/eudora_07.zip",
-  "size": 10448186,
-  "sha": "2bd4bcc5e46433b9e460ec99d900ae933e0edb4a",
-  "files": 49,
-  "built": "2026-12-24"
+  "size": 10415550,
+  "sha": "18746b61ffc8ce177f86fc8dd759c5fc4674d3bd",
+  "files": 48,
+  "built": "2026-12-25"
  },
  {
   "hero": 37,
   "skin": 11,
   "name": "Eudora / Dragon of Azure Water",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/eudora_08.zip",
-  "size": 8132568,
-  "sha": "6eb4ca03880789bc30abdd74fe5f25d9e297dc59",
-  "files": 34,
-  "built": "2026-12-24"
+  "size": 8166947,
+  "sha": "76c7cc6eb938159db30a6ebd6b33a3eb0744063c",
+  "files": 39,
+  "built": "2026-12-25"
  },
  {
   "hero": 37,
   "skin": 9,
   "name": "Eudora / Midnight's Allure",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/eudora_09.zip",
-  "size": 13283861,
-  "sha": "b80a70211c02044834747cc887733b0656f5da04",
-  "files": 48,
-  "built": "2026-12-24"
+  "size": 13250733,
+  "sha": "a559f0963f1a51ee50a45648f926bed9b5c30cff",
+  "files": 47,
+  "built": "2026-12-25"
  },
  {
   "hero": 37,
   "skin": 12,
   "name": "Eudora / Lightning's Advent",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/eudora_10.zip",
-  "size": 5423798,
-  "sha": "747c9584deee98fc380f298ff8f290454b94eb32",
-  "files": 32,
-  "built": "2026-12-24"
+  "size": 5469566,
+  "sha": "296bff62bc312405dcefe7ca64c0e2d24e0fa95b",
+  "files": 34,
+  "built": "2026-12-25"
  },
  {
   "hero": 38,
   "skin": 2,
   "name": "Fanny / Campus Youth",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/fanny_01.zip",
-  "size": 1213272,
-  "sha": "6ef98ba701a046a0b459a0e62813e303bb4ee312",
-  "files": 6,
-  "built": "2026-12-24"
+  "size": 1181026,
+  "sha": "a4bcde2e7e29cbdae77f6edefeec77c1fea8036a",
+  "files": 5,
+  "built": "2026-12-25"
  },
  {
   "hero": 38,
   "skin": 3,
   "name": "Fanny / Punk Princess",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/fanny_02.zip",
-  "size": 2879632,
-  "sha": "a24340712a2b0fdc96d79aaa84b9482357955eb5",
-  "files": 9,
-  "built": "2026-12-24"
+  "size": 2884541,
+  "sha": "b7b6235dc169e854da541e9bdc338a66178140e4",
+  "files": 11,
+  "built": "2026-12-25"
  },
  {
   "hero": 38,
   "skin": 4,
   "name": "Fanny / Skylark",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/fanny_03.zip",
-  "size": 13060008,
-  "sha": "2f0196d9a6b7e6afe948821f89a2b90ff5878072",
-  "files": 43,
-  "built": "2026-12-24"
+  "size": 13028587,
+  "sha": "adf165a6824db4935dea80d899baa0a22a81d70f",
+  "files": 42,
+  "built": "2026-12-25"
  },
  {
   "hero": 38,
   "skin": 5,
   "name": "Fanny / Royal Cavalry",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/fanny_04.zip",
-  "size": 2920676,
-  "sha": "99e071d4c5079d38d0779ced3cae9d972d0a6f81",
-  "files": 25,
-  "built": "2026-12-24"
+  "size": 2925345,
+  "sha": "5872839ac100eabaf2647901acf76f46f5f72dde",
+  "files": 27,
+  "built": "2026-12-25"
  },
  {
   "hero": 38,
   "skin": 16,
   "name": "Fanny / Summer Rescue",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/fanny_05.zip",
-  "size": 5008807,
-  "sha": "bea03086d6071a67ec5084f38b4c332f9af4bd1b",
-  "files": 27,
-  "built": "2026-12-24"
+  "size": 5012934,
+  "sha": "91a20b7070a56e9939c0b7c660f818b1ae45d5ce",
+  "files": 29,
+  "built": "2026-12-25"
  },
  {
   "hero": 38,
   "skin": 7,
   "name": "Fanny / Lightborn - Ranger",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/fanny_06.zip",
-  "size": 4138159,
-  "sha": "7c181450de530e26858ccba8555a56e57117fb5d",
-  "files": 25,
-  "built": "2026-12-24"
+  "size": 4174043,
+  "sha": "5c8cc997c1af45161eb0205d9db9e0e14f9127de",
+  "files": 27,
+  "built": "2026-12-25"
  },
  {
   "hero": 38,
   "skin": 8,
   "name": "Fanny / Christmas Carnival",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/fanny_07.zip",
-  "size": 4220831,
-  "sha": "39f628fe0555f5e722bc99d7ec2fa48cf86437bc",
-  "files": 30,
-  "built": "2026-12-24"
+  "size": 4239389,
+  "sha": "c4ff1188f189ea6c18387d5c952d9b1b53821649",
+  "files": 32,
+  "built": "2026-12-25"
  },
  {
   "hero": 38,
   "skin": 9,
   "name": "Fanny / Imperial Warrior",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/fanny_08.zip",
-  "size": 3464963,
-  "sha": "32a1f0c44f6559f8fbf16b076341eaae4b7c9f1e",
-  "files": 6,
-  "built": "2026-12-24"
+  "size": 3432629,
+  "sha": "0132c1199e08378811f6d46ab80796ffddd9dd3b",
+  "files": 5,
+  "built": "2026-12-25"
  },
  {
   "hero": 38,
   "skin": 10,
   "name": "Fanny / Blade of Kibou",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/fanny_09.zip",
-  "size": 13069499,
-  "sha": "f9f7459e08ca9592624c504ecb5d0aefeceb5098",
+  "size": 13038280,
+  "sha": "5b8d9251a69a83e4a86770f5519875c8f5e2dd14",
   "files": 111,
-  "built": "2026-12-24"
+  "built": "2026-12-25"
  },
  {
   "hero": 38,
   "skin": 11,
   "name": "Fanny / Heart Afloat",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/fanny_10.zip",
-  "size": 12666125,
-  "sha": "aee885ae939ee69e45ba9c9d534abe89911f49f7",
-  "files": 30,
-  "built": "2026-12-24"
+  "size": 12674251,
+  "sha": "5ff0fdcf8ce082778e28203bb1f47a50c56e605c",
+  "files": 35,
+  "built": "2026-12-25"
  },
  {
   "hero": 38,
   "skin": 12,
   "name": "Fanny / Mikasa",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/fanny_11.zip",
-  "size": 15649796,
-  "sha": "20e8455cf3e422956f16f73768be4de79eb2cb5f",
+  "size": 15635268,
+  "sha": "7aaa057cc73b187350d3d5713ac42e5baedbd61e",
   "files": 87,
-  "built": "2026-12-24"
+  "built": "2026-12-25"
  },
  {
   "hero": 38,
   "skin": 14,
   "name": "Fanny / Galactic Starhawk",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/fanny_12.zip",
-  "size": 22391325,
-  "sha": "1ebec7ea240be3d4d031a5a4b08d7bdba2d6465b",
+  "size": 22396235,
+  "sha": "6d926fb431e5948f24ea12ced0f03aa77b92818c",
   "files": 56,
-  "built": "2026-12-24"
+  "built": "2026-12-25"
  },
  {
   "hero": 38,
   "skin": 13,
   "name": "Fanny / P.ACE Fanny",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/fanny_13.zip",
-  "size": 15144398,
-  "sha": "df04a494d3797dc389660bfa2cce9e062c4dae13",
-  "files": 48,
-  "built": "2026-12-24"
+  "size": 15112193,
+  "sha": "798d6faa4f7b091f6b16b4c30970d3621f5ef595",
+  "files": 47,
+  "built": "2026-12-25"
  },
  {
   "hero": 102,
   "skin": 3,
   "name": "Pharsa / Wings of Heaven",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/fasha_01.zip",
-  "size": 3735051,
-  "sha": "3b998d25a389602b8035c83e974fa968b7d344ed",
-  "files": 19,
-  "built": "2026-12-24"
+  "size": 3713201,
+  "sha": "442fe039da9bcfa6dbbe080be74f9a84df0d9100",
+  "files": 18,
+  "built": "2026-12-25"
  },
  {
   "hero": 102,
   "skin": 4,
   "name": "Pharsa / Peafowl's Dance",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/fasha_02.zip",
-  "size": 5861621,
-  "sha": "f2dad6b0ea8cfda5ce68972aba4b9c21245e9da1",
-  "files": 43,
-  "built": "2026-12-24"
+  "size": 5901067,
+  "sha": "83616d51c2c84f7e69edf19c644e85466b9c73e5",
+  "files": 45,
+  "built": "2026-12-25"
  },
  {
   "hero": 102,
   "skin": 5,
   "name": "Pharsa / Indigo Aviatrix",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/fasha_03.zip",
-  "size": 4261032,
-  "sha": "0ed6ef3564f5d1a1a39710f2e04c4e9770ec31ac",
-  "files": 18,
-  "built": "2026-12-24"
+  "size": 4239534,
+  "sha": "d93c3fc6120d9e2e63075f85e581c001388981f9",
+  "files": 17,
+  "built": "2026-12-25"
  },
  {
   "hero": 102,
   "skin": 6,
   "name": "Pharsa / Enchanting Witch",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/fasha_04.zip",
-  "size": 3315617,
-  "sha": "b057eb172db62241533c22e1f3cd7d3b3a93ad78",
-  "files": 38,
-  "built": "2026-12-24"
+  "size": 3374309,
+  "sha": "9140b9c25bd70707aecdca1fff33b2091958b9e0",
+  "files": 40,
+  "built": "2026-12-25"
  },
  {
   "hero": 102,
   "skin": 7,
   "name": "Pharsa / Empress Phoenix",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/fasha_05.zip",
-  "size": 10919223,
-  "sha": "a5f9f227984d8eeb5fbdcc45e9e30cc06c247f45",
-  "files": 48,
-  "built": "2026-12-24"
+  "size": 10897278,
+  "sha": "81f847e7dba09f77270cc86f397dd6bb5136a6dc",
+  "files": 47,
+  "built": "2026-12-25"
  },
  {
   "hero": 102,
   "skin": 8,
   "name": "Pharsa / Samba Muse",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/fasha_06.zip",
-  "size": 4189937,
-  "sha": "6fcbebe704486981dd784156caec2e4588253f9b",
-  "files": 41,
-  "built": "2026-12-24"
+  "size": 4229095,
+  "sha": "094f820c20a159ea0643a48da30e7563504fd43b",
+  "files": 43,
+  "built": "2026-12-25"
  },
  {
   "hero": 102,
   "skin": 9,
   "name": "Pharsa / Peony Bloom",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/fasha_07.zip",
-  "size": 4794872,
-  "sha": "8ef512b5fa49eeac67507f76f7ec5c844f295cc3",
-  "files": 42,
-  "built": "2026-12-24"
+  "size": 4834038,
+  "sha": "f07a4ff4daad059cb22174751c00f2624cba835f",
+  "files": 44,
+  "built": "2026-12-25"
  },
  {
   "hero": 102,
   "skin": 10,
   "name": "Pharsa / Hierophant",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/fasha_08.zip",
-  "size": 7071103,
-  "sha": "9bab818b106a4fb5654b164c1041c5b6745468e7",
-  "files": 42,
-  "built": "2026-12-24"
+  "size": 7781514,
+  "sha": "f4a7be6736ef310a5ffa1c773b4e5dd6c560969a",
+  "files": 47,
+  "built": "2026-12-25"
  },
  {
   "hero": 102,
   "skin": 11,
   "name": "Pharsa / Neon Shingetsu",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/fasha_09.zip",
-  "size": 6665032,
-  "sha": "a2bb949baa9310d0aa05299b1c35d42f0073d321",
-  "files": 41,
-  "built": "2026-12-24"
+  "size": 6723709,
+  "sha": "35a8ea61f4422b4c76a56a16f9c60d57e4c999c9",
+  "files": 43,
+  "built": "2026-12-25"
  },
  {
   "hero": 102,
@@ -10117,10 +10117,10 @@
   "skin": 14,
   "name": "Fanny / Galactic Starhawk",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/fanny_12_t.zip",
-  "size": 22607629,
-  "sha": "5840567b61769adff85d0b4894193a0a3ea35435",
+  "size": 22612539,
+  "sha": "bc3eed3027b6f41c4d1e0a5ff61a2b2ce411e0f6",
   "files": 57,
-  "built": "2026-12-24",
+  "built": "2026-12-25",
   "form": "t",
   "title": "Galactic Starhawk",
   "stage": "Final form"
