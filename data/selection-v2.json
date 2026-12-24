@@ -3131,10 +3131,6 @@
 "size": 3038636,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/ninja_02.zip"
 },
-"926f856ae69e145c44e966ba6474e05694e88e4c": {
-"size": 14376449,
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/chargingshooter_07.zip"
-},
 "929154669d5e838485cd6ee1a49e48fe0b7f330a": {
 "size": 2248722,
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/thalmuz_02.zip"
@@ -5666,5 +5662,9 @@
 "ffd52d90c713a9848d867e80c10f71776435d99a": {
 "size": 1852783,
 "url": "https://raw.githubusercontent.com/XXXRAINIER09/elimation/5563441a72f80b8f12f4cecb888f862564d988a9/k.o.zip"
+},
+"67fc618e61f04407c4bcc112032d974158da26eb": {
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/chargingshooter_07.zip",
+"size": 14380726
 }
 }
