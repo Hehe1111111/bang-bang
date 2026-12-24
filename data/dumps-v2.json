@@ -5974,1000 +5974,1000 @@
   "skin": 4,
   "name": "Gord / Conqueror",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mage_03.zip",
-  "size": 14837141,
-  "sha": "9df7a4a394ac71bac200d0d581422dd3e2ed0c30",
+  "size": 14804361,
+  "sha": "d74569158f4e335c41f8c1d3c4e4e7bdd391c3f3",
   "files": 59,
-  "built": "2026-12-24"
+  "built": "2026-12-25"
  },
  {
   "hero": 46,
   "skin": 5,
   "name": "Gord / No.1 Controller",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mage_04.zip",
-  "size": 7840588,
-  "sha": "8a9db3f0bf096bae07d897aedcb2ed8ea697ce32",
-  "files": 49,
-  "built": "2026-12-24"
+  "size": 8666484,
+  "sha": "ceda636279e64834c17e555a4ca7a8692e35cff8",
+  "files": 48,
+  "built": "2026-12-25"
  },
  {
   "hero": 46,
   "skin": 6,
   "name": "Gord / New Baron",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mage_05.zip",
-  "size": 5189305,
-  "sha": "8bf0de1e6bb74198717ce0833b22d4fef0651202",
-  "files": 33,
-  "built": "2026-12-24"
+  "size": 5246824,
+  "sha": "1014699779e20f3364874adfbac1d28afc187d35",
+  "files": 35,
+  "built": "2026-12-25"
  },
  {
   "hero": 46,
   "skin": 7,
   "name": "Gord / Cyber Hacker",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/mage_06.zip",
-  "size": 5316776,
-  "sha": "d08c7acab00ff1b734d52815c4e812ef80965d5c",
-  "files": 35,
-  "built": "2026-12-24"
+  "size": 5856544,
+  "sha": "70dbde720738b6f58ffb66b5a81e4200fdb53228",
+  "files": 40,
+  "built": "2026-12-25"
  },
  {
   "hero": 46,
   "skin": 8,
   "name": "Gord / Imperator Vitalis",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mage_07.zip",
-  "size": 4907499,
-  "sha": "2a9c6a3bac36381651e47b991daea7e9d0d1cbd9",
+  "size": 5057514,
+  "sha": "5d59cca33f05a8c0c0c8d224b9f2ce1cedce3918",
   "files": 34,
-  "built": "2026-12-24"
+  "built": "2026-12-25"
  },
  {
   "hero": 46,
   "skin": 9,
   "name": "Gord / Techno Hazard",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mage_08.zip",
-  "size": 4107881,
-  "sha": "1a687c377820a4360bc38851df5dd95197bae61d",
-  "files": 33,
-  "built": "2026-12-24"
+  "size": 4074592,
+  "sha": "d7ae5bcd4bc7fce3e5bd3b53272a4488120b8f4f",
+  "files": 32,
+  "built": "2026-12-25"
  },
  {
   "hero": 83,
   "skin": 2,
   "name": "Luo Yi / Yin-yang Mage",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/magneticmage_01.zip",
-  "size": 4115963,
-  "sha": "d23008e2ffc41b55d2e0637f06b1d5a1bc83e7ba",
-  "files": 6,
-  "built": "2026-12-24"
+  "size": 4093496,
+  "sha": "73ac82a7257f65741161e085370afa65c25e0669",
+  "files": 5,
+  "built": "2026-12-25"
  },
  {
   "hero": 83,
   "skin": 3,
   "name": "Luo Yi / Tenko",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/magneticmage_02.zip",
-  "size": 4043670,
-  "sha": "1d67d5eff2dc15757d8d09ac96922a01c30ea0bd",
-  "files": 54,
-  "built": "2026-12-24"
+  "size": 4021324,
+  "sha": "14bc4e016c075ed29476bf3c64c4d816fb5cd700",
+  "files": 53,
+  "built": "2026-12-25"
  },
  {
   "hero": 83,
   "skin": 4,
   "name": "Luo Yi / Dawning Fortune",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/magneticmage_03.zip",
-  "size": 4627537,
-  "sha": "80bbffdd699e283d71a39bcb0fcc32cdebe01c71",
-  "files": 52,
-  "built": "2026-12-24"
+  "size": 4605474,
+  "sha": "da4071ce8a7e7dca042687c07d9a82585b2b7c9e",
+  "files": 51,
+  "built": "2026-12-25"
  },
  {
   "hero": 83,
   "skin": 5,
   "name": "Luo Yi / Siren Priestess",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/magneticmage_04.zip",
-  "size": 5712521,
-  "sha": "bf67aeb967d511a56b1cca074f2e83aef3f8381c",
-  "files": 55,
-  "built": "2026-12-24"
+  "size": 5787271,
+  "sha": "48e7580fe1d43d6ad6ef508764dddeca1f7b719e",
+  "files": 57,
+  "built": "2026-12-25"
  },
  {
   "hero": 83,
   "skin": 6,
   "name": "Luo Yi / Elysium Guardian",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/magneticmage_05.zip",
-  "size": 11283603,
-  "sha": "8f555d0a31c4fd61e22f550dbba67e6cda3add9f",
-  "files": 62,
-  "built": "2026-12-24"
+  "size": 11276603,
+  "sha": "f151de6ad5462925d8fd9d69232a553a1faf4fd2",
+  "files": 61,
+  "built": "2026-12-25"
  },
  {
   "hero": 83,
   "skin": 7,
   "name": "Luo Yi / Oracle of Sol",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/magneticmage_06.zip",
-  "size": 10438999,
-  "sha": "8baad011a1992d887246a5e5e32c48ffbea733cf",
-  "files": 53,
-  "built": "2026-12-24"
+  "size": 10518960,
+  "sha": "488993aeface153b6e40659a279dabd7e3959588",
+  "files": 58,
+  "built": "2026-12-25"
  },
  {
   "hero": 83,
   "skin": 8,
   "name": "Luo Yi / Starborne Matron",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/magneticmage_07.zip",
-  "size": 9311082,
-  "sha": "e151045a76e53548775005847a6682e2104e0635",
-  "files": 58,
-  "built": "2026-12-24"
+  "size": 9293821,
+  "sha": "5413ea74abb5bc78666e77b5a78b1a26e222521b",
+  "files": 60,
+  "built": "2026-12-25"
  },
  {
   "hero": 83,
   "skin": 9,
   "name": "Luo Yi / Lady Dragon",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/magneticmage_08.zip",
-  "size": 10194411,
-  "sha": "9aac5b64726e8afdc961e690209191593678283c",
-  "files": 57,
-  "built": "2026-12-24"
+  "size": 10269054,
+  "sha": "2c12fb7934c52f43a8f7502c3fd1ab4d3af47b53",
+  "files": 59,
+  "built": "2026-12-25"
  },
  {
   "hero": 85,
   "skin": 2,
   "name": "Marcel / Split Shadows",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/marcel_01.zip",
-  "size": 5396232,
-  "sha": "3394881b66d184955e58fd007b6e8194cd63591e",
-  "files": 7,
-  "built": "2026-12-24"
+  "size": 5384315,
+  "sha": "ee76e7f20eaddab3c5fb2cee734f7e9a8a7402a3",
+  "files": 6,
+  "built": "2026-12-25"
  },
  {
   "hero": 61,
   "skin": 2,
   "name": "Jawhead / Girl Scout",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/mechwarrior_01.zip",
-  "size": 4641117,
-  "sha": "a10dd730a6b2feaa32784cceca31d8cdacbca126",
-  "files": 8,
-  "built": "2026-12-24"
+  "size": 4619284,
+  "sha": "9f9e12563af8c15c86619ea45fa32fedb5fe7cf0",
+  "files": 7,
+  "built": "2026-12-25"
  },
  {
   "hero": 61,
   "skin": 3,
   "name": "Jawhead / Space Explorer",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/mechwarrior_02.zip",
-  "size": 3149721,
-  "sha": "91083966bd623779a9c3c83bbd341d450e8db7a4",
-  "files": 28,
-  "built": "2026-12-24"
+  "size": 3225575,
+  "sha": "1aa4d406a95a5e537fd4cffe1ea37712f267ef0a",
+  "files": 30,
+  "built": "2026-12-25"
  },
  {
   "hero": 61,
   "skin": 4,
   "name": "Jawhead / Foo Quarterback",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/mechwarrior_03.zip",
-  "size": 3042374,
-  "sha": "5bcf57c2d238b50dbef90f60600149fcb50e3191",
-  "files": 29,
-  "built": "2026-12-24"
+  "size": 3117838,
+  "sha": "6477bcdbd886b65032f313e5468d416dab053534",
+  "files": 31,
+  "built": "2026-12-25"
  },
  {
   "hero": 61,
   "skin": 5,
   "name": "Jawhead / The Nutcracker",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/mechwarrior_04.zip",
-  "size": 3820635,
-  "sha": "d39244fad70f0347872ec2455eeb1c1900573944",
-  "files": 29,
-  "built": "2026-12-24"
+  "size": 3896547,
+  "sha": "21825e9488f31cad8c335ee66a3764a97a295b79",
+  "files": 31,
+  "built": "2026-12-25"
  },
  {
   "hero": 61,
   "skin": 6,
   "name": "Jawhead / Samurai Mech",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mechwarrior_05.zip",
-  "size": 9719926,
-  "sha": "5790d3acaaa55e6027e6e7c87878d6e7e961b0ba",
-  "files": 38,
-  "built": "2026-12-24"
+  "size": 9723172,
+  "sha": "f679b989e177847e9785b70fe19c30874de0f5b7",
+  "files": 37,
+  "built": "2026-12-25"
  },
  {
   "hero": 61,
   "skin": 7,
   "name": "Jawhead / Candy Bear",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/mechwarrior_06.zip",
-  "size": 4186720,
-  "sha": "8926ed103aa5667f6c6b8191e2a2b32ef03d33b0",
-  "files": 28,
-  "built": "2026-12-24"
+  "size": 4262596,
+  "sha": "8797ecf01fabc1a47d94a875440b602d91c5a28d",
+  "files": 30,
+  "built": "2026-12-25"
  },
  {
   "hero": 61,
   "skin": 8,
   "name": "Jawhead / Cyber Ranger",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/mechwarrior_07.zip",
-  "size": 4108185,
-  "sha": "0915448431a3de0eca2ec295a13fec842ecc57b5",
-  "files": 29,
-  "built": "2026-12-24"
+  "size": 4184879,
+  "sha": "1de9694a0b249ff2df0a18b3b21666418d8da043",
+  "files": 31,
+  "built": "2026-12-25"
  },
  {
   "hero": 61,
   "skin": 9,
   "name": "Jawhead / Victory Loader",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/mechwarrior_08.zip",
-  "size": 3010610,
-  "sha": "912ebb2033a679c55028d621a0992cb88594b056",
-  "files": 29,
-  "built": "2026-12-24"
+  "size": 3086026,
+  "sha": "8033037f0201df7b8caf16bf6564fb2615ab579a",
+  "files": 31,
+  "built": "2026-12-25"
  },
  {
   "hero": 61,
   "skin": 10,
   "name": "Jawhead / Proto Guardian",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/mechwarrior_09.zip",
-  "size": 9256517,
-  "sha": "a1884ea921b6b6fd917226e0dad0a3fe24d2648f",
-  "files": 34,
-  "built": "2026-12-24"
+  "size": 9308353,
+  "sha": "adb1e648099bb9283ea26ec4f5c9064433711e72",
+  "files": 36,
+  "built": "2026-12-25"
  },
  {
   "hero": 89,
   "skin": 2,
   "name": "Melissa / Twinge Weaver",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/melissa_01.zip",
-  "size": 3685743,
-  "sha": "c4fafed0c23d125b996920993e57fad4eaaf474b",
-  "files": 9,
-  "built": "2026-12-24"
+  "size": 3663455,
+  "sha": "d83025729f5773ae5ba122fe5ad5ef1c9fe7082e",
+  "files": 8,
+  "built": "2026-12-25"
  },
  {
   "hero": 89,
   "skin": 3,
   "name": "Melissa / Nobara Kugisaki",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/melissa_02.zip",
-  "size": 12894348,
-  "sha": "22474aed24173f107542e71f08dc44c9c4bde81f",
+  "size": 12873424,
+  "sha": "958013e85445747232f8433e5ec695514fd79da8",
   "files": 72,
-  "built": "2026-12-24"
+  "built": "2026-12-25"
  },
  {
   "hero": 89,
   "skin": 7,
   "name": "Melissa / Nightwalker",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/melissa_03.zip",
-  "size": 4485240,
-  "sha": "1cde213c60dfe94746bab700acaed26fec3ee2bc",
-  "files": 52,
-  "built": "2026-12-24"
+  "size": 4535911,
+  "sha": "b46f2f0fff5f00d51df711a6eecdd482c36e7f42",
+  "files": 54,
+  "built": "2026-12-25"
  },
  {
   "hero": 89,
   "skin": 5,
   "name": "Melissa / SPARKLE Melissa",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/melissa_04.zip",
-  "size": 15398874,
-  "sha": "487ac33e63e7946ab1632051965838154e626ac0",
-  "files": 63,
-  "built": "2026-12-24"
+  "size": 15398150,
+  "sha": "48eb958bfcf16b57efff2c97e9de302f47788ecf",
+  "files": 62,
+  "built": "2026-12-25"
  },
  {
   "hero": 89,
   "skin": 6,
   "name": "Melissa / Umbra Bloom",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/melissa_05.zip",
-  "size": 13636108,
-  "sha": "145b66b8c5d5d6bc6066605368bb51af977d2f78",
-  "files": 59,
-  "built": "2026-12-24"
+  "size": 13645055,
+  "sha": "e906629aa43fddbcc503053fb97e422d9d8289aa",
+  "files": 58,
+  "built": "2026-12-25"
  },
  {
   "hero": 47,
   "skin": 2,
   "name": "Granger / Bardic Whisper",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mike_01.zip",
-  "size": 2959736,
-  "sha": "d13f92e77b0884604430a6ba897c82c087e837e2",
-  "files": 10,
-  "built": "2026-12-24"
+  "size": 2937146,
+  "sha": "064aba14ed44f968d6be3d1dd1cbe4dacdb87d98",
+  "files": 9,
+  "built": "2026-12-25"
  },
  {
   "hero": 47,
   "skin": 3,
   "name": "Granger / Doomsday Terminator",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mike_02.zip",
-  "size": 3279285,
-  "sha": "e1813d9f33ada8e85cf636fdf5f51e713ef5011e",
-  "files": 33,
-  "built": "2026-12-24"
+  "size": 3472257,
+  "sha": "48392b435b13343204277de7005df8caa5fee3c4",
+  "files": 40,
+  "built": "2026-12-25"
  },
  {
   "hero": 47,
   "skin": 4,
   "name": "Granger / Biosoldier",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/mike_03.zip",
-  "size": 3236935,
-  "sha": "04d6c12af0f09ffdb25bd8f9f8ded2cbb7f3ee6c",
-  "files": 26,
-  "built": "2026-12-24"
+  "size": 3429660,
+  "sha": "488447c2a215d3e949d67e5e826703647bd38c4b",
+  "files": 33,
+  "built": "2026-12-25"
  },
  {
   "hero": 47,
   "skin": 5,
   "name": "Granger / Lightborn - Overrider",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mike_04.zip",
-  "size": 6107097,
-  "sha": "cbdc062450e4a395726cb75161e86ced0bac44c1",
-  "files": 36,
-  "built": "2026-12-24"
+  "size": 6085473,
+  "sha": "b7c5a4b30f2d38c533566e3ca0ce78917aa7c2b5",
+  "files": 35,
+  "built": "2026-12-25"
  },
  {
   "hero": 47,
   "skin": 6,
   "name": "Granger / Agent Z",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mike_05.zip",
-  "size": 4263172,
-  "sha": "32caecb0bf4b7eac468e845b0005cd9c9bc76362",
-  "files": 35,
-  "built": "2026-12-24"
+  "size": 4433454,
+  "sha": "777317204af9f26bf6fbee20af3aea2b2b2d51d6",
+  "files": 42,
+  "built": "2026-12-25"
  },
  {
   "hero": 47,
   "skin": 7,
   "name": "Granger / Starfall Knight",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mike_06.zip",
-  "size": 15328326,
-  "sha": "a2ea7ae1e7783b63614efa3ed90e1c26d41e3a6f",
+  "size": 15306293,
+  "sha": "2cb5e46dc4d2a0f42b1eac4085c754a629c2fccb",
   "files": 62,
-  "built": "2026-12-24"
+  "built": "2026-12-25"
  },
  {
   "hero": 47,
   "skin": 8,
   "name": "Granger / Megatron",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mike_07.zip",
-  "size": 14790619,
-  "sha": "bc5096e857be970d49f468463949101c1ad61ab4",
+  "size": 14770192,
+  "sha": "034724b1d9032963ad12abfe1b56d1e1f179e99d",
   "files": 54,
-  "built": "2026-12-24"
+  "built": "2026-12-25"
  },
  {
   "hero": 47,
   "skin": 9,
   "name": "Granger / Hellbringer",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/mike_08.zip",
-  "size": 5725546,
-  "sha": "449f0cdf7302554de7ed00990f5bfd1df8f2740e",
-  "files": 32,
-  "built": "2026-12-24"
+  "size": 5919455,
+  "sha": "812f50eaa009be4366cd826a6402237bb015639b",
+  "files": 39,
+  "built": "2026-12-25"
  },
  {
   "hero": 47,
   "skin": 10,
   "name": "Granger / Exorcist Granger",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mike_09.zip",
-  "size": 13610085,
-  "sha": "159148aeea2de52ec8033649b2de2588c9c4645b",
+  "size": 13588148,
+  "sha": "7f08b6a063383e20228747e2018c9037236220a4",
   "files": 62,
-  "built": "2026-12-24"
+  "built": "2026-12-25"
  },
  {
   "hero": 47,
   "skin": 11,
   "name": "Granger / Alluring Enigma",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mike_10.zip",
-  "size": 9961686,
-  "sha": "9dc75f6ee04f4f626408c51524d9ef67b2d40391",
-  "files": 35,
-  "built": "2026-12-24"
+  "size": 16028900,
+  "sha": "dd9ff73c54b2fb7a034a917243dac0166b956411",
+  "files": 50,
+  "built": "2026-12-25"
  },
  {
   "hero": 47,
   "skin": 13,
   "name": "Granger / Thunder Ascendant",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mike_11.zip",
-  "size": 13845108,
-  "sha": "db8dc1c4c02da83af35e0fd4c363d5e664ed3408",
-  "files": 52,
-  "built": "2026-12-24"
+  "size": 13850022,
+  "sha": "5873c8096915b201afce42beda1c20b28cc12317",
+  "files": 51,
+  "built": "2026-12-25"
  },
  {
   "hero": 47,
   "skin": 12,
   "name": "Granger / Cosmic Finality",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mike_12.zip",
-  "size": 23429526,
-  "sha": "425642206d584ab07923c86af4f65529abdb3937",
+  "size": 23430749,
+  "sha": "71691a1a0c64a0376e414c33b760b3733a505f05",
   "files": 58,
-  "built": "2026-12-24"
+  "built": "2026-12-25"
  },
  {
   "hero": 90,
   "skin": 2,
   "name": "Minotaur / Bursting Yama",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/minotaur_01.zip",
-  "size": 1271618,
-  "sha": "43db0a0617b6df558c683d4e5104193c5997a422",
-  "files": 6,
-  "built": "2026-12-24"
+  "size": 1239540,
+  "sha": "9e726ebc0c8d0a2ae42f234f33023ab9e7fc0fae",
+  "files": 5,
+  "built": "2026-12-25"
  },
  {
   "hero": 90,
   "skin": 3,
   "name": "Minotaur / Orbiter",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/minotaur_02.zip",
-  "size": 3388626,
-  "sha": "caec62fc1f0c7b005cb79e91351f4fa9d1de7e67",
-  "files": 30,
-  "built": "2026-12-24"
+  "size": 3355796,
+  "sha": "aaeb94e16e762dfe1bf2f395f2c9ae37e3cf4e67",
+  "files": 29,
+  "built": "2026-12-25"
  },
  {
   "hero": 90,
   "skin": 4,
   "name": "Minotaur / Sacred Hammer",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/minotaur_03.zip",
-  "size": 2878039,
-  "sha": "1c8fafa737b7892d9851f4d7fe0f03b294b2b174",
-  "files": 30,
-  "built": "2026-12-24"
+  "size": 2845237,
+  "sha": "24a9c9464464a02701acc7eb086d7bb4bdda76ce",
+  "files": 29,
+  "built": "2026-12-25"
  },
  {
   "hero": 90,
   "skin": 5,
   "name": "Minotaur / Taurus",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/minotaur_04.zip",
-  "size": 11547871,
-  "sha": "0308a9d696d236b56abb607ba860029eea3998f2",
-  "files": 43,
-  "built": "2026-12-24"
+  "size": 12530212,
+  "sha": "30e4b0ccbffdee856bb0d2349aac5ba8db24e87c",
+  "files": 42,
+  "built": "2026-12-25"
  },
  {
   "hero": 90,
   "skin": 6,
   "name": "Minotaur / Dreadnought",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/minotaur_05.zip",
-  "size": 2619783,
-  "sha": "ee4f0b0a0ea63466852828f22b7f4112a25bc101",
-  "files": 28,
-  "built": "2026-12-24"
+  "size": 2586777,
+  "sha": "22bf167b3986863501495004752128c61dec93d3",
+  "files": 27,
+  "built": "2026-12-25"
  },
  {
   "hero": 90,
   "skin": 7,
   "name": "Minotaur / Nether Overseer",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/minotaur_06.zip",
-  "size": 7437938,
-  "sha": "f52c500cbd98a7e5e509a974e2db47dd03bd8e35",
-  "files": 32,
-  "built": "2026-12-24"
+  "size": 8435672,
+  "sha": "2c45b80b271fa77af79c0de0129cc198dabb976b",
+  "files": 37,
+  "built": "2026-12-25"
  },
  {
   "hero": 90,
   "skin": 8,
   "name": "Minotaur / Defiled Lightwarden",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/minotaur_07.zip",
-  "size": 10345507,
-  "sha": "bd5530b6a7d6fc14fc1547d55121ccae05f6dfbb",
-  "files": 33,
-  "built": "2026-12-24"
+  "size": 10402266,
+  "sha": "c054ab8dc037f231ed893cb5256e0d60b260a93f",
+  "files": 38,
+  "built": "2026-12-25"
  },
  {
   "hero": 54,
   "skin": 2,
   "name": "Harley / Naughty Joker",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/moshushi_01.zip",
-  "size": 1336030,
-  "sha": "944cf9dffd84c3af1cbdab8ebcbb28306a17d39d",
-  "files": 6,
-  "built": "2026-12-24"
+  "size": 1313443,
+  "sha": "65c111905fcf84f5f7a4cf8ea0cceb09d0dafff2",
+  "files": 5,
+  "built": "2026-12-25"
  },
  {
   "hero": 54,
   "skin": 3,
   "name": "Harley / Royal Magister",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/moshushi_02.zip",
-  "size": 2575095,
-  "sha": "c308f50143a0fbae280137b409d0d2188e386308",
-  "files": 28,
-  "built": "2026-12-24"
+  "size": 2617328,
+  "sha": "f617f55db1c409614ce144489a89737c618c9eb8",
+  "files": 30,
+  "built": "2026-12-25"
  },
  {
   "hero": 54,
   "skin": 4,
   "name": "Harley / Referee",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/moshushi_03.zip",
-  "size": 2621227,
-  "sha": "11e258310fcaf792d6b1f5564e0c627b8cbae7b5",
-  "files": 31,
-  "built": "2026-12-24"
+  "size": 2598861,
+  "sha": "7175f206c26127d60c3a2d3f55fc998869c90cc3",
+  "files": 30,
+  "built": "2026-12-25"
  },
  {
   "hero": 54,
   "skin": 5,
   "name": "Harley / Great Inventor",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/moshushi_04.zip",
-  "size": 7939377,
-  "sha": "0466dbc94de98bff2f1a0b4f5b93259bed7b4c6c",
-  "files": 39,
-  "built": "2026-12-24"
+  "size": 7917036,
+  "sha": "49d614cd95968b561998e388296af1893c4a8adf",
+  "files": 38,
+  "built": "2026-12-25"
  },
  {
   "hero": 54,
   "skin": 6,
   "name": "Harley / V.E.N.O.M. Octopus",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/moshushi_05.zip",
-  "size": 3476391,
-  "sha": "65a661ac56fbea34c5272fe1576adde8868b5016",
-  "files": 32,
-  "built": "2026-12-24"
+  "size": 3453982,
+  "sha": "8f7ad2342dffeeda40d6ca23abc7aa50efbc2c12",
+  "files": 31,
+  "built": "2026-12-25"
  },
  {
   "hero": 54,
   "skin": 7,
   "name": "Harley / Dream Caster",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/moshushi_06.zip",
-  "size": 9543653,
-  "sha": "6d8fe70bef6a23fdf4315b790714817fb4c2a367",
-  "files": 36,
-  "built": "2026-12-24"
+  "size": 9521025,
+  "sha": "760b99e30d8f8bc5effdf06773116c4c247aaeed",
+  "files": 35,
+  "built": "2026-12-25"
  },
  {
   "hero": 54,
   "skin": 10,
   "name": "Harley / Pulsar Prodigy",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/moshushi_07.zip",
-  "size": 4956549,
-  "sha": "0df609dddde1a902cb30f7f631a1c945943e2a7e",
-  "files": 28,
-  "built": "2026-12-24"
+  "size": 4934249,
+  "sha": "72ed28d365f38ff0628f747ae7a1bf9eecc545ca",
+  "files": 27,
+  "built": "2026-12-25"
  },
  {
   "hero": 54,
   "skin": 9,
   "name": "Harley / Star Magician",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/moshushi_08.zip",
-  "size": 3227347,
-  "sha": "cb2b0f491014a15edb0c6f75f8d009d7b2cafd9e",
-  "files": 28,
-  "built": "2026-12-24"
+  "size": 3205006,
+  "sha": "be6a083bed7292a7f196506b3d6929f1f5e8184d",
+  "files": 27,
+  "built": "2026-12-25"
  },
  {
   "hero": 54,
   "skin": 11,
   "name": "Harley / Dreaming Koi",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/moshushi_09.zip",
-  "size": 4620519,
-  "sha": "28ecfaa96544a912f8a37b4e3d2be9a495758420",
-  "files": 30,
-  "built": "2026-12-24"
+  "size": 4662537,
+  "sha": "073e7a28970790311bddb00d71796eba3bc4ce3a",
+  "files": 32,
+  "built": "2026-12-25"
  },
  {
   "hero": 54,
   "skin": 12,
   "name": "Harley / Morning Bloom",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/moshushi_10.zip",
-  "size": 4699298,
-  "sha": "47812999e476d28744ddd549c00d5e036b1a4428",
-  "files": 28,
-  "built": "2026-12-24"
+  "size": 4741220,
+  "sha": "adca3f86f5adf202308902eb4d128dfa1ece985f",
+  "files": 30,
+  "built": "2026-12-25"
  },
  {
   "hero": 93,
   "skin": 2,
   "name": "Moskov / Spear of Bone Dragon",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/moskov_01.zip",
-  "size": 3034724,
-  "sha": "0d806c39ff8cf3d51c4a6ba922a3b24d54aa7469",
-  "files": 12,
-  "built": "2026-12-24"
+  "size": 3011929,
+  "sha": "f44552826af9bf06153a2ad7329980b40b09d1dd",
+  "files": 11,
+  "built": "2026-12-25"
  },
  {
   "hero": 93,
   "skin": 3,
   "name": "Moskov / Snake Eye Commander",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/moskov_02.zip",
-  "size": 4050931,
-  "sha": "631612a955ec26ae8cc3cc5a16ba4d7666f8995e",
-  "files": 50,
-  "built": "2026-12-24"
+  "size": 4028272,
+  "sha": "65582752cce33cc839414f363fe5cbe7c25602a9",
+  "files": 49,
+  "built": "2026-12-25"
  },
  {
   "hero": 93,
   "skin": 4,
   "name": "Moskov / Yasha",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/moskov_03.zip",
-  "size": 3378230,
-  "sha": "55b15685341f5aeb2b67bced50dc863f52316f74",
-  "files": 43,
-  "built": "2026-12-24"
+  "size": 3525584,
+  "sha": "ba47ea9020d871d893050075ef896f940933f10e",
+  "files": 47,
+  "built": "2026-12-25"
  },
  {
   "hero": 93,
   "skin": 5,
   "name": "Moskov / Javelin Champion",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/moskov_04.zip",
-  "size": 3658128,
-  "sha": "a03d4c919e158a9406982529ba3fb01812f870b6",
-  "files": 51,
-  "built": "2026-12-24"
+  "size": 3659102,
+  "sha": "1fd7466b2f1e95e2c2a64f2bf9f8db09532259ba",
+  "files": 50,
+  "built": "2026-12-25"
  },
  {
   "hero": 93,
   "skin": 6,
   "name": "Moskov / Twilight Dragon",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/moskov_05.zip",
-  "size": 15781416,
-  "sha": "8bcd35072970431bed4555f7530ab95f374d904c",
-  "files": 63,
-  "built": "2026-12-24"
+  "size": 15757964,
+  "sha": "8f457d4cddcc2e24b6e1865c87586eafa6dfcc10",
+  "files": 62,
+  "built": "2026-12-25"
  },
  {
   "hero": 93,
   "skin": 7,
   "name": "Moskov / Decapitator",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/moskov_06.zip",
-  "size": 2752145,
-  "sha": "8e5d943d6e9f309d6894c4782ec32e6e53931dec",
-  "files": 43,
-  "built": "2026-12-24"
+  "size": 2878145,
+  "sha": "b9e12e04870764d5d26083e589b7a44ba788ddea",
+  "files": 47,
+  "built": "2026-12-25"
  },
  {
   "hero": 93,
   "skin": 8,
   "name": "Moskov / Blood Spear",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/moskov_07.zip",
-  "size": 8161924,
-  "sha": "0a8b96f530dd26f781e5c03d4af7ed73d97c45de",
-  "files": 45,
-  "built": "2026-12-24"
+  "size": 8287294,
+  "sha": "9fede3d566f7ac73244cd46a27aa4c26485e1c02",
+  "files": 49,
+  "built": "2026-12-25"
  },
  {
   "hero": 93,
   "skin": 9,
   "name": "Moskov / Doom Incarnate",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/moskov_08.zip",
-  "size": 11837414,
-  "sha": "a6476e2a88e73287d61fa30f16bb8d3fbf59c0ff",
-  "files": 66,
-  "built": "2026-12-24"
+  "size": 11814502,
+  "sha": "efbc371ec5d1dcf59bf878e1b4792d6bd34fdd92",
+  "files": 65,
+  "built": "2026-12-25"
  },
  {
   "hero": 93,
   "skin": 10,
   "name": "Moskov / Violet Spear",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/moskov_09.zip",
-  "size": 5436153,
-  "sha": "bd94114d6d613e49cd585ddf7c71cbe190a0695f",
-  "files": 44,
-  "built": "2026-12-24"
+  "size": 5561625,
+  "sha": "010dc77478b61d93f16bae79adc37331773449bf",
+  "files": 48,
+  "built": "2026-12-25"
  },
  {
   "hero": 93,
   "skin": 11,
   "name": "Moskov / Infernal Wyrmlord",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/moskov_10.zip",
-  "size": 19809206,
-  "sha": "ec15872e30443a8774a51cf723bcf40b43e1e161",
+  "size": 19786261,
+  "sha": "df49c8ded5af6f056f9388be13671f8109b059d6",
   "files": 76,
-  "built": "2026-12-24"
+  "built": "2026-12-25"
  },
  {
   "hero": 93,
   "skin": 12,
   "name": "Moskov / Harbinger of Chaos",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/moskov_11.zip",
-  "size": 17003095,
-  "sha": "27c262c831fa3efba18a790a407a543fefe45edb",
-  "files": 66,
-  "built": "2026-12-24"
+  "size": 16979397,
+  "sha": "64394e7a3296a53c04941ae6dec0002867737197",
+  "files": 65,
+  "built": "2026-12-25"
  },
  {
   "hero": 72,
   "skin": 2,
   "name": "Khufra / Desert Owl",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/munaiyi_01.zip",
-  "size": 1924862,
-  "sha": "c4aec3d43412548689c0c13f98be0d53d7a27786",
-  "files": 10,
-  "built": "2026-12-24"
+  "size": 1901799,
+  "sha": "7ba393622b88dbc90b78faa62f2fc0d91d2cc051",
+  "files": 9,
+  "built": "2026-12-25"
  },
  {
   "hero": 72,
   "skin": 3,
   "name": "Khufra / Apophis",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/munaiyi_02.zip",
-  "size": 3833811,
-  "sha": "070a0dce939b08007f53715969ebc7e732677f5f",
-  "files": 33,
-  "built": "2026-12-24"
+  "size": 3928534,
+  "sha": "072c9452e021831c47ff3a35dc7020715daeb9a6",
+  "files": 35,
+  "built": "2026-12-25"
  },
  {
   "hero": 72,
   "skin": 4,
   "name": "Khufra / Gentleman Thief",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/munaiyi_03.zip",
-  "size": 2326807,
-  "sha": "ca352b1bded9d87bd03fb0f5ae373bdb69028779",
-  "files": 34,
-  "built": "2026-12-24"
+  "size": 2334951,
+  "sha": "b86d54755e64e9391ba64f479c40ad5875442195",
+  "files": 33,
+  "built": "2026-12-25"
  },
  {
   "hero": 72,
   "skin": 5,
   "name": "Khufra / Volcanic Overlord",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/munaiyi_04.zip",
-  "size": 12522065,
-  "sha": "babf07437a6f4015f90e791687e0f4658b9d898c",
-  "files": 43,
-  "built": "2026-12-24"
+  "size": 12499861,
+  "sha": "c59530b28e12b95020a6c1caf3ee645b287cc966",
+  "files": 42,
+  "built": "2026-12-25"
  },
  {
   "hero": 72,
   "skin": 6,
   "name": "Khufra / Dreadful Clown",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/munaiyi_05.zip",
-  "size": 5418135,
-  "sha": "5da4f40f79d9df172eb63b416bf3ffee82421ac5",
-  "files": 33,
-  "built": "2026-12-24"
+  "size": 5593514,
+  "sha": "c0d58023baf8fbaa051b3575516672d684fda8c9",
+  "files": 35,
+  "built": "2026-12-25"
  },
  {
   "hero": 72,
   "skin": 7,
   "name": "Khufra / Iron Hook",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/munaiyi_06.zip",
-  "size": 4775413,
-  "sha": "7db65c6c75d1de6f6e1fe9779727dfe7ece622c6",
-  "files": 33,
-  "built": "2026-12-24"
+  "size": 4752979,
+  "sha": "30b8b4c561e98ad4ee97294cb671f6d05c48f598",
+  "files": 32,
+  "built": "2026-12-25"
  },
  {
   "hero": 72,
   "skin": 8,
   "name": "Khufra / Cursed Scroll",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/munaiyi_07.zip",
-  "size": 5926082,
-  "sha": "c39779e6988cbb752815516d94ad22e2b6e1af49",
-  "files": 35,
-  "built": "2026-12-24"
+  "size": 5903605,
+  "sha": "983b3b10b3c5203b2c4b126ead3b314c05670ece",
+  "files": 34,
+  "built": "2026-12-25"
  },
  {
   "hero": 72,
   "skin": 9,
   "name": "Khufra / Count of Curses",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/munaiyi_08.zip",
-  "size": 3781303,
-  "sha": "2a935c5e80f8a722e75da3fafab9fb631caf71bc",
-  "files": 33,
-  "built": "2026-12-24"
+  "size": 3876580,
+  "sha": "074a231f070e9cf65bbf2625a78c1435c3cb8f4c",
+  "files": 35,
+  "built": "2026-12-25"
  },
  {
   "hero": 94,
   "skin": 2,
   "name": "Nana / Clockwork Maid",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/nana_01.zip",
-  "size": 1724669,
-  "sha": "3aab371e5f3c79ee93eddd0d036a979f014dce9f",
-  "files": 7,
-  "built": "2026-12-24"
+  "size": 1693106,
+  "sha": "0153472e548d34161ab43a2733277253f5f7451b",
+  "files": 6,
+  "built": "2026-12-25"
  },
  {
   "hero": 94,
   "skin": 3,
   "name": "Nana / Graveyard Party",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/nana_02.zip",
-  "size": 2474539,
-  "sha": "d1bde8013965561c101202082fa57ad1c371b32c",
-  "files": 7,
-  "built": "2026-12-24"
+  "size": 2441938,
+  "sha": "b2b09b5fe292fcbef18d56a4e97b71045e14d865",
+  "files": 6,
+  "built": "2026-12-25"
  },
  {
   "hero": 94,
   "skin": 4,
   "name": "Nana / Slumber Party",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/nana_03.zip",
-  "size": 3648427,
-  "sha": "e3695c2d69e36cc0655a657401932e6cbc2368d5",
-  "files": 23,
-  "built": "2026-12-24"
+  "size": 3695272,
+  "sha": "3d94c3b5926f4f707ec9c3c0b8c11349fe5629ee",
+  "files": 25,
+  "built": "2026-12-25"
  },
  {
   "hero": 94,
   "skin": 5,
   "name": "Nana / Wind Fairy",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/nana_04.zip",
-  "size": 3774169,
-  "sha": "6793af4e2bd168c781cd7722698686b7ddeddcbe",
-  "files": 24,
-  "built": "2026-12-24"
+  "size": 3819254,
+  "sha": "aca49db94fab8b8aa3db980f510c92bb9b0c6471",
+  "files": 26,
+  "built": "2026-12-25"
  },
  {
   "hero": 94,
   "skin": 6,
   "name": "Nana / Mecha Baby",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/nana_05.zip",
-  "size": 6642223,
-  "sha": "8754f699a36e50d70e90d6c0ceead53bfdb36922",
-  "files": 33,
-  "built": "2026-12-24"
+  "size": 6691796,
+  "sha": "2740d007814f67dcc02288193b709f96bb7f9c9a",
+  "files": 38,
+  "built": "2026-12-25"
  },
  {
   "hero": 94,
   "skin": 12,
   "name": "Nana / Summer Fun",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/nana_06.zip",
-  "size": 4252753,
-  "sha": "c2a6efda84d80cdcba3a6819f5b1f7f5e9bd4799",
-  "files": 28,
-  "built": "2026-12-24"
+  "size": 4281700,
+  "sha": "1e852e492031146a1b755be99eed47f03ff7992c",
+  "files": 30,
+  "built": "2026-12-25"
  },
  {
   "hero": 94,
   "skin": 8,
   "name": "Nana / Aqua Pura",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/nana_07.zip",
-  "size": 13200429,
-  "sha": "f4adf35954bb4c12b9ba5327e9ef47cf9a0d6e36",
-  "files": 47,
-  "built": "2026-12-24"
+  "size": 13167779,
+  "sha": "5414e7da85d51caf769f4f965c22cc4ca440c68c",
+  "files": 46,
+  "built": "2026-12-25"
  },
  {
   "hero": 94,
   "skin": 9,
   "name": "Nana / Cyclone Clash",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/nana_08.zip",
-  "size": 6844060,
-  "sha": "796010486b9141576f07513a1293a3722beddc0c",
-  "files": 32,
-  "built": "2026-12-24"
+  "size": 7175250,
+  "sha": "e0ee38409c3ec2d7a52a9990c9caeb5df3d98de4",
+  "files": 35,
+  "built": "2026-12-25"
  },
  {
   "hero": 94,
   "skin": 10,
   "name": "Nana / Mistbender Nana",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/nana_09.zip",
-  "size": 14694752,
-  "sha": "58ee07d00169749e852e34c30a070c1e756c9ef6",
-  "files": 53,
-  "built": "2026-12-24"
+  "size": 14662410,
+  "sha": "86c0cb252cdbf56f6d389176f944302ae24cd8ee",
+  "files": 52,
+  "built": "2026-12-25"
  },
  {
   "hero": 94,
   "skin": 13,
   "name": "Nana / Stardust Dreamer",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/nana_11.zip",
-  "size": 15720313,
-  "sha": "c725c1e17aa0fc34d1e3ef53bbb8bc6b6395aad8",
-  "files": 49,
-  "built": "2026-12-24"
+  "size": 15688881,
+  "sha": "bd79acd30952f0bfe2161c6fcc405aa6cf8ffe15",
+  "files": 48,
+  "built": "2026-12-25"
  },
  {
   "hero": 120,
   "skin": 2,
   "name": "Valir / Pale Flame",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/newfiremagic_01.zip",
-  "size": 1939858,
-  "sha": "d22119c2526a685a49ccb7b421b8c9c526f05e6c",
-  "files": 6,
-  "built": "2026-12-24"
+  "size": 1907003,
+  "sha": "65812ae195d1b75c42fcb9325c9165b9ea39c24b",
+  "files": 5,
+  "built": "2026-12-25"
  },
  {
   "hero": 120,
   "skin": 3,
   "name": "Valir / Shikigami Summoner",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/newfiremagic_02.zip",
-  "size": 4234524,
-  "sha": "aa5aa4ec551bbd3f18c4bea5e89bec525f2884bc",
-  "files": 28,
-  "built": "2026-12-24"
+  "size": 4494969,
+  "sha": "54e4cd85283c6a395da9fad329f1124235e8f2f3",
+  "files": 31,
+  "built": "2026-12-25"
  },
  {
   "hero": 120,
   "skin": 4,
   "name": "Valir / Dictator",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/newfiremagic_03.zip",
-  "size": 3669493,
-  "sha": "30697dfac98975e4a48693a5d2444f8865de58b5",
-  "files": 29,
-  "built": "2026-12-24"
+  "size": 3858611,
+  "sha": "f113b2bf1545e3f969efac058d55233a2ab8d453",
+  "files": 32,
+  "built": "2026-12-25"
  },
  {
   "hero": 120,
   "skin": 5,
   "name": "Valir / Draconic Flame",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/newfiremagic_04.zip",
-  "size": 6799371,
-  "sha": "f7200fb51f186bbdb0abdff4362106b8302e3979",
-  "files": 34,
-  "built": "2026-12-24"
+  "size": 8330385,
+  "sha": "ad1f4d43bb888c53c558fe11d6d5d45b8db76531",
+  "files": 40,
+  "built": "2026-12-25"
  },
  {
   "hero": 120,
   "skin": 6,
   "name": "Valir / Demonlord",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/newfiremagic_05.zip",
-  "size": 7020952,
-  "sha": "a2cbdd43ac93879c1fb7cf82b2d8c26cf5a30739",
-  "files": 47,
-  "built": "2026-12-24"
+  "size": 11137578,
+  "sha": "ebe6f25767e869b90a723519a1315d2f4bc40fb6",
+  "files": 55,
+  "built": "2026-12-25"
  },
  {
   "hero": 120,
   "skin": 7,
   "name": "Valir / Infernal Blaze",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/newfiremagic_06.zip",
-  "size": 13331825,
-  "sha": "3d9c582161e6d52f80975a42b187c0af24bd0050",
-  "files": 50,
-  "built": "2026-12-24"
+  "size": 15176107,
+  "sha": "ee73b3046b2c4f85779fe789e921d6f985b0c293",
+  "files": 59,
+  "built": "2026-12-25"
  },
  {
   "hero": 120,
   "skin": 8,
   "name": "Valir / Phoenix Ikki",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/newfiremagic_07.zip",
-  "size": 10098430,
-  "sha": "f2f1b1b741511417a83fe4a723b419dc6d80090d",
-  "files": 41,
-  "built": "2026-12-24"
+  "size": 14986810,
+  "sha": "7c494df60e6a9d9080e4c4183fe18e7f89ebde8e",
+  "files": 50,
+  "built": "2026-12-25"
  },
  {
   "hero": 120,
   "skin": 9,
   "name": "Valir / Leo Ikki",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/newfiremagic_08.zip",
-  "size": 12262412,
-  "sha": "5cc11959b0a36bd3a79f47cdc1b27f859be2dcc8",
-  "files": 45,
-  "built": "2026-12-24"
+  "size": 16333098,
+  "sha": "ceefe220c0095c64d1d6fd554e82aaa11a2915bf",
+  "files": 54,
+  "built": "2026-12-25"
  },
  {
   "hero": 120,
   "skin": 11,
   "name": "Valir / Arcane Seeker",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/newfiremagic_09.zip",
-  "size": 2922609,
-  "sha": "e80aaeceb9290040015533c59ade2d531be0c998",
-  "files": 39,
-  "built": "2026-12-24"
+  "size": 3104279,
+  "sha": "51a4cbc6d99556587b92ffebf222a9fc7ac8b962",
+  "files": 42,
+  "built": "2026-12-25"
  },
  {
   "hero": 120,
   "skin": 10,
   "name": "Valir / Kyo Kusanagi",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/newfiremagic_10.zip",
-  "size": 9164544,
-  "sha": "4bd59703b2d00a39dfd4c8b0f1f0b9b82a71c953",
-  "files": 48,
-  "built": "2026-12-24"
+  "size": 12337091,
+  "sha": "043fe531ce5ce1e490d415880d45ce71bc08235d",
+  "files": 57,
+  "built": "2026-12-25"
  },
  {
   "hero": 120,
   "skin": 12,
   "name": "Valir / Ember Gaze",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/newfiremagic_11.zip",
-  "size": 8546970,
-  "sha": "1a6cbf3c80ef360131b94b0b05295f395247ffa7",
-  "files": 37,
-  "built": "2026-12-24"
+  "size": 10308299,
+  "sha": "e7a5b88eb28d6b4fff5449e6b4d1593c4c531bbb",
+  "files": 42,
+  "built": "2026-12-25"
  },
  {
   "hero": 19,
   "skin": 2,
   "name": "Belerick / Tiger's Claw",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/newshuren_01.zip",
-  "size": 1335103,
-  "sha": "d9505a4f4af6e9901302ed93658ee2018a9e9d08",
-  "files": 6,
-  "built": "2026-12-24"
+  "size": 1312826,
+  "sha": "c50d068440800c7c4665a792b343a55c74967608",
+  "files": 5,
+  "built": "2026-12-25"
  },
  {
   "hero": 19,
   "skin": 3,
   "name": "Belerick / Torch Guardian",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/newshuren_02.zip",
-  "size": 4069993,
-  "sha": "c6db2dc7aac7c3b12f31249c24ecd3ff01794fad",
-  "files": 30,
-  "built": "2026-12-24"
+  "size": 4155317,
+  "sha": "e7b7e1ed4c491740a69296173da8700d8124c664",
+  "files": 32,
+  "built": "2026-12-25"
  },
  {
   "hero": 19,
