@@ -5623,10 +5623,6 @@
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mike_12.zip",
 "size": 24423596
 },
-"b623d9e425d52ec46117e5f9135dccde5fbc7f60": {
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kaijiacike_02.zip",
-"size": 14953919
-},
 "de5f4aa4a5b30156f7da949425430af90fd68976": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/lukas_02.zip",
 "size": 21725500
@@ -5666,5 +5662,9 @@
 "401db332d758a2c5abebb4c553cd29a2a1ce2b25": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/blackdragon_04.zip",
 "size": 25062169
+},
+"314c2e77644de8abf6978f76dabcf3730fc5be22": {
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kaijiacike_02.zip",
+"size": 14956929
 }
 }
