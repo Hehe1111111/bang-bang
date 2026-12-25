@@ -5643,10 +5643,6 @@
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/blackdragon_04.zip",
 "size": 25061470
 },
-"cc42ea3b5770643956952b9fd8560708e382471d": {
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/xavier_02.zip",
-"size": 14540760
-},
 "5eab57c75cf0a72951a53f8ad8a85812943b71e9": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/lee_04.zip",
 "size": 15229259
@@ -5666,5 +5662,9 @@
 "1684f76836faf859191b34ef507a94445f2f8260": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/feilun_10.zip",
 "size": 15054981
+},
+"0d762307b81d378439b3bc1fc3f85e818a30aff2": {
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/xavier_02.zip",
+"size": 14541725
 }
 }
