@@ -4175,10 +4175,6 @@
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mike_11.zip",
 "size": 13850182
 },
-"2ee93e603f496cc31d5c5e388bb6b3998bfc6d26": {
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mike_12.zip",
-"size": 24281839
-},
 "d859d61a3692a8602c5dec6bc056da8aa21b9d5c": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/minotaur_01.zip",
 "size": 1239581
@@ -5347,10 +5343,6 @@
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/xavier_01.zip",
 "size": 7466616
 },
-"0b66ec068b84246d103a17262046c2fd77e9439d": {
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/xavier_02.zip",
-"size": 14378325
-},
 "0745ca38bbc186a214df2b5c83a825823c238315": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/xavier_03.zip",
 "size": 3964879
@@ -5666,5 +5658,13 @@
 "1e52a3330712669d516e9ac0408ac405ebd0b9ef": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/zhuxin_04.zip",
 "size": 15221947
+},
+"d88150c3cf54ffb79b7a3889c743a840080b2adb": {
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/xavier_02.zip",
+"size": 13932275
+},
+"67fd201eccb97905b80c994cafe35901567b12ab": {
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mike_12.zip",
+"size": 24213521
 }
 }
