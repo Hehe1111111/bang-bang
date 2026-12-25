@@ -2559,10 +2559,6 @@
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/cowboy_11.zip",
 "size": 10369251
 },
-"c8fb611ae4a00274980017cec76d4d7d0ad2d52c": {
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/cowboy_12.zip",
-"size": 21229326
-},
 "6093aa7832e4c29893975964470bd8513d1ad869": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/desertwarrior_01.zip",
 "size": 1377263
@@ -4275,10 +4271,6 @@
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/moskov_09.zip",
 "size": 5561570
 },
-"6fdc6edd2e7fb023a1f4d3834ad050c4f01e4695": {
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/moskov_10.zip",
-"size": 20153294
-},
 "0842d03c465a4f3f5a216351520cfc899f0c570a": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/moskov_11.zip",
 "size": 17263358
@@ -4782,10 +4774,6 @@
 "1121b7490b64524cb7d782ed5b493f386b0d28fe": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/rider_05.zip",
 "size": 11776123
-},
-"49d22c2d6b19574a637f406bb883606cf1533bef": {
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/rider_06.zip",
-"size": 11670469
 },
 "ff9f624926d746c4041321dd625de9c8956affe9": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/rider_07.zip",
@@ -5666,5 +5654,17 @@
 "b7c3ea7d5f98b7fd70ebd53c4c2edff707c16b0c": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mike_12.zip",
 "size": 24216702
+},
+"9b01b505d66ca4660b7abfe15c19e7cf3d87c7e6": {
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/cowboy_12.zip",
+"size": 21136718
+},
+"125d5247e885e4f5ac75b7199b0488a7fbc3d1c2": {
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/moskov_10.zip",
+"size": 20153434
+},
+"d530c2218d93f2a4124e0ee6a861a6d638dc56cc": {
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/rider_06.zip",
+"size": 11244408
 }
 }
