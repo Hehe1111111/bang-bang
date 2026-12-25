@@ -5651,10 +5651,6 @@
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/rider_06.zip",
 "size": 11244408
 },
-"2d5cca573682b2bd140a040785c96364c7a3edf7": {
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/xavier_02.zip",
-"size": 13930110
-},
 "313c898503ab2eae3839a91ff0f8f9257e7034a7": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/cowboy_12.zip",
 "size": 21148384
@@ -5666,5 +5662,9 @@
 "4849778177440c00ed3641654f28527453c4344e": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/blackdragon_04.zip",
 "size": 25056439
+},
+"ece4c9e86b6f4bcabd624de8ca5687578923cebc": {
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/xavier_02.zip",
+"size": 14541076
 }
 }
