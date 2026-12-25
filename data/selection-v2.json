@@ -3675,10 +3675,6 @@
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/kaijiacike_01.zip",
 "size": 3970546
 },
-"41b582def18955678bcfcb55fc010f20eb7955cc": {
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kaijiacike_02.zip",
-"size": 14947361
-},
 "1daee20e126c51dfde68ec452a2d1bf6412b9f59": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kaijiacike_04.zip",
 "size": 12122134
@@ -3890,10 +3886,6 @@
 "d87e960268a3d6abb7e675306672e6003a00b3a4": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/lee_03.zip",
 "size": 4277879
-},
-"a8c597df444f841f59a5273abd5a12e85cdec893": {
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/lee_04.zip",
-"size": 15228108
 },
 "ef890d6927feb8d9a24400ffb946d91f7d397268": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/lee_05.zip",
@@ -5659,12 +5651,20 @@
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mike_12.zip",
 "size": 24423596
 },
-"4849778177440c00ed3641654f28527453c4344e": {
+"a44aad4bf6d0758d1635b97b051708e0aa3720bd": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/blackdragon_04.zip",
-"size": 25056439
+"size": 25061470
 },
-"ece4c9e86b6f4bcabd624de8ca5687578923cebc": {
+"cc42ea3b5770643956952b9fd8560708e382471d": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/xavier_02.zip",
-"size": 14541076
+"size": 14540760
+},
+"5eab57c75cf0a72951a53f8ad8a85812943b71e9": {
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/lee_04.zip",
+"size": 15229259
+},
+"b623d9e425d52ec46117e5f9135dccde5fbc7f60": {
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kaijiacike_02.zip",
+"size": 14953919
 }
 }
