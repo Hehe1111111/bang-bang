@@ -2375,10 +2375,6 @@
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/chargingshooter_06.zip",
 "size": 8409378
 },
-"1d3a5342527dc25f33848dd3726bfbc598385260": {
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/chargingshooter_07.zip",
-"size": 14905580
-},
 "23e9e094ad4c175ce2dea6e969d2399ea3280b1e": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/chip_01.zip",
 "size": 3358275
@@ -5666,5 +5662,9 @@
 "03b4edfc5638739592055e49b0d43e2df0c3eeae": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/bbsheshou_03.zip",
 "size": 6415837
+},
+"e23ae142d68a517b1a9246d20d2d124b647bba9b": {
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/chargingshooter_07.zip",
+"size": 14080888
 }
 }
