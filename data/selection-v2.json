@@ -5647,18 +5647,6 @@
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/zhuxin_04.zip",
 "size": 15221947
 },
-"2739ab6b325f2c07ae8246319c5d16db2c43dc0d": {
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/xavier_02.zip",
-"size": 13933718
-},
-"b7c3ea7d5f98b7fd70ebd53c4c2edff707c16b0c": {
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mike_12.zip",
-"size": 24216702
-},
-"9b01b505d66ca4660b7abfe15c19e7cf3d87c7e6": {
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/cowboy_12.zip",
-"size": 21136718
-},
 "125d5247e885e4f5ac75b7199b0488a7fbc3d1c2": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/moskov_10.zip",
 "size": 20153434
@@ -5666,5 +5654,17 @@
 "d530c2218d93f2a4124e0ee6a861a6d638dc56cc": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/rider_06.zip",
 "size": 11244408
+},
+"2d5cca573682b2bd140a040785c96364c7a3edf7": {
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/xavier_02.zip",
+"size": 13930110
+},
+"6fc940422d5aaf43e826449ebe5cbecfedf01240": {
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/mike_12.zip",
+"size": 24109737
+},
+"313c898503ab2eae3839a91ff0f8f9257e7034a7": {
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/cowboy_12.zip",
+"size": 21148384
 }
 }
