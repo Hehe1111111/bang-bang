@@ -2004,10 +2004,10 @@
   "skin": 2,
   "name": "Sora / Azure Cloud",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/cirrus_01.zip",
-  "size": 5482962,
-  "sha": "47399c43d5f1c61bf4031db8862d30db1fb05154",
+  "size": 5483008,
+  "sha": "69240551c5b8a2f7e830dbe8971c98fc8d3ab017",
   "files": 7,
-  "built": "2026-12-25"
+  "built": "2026-12-26"
  },
  {
   "hero": 29,
@@ -5874,10 +5874,10 @@
   "skin": 2,
   "name": "Lukas / Ardent Roar",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/lukas_01.zip",
-  "size": 4658233,
-  "sha": "865cf7331676c74308aab44c1f69782d26803889",
+  "size": 4658778,
+  "sha": "188b161248105b3cd7a3ac7bf1f49dcdceed2b70",
   "files": 8,
-  "built": "2026-12-25"
+  "built": "2026-12-26"
  },
  {
   "hero": 81,
@@ -5894,10 +5894,10 @@
   "skin": 4,
   "name": "Lukas / Wildfang Reckoner",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/lukas_03.zip",
-  "size": 10117818,
-  "sha": "d37bcc1d1c65740ae9c2ca2947639769a08b85fa",
-  "files": 66,
-  "built": "2026-12-25"
+  "size": 11094621,
+  "sha": "8a9db8684d50e177f4db6dd8461dc97df143576f",
+  "files": 67,
+  "built": "2026-12-26"
  },
  {
   "hero": 88,

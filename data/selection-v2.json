@@ -2423,10 +2423,6 @@
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/cici_03.zip",
 "size": 13198913
 },
-"47399c43d5f1c61bf4031db8862d30db1fb05154": {
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/cirrus_01.zip",
-"size": 5482962
-},
 "235f973b8dcb96ec7c370924cb7552213486d181": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/claude_01.zip",
 "size": 2248929
@@ -3934,14 +3930,6 @@
 "d9639bb23af99fa7db3871790d81bd32d955fd40": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/longxi_05.zip",
 "size": 7956574
-},
-"865cf7331676c74308aab44c1f69782d26803889": {
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/lukas_01.zip",
-"size": 4658233
-},
-"d37bcc1d1c65740ae9c2ca2947639769a08b85fa": {
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/lukas_03.zip",
-"size": 10117818
 },
 "760eb19b53cfa63f74fff5a96826c9ec65f18f08": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/madierda_01.zip",
@@ -5666,5 +5654,17 @@
 "8e5e98e1baf93345699e93bceb2991ac363ba709": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/lukas_02.zip",
 "size": 21746239
+},
+"188b161248105b3cd7a3ac7bf1f49dcdceed2b70": {
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/lukas_01.zip",
+"size": 4658778
+},
+"8a9db8684d50e177f4db6dd8461dc97df143576f": {
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/lukas_03.zip",
+"size": 11094621
+},
+"69240551c5b8a2f7e830dbe8971c98fc8d3ab017": {
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/cirrus_01.zip",
+"size": 5483008
 }
 }
