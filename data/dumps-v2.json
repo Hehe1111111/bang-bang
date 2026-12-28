@@ -4624,70 +4624,70 @@
   "skin": 3,
   "name": "Johnson / S.A.B.E.R. Automata",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/johnson_02.zip",
-  "size": 9981617,
-  "sha": "edd406cfcb6e076cd50d75858696212cd4c0cc48",
-  "files": 69,
-  "built": "2026-12-25"
+  "size": 9747258,
+  "sha": "d0939722ce5a9ad19e9d3c1bc5e78ffb33bc4c17",
+  "files": 68,
+  "built": "2026-12-28"
  },
  {
   "hero": 62,
   "skin": 4,
   "name": "Johnson / Jeepney Racer",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/johnson_03.zip",
-  "size": 4262314,
-  "sha": "f6f8c88dcd60f31bb21357784ce65523ec76c3a5",
-  "files": 47,
-  "built": "2026-12-25"
+  "size": 4218426,
+  "sha": "ed76fc950a292b2bc4b8a1d56bd179508f15ee06",
+  "files": 44,
+  "built": "2026-12-28"
  },
  {
   "hero": 62,
   "skin": 5,
   "name": "Johnson / Wreck King",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/johnson_04.zip",
-  "size": 16494837,
-  "sha": "95811a77073687aaaec8dcce635b67c367295845",
-  "files": 56,
-  "built": "2026-12-25"
+  "size": 16498993,
+  "sha": "d690a38e8f3a10344795c1a1fe9f19bf83588afa",
+  "files": 55,
+  "built": "2026-12-28"
  },
  {
   "hero": 62,
   "skin": 6,
   "name": "Johnson / Death Ride",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/johnson_05.zip",
-  "size": 6264542,
-  "sha": "9d8593e0cc2a4d8ad577e26f0ea5e605373428d8",
-  "files": 46,
-  "built": "2026-12-25"
+  "size": 6220653,
+  "sha": "abc27c03fe6a8b35e6fd8ed61cc37417e27c42ce",
+  "files": 43,
+  "built": "2026-12-28"
  },
  {
   "hero": 62,
   "skin": 7,
   "name": "Johnson / Optimus Prime",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/johnson_06.zip",
-  "size": 14328097,
-  "sha": "af06ac605f67874945a6728a8b1e6ae79f671a0a",
-  "files": 119,
-  "built": "2026-12-25"
+  "size": 14329392,
+  "sha": "27577de93bee31e68423d28125970e8fd4031f51",
+  "files": 118,
+  "built": "2026-12-28"
  },
  {
   "hero": 62,
   "skin": 8,
   "name": "Johnson / Starblazer",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/johnson_07.zip",
-  "size": 5452897,
-  "sha": "facd49f92c7f8c994969df09b8391e8c2e06f5f0",
+  "size": 5452908,
+  "sha": "a078565a527941b124cd514fe9fe2d5ea54bd554",
   "files": 43,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 62,
   "skin": 9,
   "name": "Johnson / Sovereign of Realms",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/johnson_08.zip",
-  "size": 20189366,
-  "sha": "c92e6977366f4ab216be8e4c2b662610fbe4fc75",
-  "files": 65,
-  "built": "2026-12-25"
+  "size": 19836414,
+  "sha": "007aa26f67f96fe2970e9a48af4876aa5e26ae23",
+  "files": 60,
+  "built": "2026-12-28"
  },
  {
   "hero": 63,
@@ -4704,40 +4704,40 @@
   "skin": 3,
   "name": "Joy / Royal Protector",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/joy_03.zip",
-  "size": 4363503,
-  "sha": "54c6b45a923231822560799cfadf956b64368f56",
-  "files": 60,
-  "built": "2026-12-25"
+  "size": 4309800,
+  "sha": "059414ce86ea8e8bff37bc6b53ed65b9f89793f8",
+  "files": 57,
+  "built": "2026-12-28"
  },
  {
   "hero": 63,
   "skin": 7,
   "name": "Joy / Exostar Scout",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/joy_04.zip",
-  "size": 5121853,
-  "sha": "b120b75ee6ae2db76f78cb05f47ee6f15b8f1957",
-  "files": 62,
-  "built": "2026-12-25"
+  "size": 5068103,
+  "sha": "8ca4d915fccee753545b2a904163522aa745eb2b",
+  "files": 58,
+  "built": "2026-12-28"
  },
  {
   "hero": 63,
   "skin": 5,
   "name": "Joy / ONIC PH",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/joy_06.zip",
-  "size": 13205125,
-  "sha": "22ea679ffb29f4851da229329125e46ee88dc746",
-  "files": 66,
-  "built": "2026-12-25"
+  "size": 13207239,
+  "sha": "a63c45804fa4880509a34b6449df1e1b2f02c64c",
+  "files": 65,
+  "built": "2026-12-28"
  },
  {
   "hero": 63,
   "skin": 6,
   "name": "Joy / Badlands Scrapper",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/joy_07.zip",
-  "size": 4820299,
-  "sha": "70fa641322d18f5efbfb40ea9824d7ed26f9c97a",
-  "files": 61,
-  "built": "2026-12-25"
+  "size": 4766575,
+  "sha": "9674d812f55b6f85eaafeb1aaa5d38d9133a9501",
+  "files": 58,
+  "built": "2026-12-28"
  },
  {
   "hero": 3,
@@ -4754,90 +4754,90 @@
   "skin": 3,
   "name": "Aldous / Death",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/jubi_02.zip",
-  "size": 3079904,
-  "sha": "20012ad2b55845a09b4702ed7795d21b1eb6bd26",
+  "size": 3080188,
+  "sha": "b3d334df2f7d24bfbd29a050c0cd36793da451f0",
   "files": 26,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 3,
   "skin": 4,
   "name": "Aldous / The Insentient",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/jubi_03.zip",
-  "size": 2672470,
-  "sha": "18dbc53f96ce2859a2c8783b3f678ffd11c38ccf",
-  "files": 30,
-  "built": "2026-12-25"
+  "size": 2602065,
+  "sha": "3bd61d369dad453cc37b8122f2d23fb75ee44526",
+  "files": 27,
+  "built": "2026-12-28"
  },
  {
   "hero": 3,
   "skin": 5,
   "name": "Aldous / King of Supremacy",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/jubi_04.zip",
-  "size": 9298976,
-  "sha": "4906954d9e61b1ea932e9e901db594b38a4da73b",
+  "size": 9298619,
+  "sha": "1700cca6520571802449487da7cde8bbc62d8302",
   "files": 35,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 3,
   "skin": 6,
   "name": "Aldous / Blazing Force",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/jubi_05.zip",
-  "size": 8774143,
-  "sha": "95490f5dc2451ce199d5326a9c7bda22a740a064",
-  "files": 44,
-  "built": "2026-12-25"
+  "size": 8768084,
+  "sha": "dba2831d153d61d608fb6066951114aab3c805ff",
+  "files": 43,
+  "built": "2026-12-28"
  },
  {
   "hero": 3,
   "skin": 7,
   "name": "Aldous / Realm Watcher",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/jubi_06.zip",
-  "size": 9266261,
-  "sha": "6095f9f39c68b0c8e01d770990aeff58e4765bcb",
-  "files": 38,
-  "built": "2026-12-25"
+  "size": 9055598,
+  "sha": "be004e121de3da9b6d4409959b035ccd7115c658",
+  "files": 37,
+  "built": "2026-12-28"
  },
  {
   "hero": 3,
   "skin": 8,
   "name": "Aldous / Starscream",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/jubi_07.zip",
-  "size": 9705271,
-  "sha": "0b8696e284359fed4e2da12e6275cbb0f2f91d46",
-  "files": 48,
-  "built": "2026-12-25"
+  "size": 9796568,
+  "sha": "fc0b298c7481079f85db31d41c14b59444b05c61",
+  "files": 45,
+  "built": "2026-12-28"
  },
  {
   "hero": 3,
   "skin": 9,
   "name": "Aldous / Mistbender Aldous",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/jubi_08.zip",
-  "size": 16468723,
-  "sha": "a7b45cb11368393751b2c27b47e5ea6f103fcd51",
-  "files": 54,
-  "built": "2026-12-25"
+  "size": 16469800,
+  "sha": "486eb835e6234383f79ffa86d74d56a8a883cc08",
+  "files": 53,
+  "built": "2026-12-28"
  },
  {
   "hero": 3,
   "skin": 10,
   "name": "Aldous / Fathom Terror",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/jubi_09.zip",
-  "size": 4764603,
-  "sha": "eeb8f887d8f7ffc034bc39ff52a2d86a93afb7ed",
+  "size": 4764340,
+  "sha": "37610c81280958ab7a16e7be483ba26c0854339d",
   "files": 46,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 3,
   "skin": 12,
   "name": "Aldous / Oni Kabuto",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/jubi_10.zip",
-  "size": 18900056,
-  "sha": "2f8f5851f6db598e582535bfb119a7f74a2152c2",
-  "files": 53,
-  "built": "2026-12-25"
+  "size": 18560602,
+  "sha": "cafe23caa4e101ea99a757d5e7ca564b84196b79",
+  "files": 52,
+  "built": "2026-12-28"
  },
  {
   "hero": 98,
@@ -4854,30 +4854,30 @@
   "skin": 3,
   "name": "Novaria / Sugar Glaze",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/jufa_02.zip",
-  "size": 7416999,
-  "sha": "a120185e45ecf418e1f663498215c0e618a845f6",
-  "files": 42,
-  "built": "2026-12-25"
+  "size": 7408373,
+  "sha": "b5f8f24c080860b8cb2669e6323ed06471f3c673",
+  "files": 41,
+  "built": "2026-12-28"
  },
  {
   "hero": 98,
   "skin": 4,
   "name": "Novaria / Dragonsworn",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/jufa_03.zip",
-  "size": 13317290,
-  "sha": "af6124d58dad5d0ee5976da06222375326b4c572",
-  "files": 50,
-  "built": "2026-12-25"
+  "size": 13324709,
+  "sha": "ba5c8fc6ce8290d059542aaf16a3cdce078eb0a3",
+  "files": 49,
+  "built": "2026-12-28"
  },
  {
   "hero": 98,
   "skin": 5,
   "name": "Novaria / Lunar Scion",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/jufa_04.zip",
-  "size": 6880824,
-  "sha": "76d663fb19b591efc0fe53edea305d86a742c469",
+  "size": 6880835,
+  "sha": "9163f4c60fa6f39d45d558d73c387342e3f7de88",
   "files": 40,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 64,
@@ -4894,40 +4894,40 @@
   "skin": 4,
   "name": "Julian / Megumi Fushiguro",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/julian_02.zip",
-  "size": 10260169,
-  "sha": "a08be77ca59aab0975a35bec26a8a08e2095dcc3",
-  "files": 76,
-  "built": "2026-12-25"
+  "size": 10390386,
+  "sha": "a853c7e3bab4a7f0c933722f38a67353496e4af9",
+  "files": 73,
+  "built": "2026-12-28"
  },
  {
   "hero": 64,
   "skin": 8,
   "name": "Julian / Meowkin Tracker",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/julian_05.zip",
-  "size": 9541033,
-  "sha": "9c5eef7adaaa607ab1400601e941e852a1c2a103",
-  "files": 63,
-  "built": "2026-12-25"
+  "size": 9540740,
+  "sha": "1622d31e8f942e185db92241c8f50a2cab49821b",
+  "files": 62,
+  "built": "2026-12-28"
  },
  {
   "hero": 64,
   "skin": 5,
   "name": "Julian / Kurapika",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/julian_06.zip",
-  "size": 13451002,
-  "sha": "020608581ba1b3e1e4fe6daf5703755967dec13d",
-  "files": 80,
-  "built": "2026-12-25"
+  "size": 13625672,
+  "sha": "e5d5b756395e07e7b5033c862926b8d34c1f4625",
+  "files": 78,
+  "built": "2026-12-28"
  },
  {
   "hero": 64,
   "skin": 2,
   "name": "Julian / Itachi Uchiha",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/julian_08.zip",
-  "size": 16517567,
-  "sha": "6a201dfa3f33eb35a07091dde044580a553f0e30",
-  "files": 83,
-  "built": "2026-12-25"
+  "size": 16536470,
+  "sha": "670a98cd1d05c09ed5df50c9c7a03b6366219619",
+  "files": 81,
+  "built": "2026-12-28"
  },
  {
   "hero": 65,
@@ -4944,60 +4944,60 @@
   "skin": 3,
   "name": "Kadita / White Robin",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/kadita_02.zip",
-  "size": 4453084,
-  "sha": "96f2f633ecee15362c34c19fbe039c48be6fe19d",
-  "files": 33,
-  "built": "2026-12-25"
+  "size": 4337940,
+  "sha": "e2763dda43f5a4582db9d8e86355e91a2b485a71",
+  "files": 30,
+  "built": "2026-12-28"
  },
  {
   "hero": 65,
   "skin": 7,
   "name": "Kadita / Anthem of Tides",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/kadita_03.zip",
-  "size": 5293098,
-  "sha": "d1873a1466828ee8a9cda963d9dbff622b2f607e",
+  "size": 5293369,
+  "sha": "dbe158119b8842b80f763de026240d5169e975f2",
   "files": 33,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 65,
   "skin": 4,
   "name": "Kadita / Hydromancer",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/kadita_04.zip",
-  "size": 4414633,
-  "sha": "faa3ba1cc8710c299f39c460c97a47843855af54",
-  "files": 33,
-  "built": "2026-12-25"
+  "size": 4299539,
+  "sha": "a69449ddee5c38e5a4d87441eefb96463ac6a091",
+  "files": 30,
+  "built": "2026-12-28"
  },
  {
   "hero": 65,
   "skin": 5,
   "name": "Kadita / Heart of the Sea",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kadita_05.zip",
-  "size": 7522646,
-  "sha": "c873d999ad546c8cfe9061df5252e80c7fb88df3",
-  "files": 35,
-  "built": "2026-12-25"
+  "size": 7410194,
+  "sha": "1ac71012b565d5d82790c25bf859163b0cd04006",
+  "files": 31,
+  "built": "2026-12-28"
  },
  {
   "hero": 65,
   "skin": 6,
   "name": "Kadita / Maiden of the Tide",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/kadita_06.zip",
-  "size": 7133803,
-  "sha": "37cf07d14b35465dac0535a1513e664168cb4e60",
-  "files": 35,
-  "built": "2026-12-25"
+  "size": 7136193,
+  "sha": "f90ad5ad858a4309e3496c324b51171ad7a480a7",
+  "files": 34,
+  "built": "2026-12-28"
  },
  {
   "hero": 65,
   "skin": 8,
   "name": "Kadita / Katara",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kadita_07.zip",
-  "size": 15388220,
-  "sha": "849c04796455d9c32926bf5013342fdfad0cc007",
-  "files": 53,
-  "built": "2026-12-25"
+  "size": 15371890,
+  "sha": "b7fb072a0287b3dc10bf5ca9473ab2a03776011d",
+  "files": 52,
+  "built": "2026-12-28"
  },
  {
   "hero": 66,
@@ -5014,100 +5014,100 @@
   "skin": 3,
   "name": "Kagura / Cherry Witch",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/kagura_02.zip",
-  "size": 7887433,
-  "sha": "953f83c891a1d0d0a247935541007f30e13e7420",
+  "size": 7887681,
+  "sha": "750f3e7c6e3a6e8c698d3aad661e3cdc974f398b",
   "files": 32,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 66,
   "skin": 4,
   "name": "Kagura / Summer Festival",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kagura_03.zip",
-  "size": 3955616,
-  "sha": "544189b17634b53514873800ddce3658955a63f9",
-  "files": 33,
-  "built": "2026-12-25"
+  "size": 3935712,
+  "sha": "5f3db7c0d2973fa6d36826c33021b63add932e0f",
+  "files": 31,
+  "built": "2026-12-28"
  },
  {
   "hero": 66,
   "skin": 5,
   "name": "Kagura / Dragon Maiden",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kagura_04.zip",
-  "size": 11901839,
-  "sha": "0d0285284c8010d2935296caa02249902b2d7137",
-  "files": 43,
-  "built": "2026-12-25"
+  "size": 11902459,
+  "sha": "0334c69381eab308128ab7dc7c67a8a396228fb1",
+  "files": 42,
+  "built": "2026-12-28"
  },
  {
   "hero": 66,
   "skin": 6,
   "name": "Kagura / Rainy Walk",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/kagura_05.zip",
-  "size": 3170778,
-  "sha": "9195f1a57d7c6679ec9655c5ae8a903ddf6827ed",
+  "size": 3171020,
+  "sha": "ceb5cfea2364064b378def18e194865ea656d297",
   "files": 31,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 66,
   "skin": 7,
   "name": "Kagura / Water Lily",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kagura_06.zip",
-  "size": 17259339,
-  "sha": "21bbfc1c4663197e9523558d7c3ac3e9e3dbfaa6",
-  "files": 43,
-  "built": "2026-12-25"
+  "size": 17201937,
+  "sha": "77c0a850058762da969eb9889f49d83eb224e773",
+  "files": 42,
+  "built": "2026-12-28"
  },
  {
   "hero": 66,
   "skin": 8,
   "name": "Kagura / Exorcist Kagura",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kagura_07.zip",
-  "size": 20046811,
-  "sha": "e6ffc1f995637933e2b8f52e438edbbd951c127c",
-  "files": 47,
-  "built": "2026-12-25"
+  "size": 20042966,
+  "sha": "7f6612dedd46a044f66aa69e831478f5d2ed4a67",
+  "files": 46,
+  "built": "2026-12-28"
  },
  {
   "hero": 66,
   "skin": 9,
   "name": "Kagura / Beyond the Clouds Kagura",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kagura_08.zip",
-  "size": 16192037,
-  "sha": "dbb25e9ee7ecf3c52a759795ac6d512d9bce8a0a",
-  "files": 42,
-  "built": "2026-12-25"
+  "size": 16181109,
+  "sha": "cee0338fd315d3f04b06522283136b29be38416a",
+  "files": 41,
+  "built": "2026-12-28"
  },
  {
   "hero": 66,
   "skin": 10,
   "name": "Kagura / Jade Blossom",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kagura_09.zip",
-  "size": 6898970,
-  "sha": "564f8d73b1a08ca087cebb0a98641c5b85290d6a",
-  "files": 34,
-  "built": "2026-12-25"
+  "size": 6896662,
+  "sha": "c70575c306b4be8226e053a9fbcc5d494eeeb1de",
+  "files": 33,
+  "built": "2026-12-28"
  },
  {
   "hero": 66,
   "skin": 11,
   "name": "Kagura / Lady Parasol",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kagura_10.zip",
-  "size": 5880246,
-  "sha": "04124ca2a44b55fdbc8c4ebc45556f21f5c7992c",
+  "size": 5880950,
+  "sha": "d723092203a7f241db9327d362befad539f0c633",
   "files": 29,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 66,
   "skin": 12,
   "name": "Kagura / Feast of Eternity",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kagura_11.zip",
-  "size": 44621044,
-  "sha": "92103eef99c79f556ab59710ca42ce781281b8fb",
-  "files": 61,
-  "built": "2026-12-25"
+  "size": 43654216,
+  "sha": "67e2cff7d6f98de3e547bf053f8b0b0fd1448de2",
+  "files": 52,
+  "built": "2026-12-28"
  },
  {
   "hero": 113,
@@ -5124,20 +5124,20 @@
   "skin": 3,
   "name": "Suyou / Sasuke Uchiha",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kaijiacike_02.zip",
-  "size": 14956929,
-  "sha": "314c2e77644de8abf6978f76dabcf3730fc5be22",
-  "files": 72,
-  "built": "2026-12-25"
+  "size": 14976943,
+  "sha": "1a68040fb8916a919692330402f3b59669dc8844",
+  "files": 71,
+  "built": "2026-12-28"
  },
  {
   "hero": 113,
   "skin": 4,
   "name": "Suyou / Frostblade Duelist",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kaijiacike_04.zip",
-  "size": 12122134,
-  "sha": "1daee20e126c51dfde68ec452a2d1bf6412b9f59",
-  "files": 47,
-  "built": "2026-12-25"
+  "size": 12121287,
+  "sha": "3bcdbcb4a802093a9c1ee05b804ffeb822132497",
+  "files": 46,
+  "built": "2026-12-28"
  },
  {
   "hero": 23,
@@ -5154,30 +5154,30 @@
   "skin": 3,
   "name": "Carmilla / Magician Girl",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/kamila_02.zip",
-  "size": 3277142,
-  "sha": "83269b7c3f81543c191655eda478109eaa05ddaa",
+  "size": 3277392,
+  "sha": "4094c66c3ed10077acb2148680b320b1cc59daed",
   "files": 42,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 23,
   "skin": 4,
   "name": "Carmilla / Phantom Countess",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/kamila_03.zip",
-  "size": 4226890,
-  "sha": "061b2aec44c6e3962f095d6436c66308b05d9fca",
+  "size": 4227159,
+  "sha": "7efe66e79fc4bed0716eab554e08217e5987e13a",
   "files": 34,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 23,
   "skin": 5,
   "name": "Carmilla / Astral Arcana",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-5/kamila_04.zip",
-  "size": 7724351,
-  "sha": "a32184f6ca549bbcc8ecacdaad755e53c98e62cf",
-  "files": 47,
-  "built": "2026-12-25"
+  "size": 7710410,
+  "sha": "8c616c8dbf0888d46437c050b4cb17c1787fa212",
+  "files": 46,
+  "built": "2026-12-28"
  },
  {
   "hero": 27,
@@ -5194,10 +5194,10 @@
   "skin": 3,
   "name": "Chou / Dragon Boy",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/kongfu_02.zip",
-  "size": 7149051,
-  "sha": "de05f289f1817fb451139a2dfcd6aaa204f6f1f8",
-  "files": 35,
-  "built": "2026-12-25"
+  "size": 7088766,
+  "sha": "ab5e2268a9214885010703675a33798c9a25afd5",
+  "files": 31,
+  "built": "2026-12-28"
  },
  {
   "hero": 27,
@@ -10130,10 +10130,10 @@
   "skin": 12,
   "name": "Kagura / Feast of Eternity",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/kagura_11_t.zip",
-  "size": 44235858,
-  "sha": "f5f27193c564d171dc564f4eea6e2221c0034a1c",
-  "files": 53,
-  "built": "2026-12-25",
+  "size": 44005449,
+  "sha": "a642dd943c2b686d4296ee6540440d8250683ced",
+  "files": 51,
+  "built": "2026-12-28",
   "form": "t",
   "title": "Feast of Eternity",
   "stage": "Final form"
