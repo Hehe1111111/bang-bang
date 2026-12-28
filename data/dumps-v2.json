@@ -8094,90 +8094,90 @@
   "skin": 12,
   "name": "Selena / Silverbolt Raiko",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/selena_11.zip",
-  "size": 39992812,
-  "sha": "2cbb4c5b30c55844f7b4720869114a35dad79fa4",
-  "files": 78,
-  "built": "2026-12-25"
+  "size": 39564243,
+  "sha": "229aff6fd08103418e725990dd68b97bd2784670",
+  "files": 77,
+  "built": "2026-12-28"
  },
  {
   "hero": 108,
   "skin": 2,
   "name": "Saber / Golden Flash",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/shikongjianhao_01.zip",
-  "size": 2715121,
-  "sha": "795ec9d9fa5ed3cee218cef6f84e16bf35e9c8e2",
-  "files": 10,
-  "built": "2026-12-25"
+  "size": 2666632,
+  "sha": "e9c272834ca57906c9b0a3ff1ca830f00e4bd319",
+  "files": 7,
+  "built": "2026-12-28"
  },
  {
   "hero": 108,
   "skin": 3,
   "name": "Saber / Force Warrior",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/shikongjianhao_02.zip",
-  "size": 2297487,
-  "sha": "ca05bc3f0a5f06c1099ab57323caa091ea0ba66d",
+  "size": 2297992,
+  "sha": "72f25bf99d05f729a16974cb9c0ec86d8a8ecfe1",
   "files": 32,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 108,
   "skin": 4,
   "name": "Saber / Codename - Storm",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/shikongjianhao_03.zip",
-  "size": 29641325,
-  "sha": "5c28a379758477cb8514f1d3d7473888b5d98cba",
-  "files": 67,
-  "built": "2026-12-25"
+  "size": 29422754,
+  "sha": "4e41cf0f4f47f2fa039ac4e313bfeefb2a1225d3",
+  "files": 61,
+  "built": "2026-12-28"
  },
  {
   "hero": 108,
   "skin": 5,
   "name": "Saber / Fullmetal Ronin",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/shikongjianhao_04.zip",
-  "size": 2885941,
-  "sha": "d85ad6fac3bb6e504a987ccdcbfa3566afba5ae3",
+  "size": 2886189,
+  "sha": "5ec783a8158190649ea7cb08cf581dacd79caf01",
   "files": 31,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 108,
   "skin": 6,
   "name": "Saber / S.A.B.E.R. Regulator",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/shikongjianhao_05.zip",
-  "size": 5694620,
-  "sha": "5e353c2175a4162e913cff34be61cd124be17667",
-  "files": 47,
-  "built": "2026-12-25"
+  "size": 5613665,
+  "sha": "c7ba81687e353bb0567bc8436765e164c4162cfb",
+  "files": 45,
+  "built": "2026-12-28"
  },
  {
   "hero": 108,
   "skin": 7,
   "name": "Saber / Onimaru",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/shikongjianhao_06.zip",
-  "size": 10188282,
-  "sha": "78367bbfe64a6d7a571e471c8e63e35900d5bfd5",
-  "files": 52,
-  "built": "2026-12-25"
+  "size": 10028422,
+  "sha": "b76032134ad9bcd2334635c17e756e618c4be0d4",
+  "files": 50,
+  "built": "2026-12-28"
  },
  {
   "hero": 108,
   "skin": 8,
   "name": "Saber / Silver Edge",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/shikongjianhao_07.zip",
-  "size": 1613109,
-  "sha": "690bdba756c5cc235533a218c5a243a294c9277e",
-  "files": 10,
-  "built": "2026-12-25"
+  "size": 1564620,
+  "sha": "b806044c660152b71f2295f7b38adda5f3bd542e",
+  "files": 7,
+  "built": "2026-12-28"
  },
  {
   "hero": 108,
   "skin": 9,
   "name": "Saber / Iron Hound",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/shikongjianhao_08.zip",
-  "size": 8562019,
-  "sha": "805d6ec472c78d4ad506622168b5978dc3b6ed61",
-  "files": 34,
-  "built": "2026-12-25"
+  "size": 8546996,
+  "sha": "154c172e12972bfa9b17774bfb1327a6984bb89b",
+  "files": 33,
+  "built": "2026-12-28"
  },
  {
   "hero": 76,
@@ -8194,110 +8194,110 @@
   "skin": 3,
   "name": "Layla / Bunny Babe",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/shooter_02.zip",
-  "size": 3070611,
-  "sha": "050a26ffdcdb503f53838d59ad6f7003eeb0b3ae",
+  "size": 3070629,
+  "sha": "06fd7c1fd6b41cb269b5004b07b7936c81d603de",
   "files": 36,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 76,
   "skin": 4,
   "name": "Layla / Cannon and Roses",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/shooter_03.zip",
-  "size": 8156332,
-  "sha": "ec9ce9fa42821e292825f3334126a91f3ed4cb25",
-  "files": 41,
-  "built": "2026-12-25"
+  "size": 8162651,
+  "sha": "ae3a1796b8120239a3f9c128464eb948781d9402",
+  "files": 40,
+  "built": "2026-12-28"
  },
  {
   "hero": 76,
   "skin": 5,
   "name": "Layla / Blue Specter",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/shooter_04.zip",
-  "size": 2068577,
-  "sha": "8d67b69a1dce612cd294cdb5790e197cc6a5e4c9",
+  "size": 2068597,
+  "sha": "84e05cc271f50feaae2e773e983fa889b4ed9349",
   "files": 16,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 76,
   "skin": 6,
   "name": "Layla / Classic Malefic Gunner",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/shooter_05.zip",
-  "size": 2105785,
-  "sha": "55f71054451561bbfe481b9e61ac6b3cddb37996",
+  "size": 2105805,
+  "sha": "5495e278bffd63c9237a582362db08b0fcca0f7b",
   "files": 16,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 76,
   "skin": 7,
   "name": "Layla / S.A.B.E.R. Breacher",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/shooter_06.zip",
-  "size": 10205740,
-  "sha": "1fb1787bff2b964fdaed15642f5a4d89a744d621",
-  "files": 57,
-  "built": "2026-12-25"
+  "size": 9968609,
+  "sha": "de6feb4ab56f7335bb9b2b5c21592da016297278",
+  "files": 56,
+  "built": "2026-12-28"
  },
  {
   "hero": 76,
   "skin": 8,
   "name": "Layla / Blazing Gun",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/shooter_07.zip",
-  "size": 10986416,
-  "sha": "ff85aef1bffd72b25b3613295f1068c192e56522",
-  "files": 60,
-  "built": "2026-12-25"
+  "size": 10991895,
+  "sha": "3d0b7290e6334e09fc3d335e37ca2c0c5de9bdb5",
+  "files": 59,
+  "built": "2026-12-28"
  },
  {
   "hero": 76,
   "skin": 9,
   "name": "Layla / Miss Hikari",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/shooter_08.zip",
-  "size": 15966988,
-  "sha": "2cbc1ff5cc4119ec805a786918831aba38921e0e",
-  "files": 125,
-  "built": "2026-12-25"
+  "size": 15981407,
+  "sha": "e102dd09947f55726c93ea07de23d0da478b60d1",
+  "files": 124,
+  "built": "2026-12-28"
  },
  {
   "hero": 76,
   "skin": 10,
   "name": "Layla / Twilight Waltz",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/shooter_09.zip",
-  "size": 4272093,
-  "sha": "a79283abb441c4919fc939c872e71a2020e3d8f6",
-  "files": 45,
-  "built": "2026-12-25"
+  "size": 4219647,
+  "sha": "c26826199d82013a8052b17526a568cd856930c4",
+  "files": 40,
+  "built": "2026-12-28"
  },
  {
   "hero": 76,
   "skin": 11,
   "name": "Layla / Paranormal Operative",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/shooter_10.zip",
-  "size": 13850048,
-  "sha": "dc7b8c17eacb761bfbca5c96cbd5b207f5b7b12a",
-  "files": 62,
-  "built": "2026-12-25"
+  "size": 13854390,
+  "sha": "1a257a6e2646101f08075d1f325bd0fd7b4f9b5a",
+  "files": 61,
+  "built": "2026-12-28"
  },
  {
   "hero": 76,
   "skin": 12,
   "name": "Layla / The Beacon",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/shooter_11.zip",
-  "size": 24834757,
-  "sha": "625504516e9cb145552a51bf22452d66877aac81",
-  "files": 89,
-  "built": "2026-12-25"
+  "size": 24964985,
+  "sha": "766c2a5d26740ba58fcd0b69168fe169b3088796",
+  "files": 86,
+  "built": "2026-12-28"
  },
  {
   "hero": 76,
   "skin": 13,
   "name": "Layla / Prismatic Rhythm",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/shooter_12.zip",
-  "size": 25434895,
-  "sha": "fcee3cb9480cec6e449001c4477cf09f60e2a342",
-  "files": 64,
-  "built": "2026-12-25"
+  "size": 25434863,
+  "sha": "cd7f4db16c94fea5337f5c7f53ae0c5144371012",
+  "files": 63,
+  "built": "2026-12-28"
  },
  {
   "hero": 78,
@@ -8314,120 +8314,120 @@
   "skin": 3,
   "name": "Lesley / General Rosa",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/sniper_02.zip",
-  "size": 3138896,
-  "sha": "8e0b0c087d16bf31c1345dade433a286f961b3e3",
+  "size": 3138905,
+  "sha": "1ad3f6d1584ed7cd9a8320bdae41243bc6f28060",
   "files": 40,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 78,
   "skin": 4,
   "name": "Lesley / Cheergunner",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/sniper_03.zip",
-  "size": 2948720,
-  "sha": "c9fd21bb76dc5ee87e29d3df5f6a43f81d305d79",
+  "size": 2948726,
+  "sha": "250ae33eb13b480200f8701061b91c177cdf6744",
   "files": 41,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 78,
   "skin": 5,
   "name": "Lesley / Stellaris Ghost",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/sniper_04.zip",
-  "size": 13494859,
-  "sha": "4a80192590b46b514e5119f86a18bcde9b72fabe",
-  "files": 51,
-  "built": "2026-12-25"
+  "size": 13494656,
+  "sha": "76da5b6cc03323033f5f566be7cd72703fa1c39d",
+  "files": 50,
+  "built": "2026-12-28"
  },
  {
   "hero": 78,
   "skin": 6,
   "name": "Lesley / Dangerous Love",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/sniper_05.zip",
-  "size": 3548914,
-  "sha": "51118b0317b0fc344c276bff349d1848ba1223da",
-  "files": 42,
-  "built": "2026-12-25"
+  "size": 3548147,
+  "sha": "1786b140ebe0a9813a7bbb9337aa5d53d9a16c4c",
+  "files": 41,
+  "built": "2026-12-28"
  },
  {
   "hero": 78,
   "skin": 7,
   "name": "Lesley / Angelic Agent",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/sniper_06.zip",
-  "size": 19900001,
-  "sha": "b8b0d8b1d24901d3c4690cf03f1386029d864f3f",
-  "files": 69,
-  "built": "2026-12-25"
+  "size": 19884976,
+  "sha": "5da0e3705d7108e5fa8b0f7edf2eaeb6971cfce5",
+  "files": 63,
+  "built": "2026-12-28"
  },
  {
   "hero": 78,
   "skin": 8,
   "name": "Lesley / Lethal Lady",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/sniper_07.zip",
-  "size": 2284301,
-  "sha": "66bcddd7c96e866ffce7da3df3f6ef39fac46b2e",
+  "size": 2284311,
+  "sha": "e8eb4c821af26546c73fe9bff8d2f9a868cfa257",
   "files": 41,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 78,
   "skin": 9,
   "name": "Lesley / Falcon Mistress",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/sniper_08.zip",
-  "size": 12333606,
-  "sha": "759787f6876acf943392c41a573d0c612a552192",
-  "files": 53,
-  "built": "2026-12-25"
+  "size": 12338104,
+  "sha": "c9fdbacea8ab4bbc12bed89e4121e6663f9b0a3e",
+  "files": 52,
+  "built": "2026-12-28"
  },
  {
   "hero": 78,
   "skin": 10,
   "name": "Lesley / Hawk-eyed Sniper",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/sniper_09.zip",
-  "size": 14571090,
-  "sha": "52376541604383afbd20a45fd1edda7dcdc18a29",
-  "files": 54,
-  "built": "2026-12-25"
+  "size": 14571109,
+  "sha": "8aa0bf087da20537d5f4954f807b2dd563b0b974",
+  "files": 53,
+  "built": "2026-12-28"
  },
  {
   "hero": 78,
   "skin": 11,
   "name": "Lesley / Deadeye Spectre",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/sniper_10.zip",
-  "size": 18283287,
-  "sha": "00f2909590214fa59141f1047568d5f905570c43",
-  "files": 71,
-  "built": "2026-12-25"
+  "size": 18341509,
+  "sha": "e7b650f72a4889d6e37862a21095604c56a63f7d",
+  "files": 70,
+  "built": "2026-12-28"
  },
  {
   "hero": 78,
   "skin": 13,
   "name": "Lesley / Meowkin Hunter",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/sniper_11.zip",
-  "size": 11914088,
-  "sha": "38e1b5b62cd12c6b6d41022a01a97fb616449d28",
-  "files": 52,
-  "built": "2026-12-25"
+  "size": 11910844,
+  "sha": "895c44cf19faa4ca38e1f67abc508bab2ec78873",
+  "files": 51,
+  "built": "2026-12-28"
  },
  {
   "hero": 78,
   "skin": 12,
   "name": "Lesley / Duchess of Tides",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/sniper_12.zip",
-  "size": 12308845,
-  "sha": "f32cdc1250c81c097183bd87999748fb95bac50c",
-  "files": 56,
-  "built": "2026-12-25"
+  "size": 12348137,
+  "sha": "b352aeb896a62a6165ddf693cfd637674e88e443",
+  "files": 53,
+  "built": "2026-12-28"
  },
  {
   "hero": 78,
   "skin": 16,
   "name": "Lesley / Eye of the Sands",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/sniper_13.zip",
-  "size": 7342217,
-  "sha": "cc41d5fb04814f52a4577756ba2f2c950151e749",
+  "size": 7342184,
+  "sha": "fc24c35f94d7e8197a72c67f359eed24b4d444d0",
   "files": 50,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 116,
@@ -8444,30 +8444,30 @@
   "skin": 3,
   "name": "Tigreal / Fallen Guard",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/snow_02.zip",
-  "size": 3763206,
-  "sha": "0eda3ca42e210b8c57308c026b2a3b48c58ca8b8",
+  "size": 3763216,
+  "sha": "eb32c609f0eb599f811d436cb97e901f72b361cc",
   "files": 27,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 116,
   "skin": 4,
   "name": "Tigreal / Wyrmslayer",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/snow_03.zip",
-  "size": 2935669,
-  "sha": "16de0a335e5bec8a6ed39197d8614a8b34835635",
+  "size": 2935680,
+  "sha": "222c115138cea0d5a942cdf221bc18e2736a7800",
   "files": 28,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 116,
   "skin": 5,
   "name": "Tigreal / Lightborn - Defender",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/snow_04.zip",
-  "size": 8457940,
-  "sha": "61dad9ebd8cdd310eb5ed4307ea156ce94651d83",
-  "files": 38,
-  "built": "2026-12-25"
+  "size": 8455613,
+  "sha": "10867f6a5f809e12b65c3d06519ee08e3bdc6703",
+  "files": 37,
+  "built": "2026-12-28"
  },
  {
   "hero": 116,
@@ -8484,40 +8484,40 @@
   "skin": 6,
   "name": "Tigreal / Gold Baron",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/snow_06.zip",
-  "size": 4268249,
-  "sha": "ffa64f259e7291db7a4c6b50d497fc6c229c726d",
+  "size": 4268522,
+  "sha": "005242dc4a40760e3adb2339d44603f8e51c87db",
   "files": 28,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 116,
   "skin": 7,
   "name": "Tigreal / Galactic Marshal",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/snow_07.zip",
-  "size": 11241145,
-  "sha": "0141a10b60ccb5719007f4b3259a9321f42fc7ea",
-  "files": 51,
-  "built": "2026-12-25"
+  "size": 11238579,
+  "sha": "64e8e622b966ea9039c566ccc359f135fa001d39",
+  "files": 50,
+  "built": "2026-12-28"
  },
  {
   "hero": 116,
   "skin": 8,
   "name": "Tigreal / Pasha of Justice",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/snow_08.zip",
-  "size": 2534504,
-  "sha": "1556ef6cc050538dcfbfc6e25df78bc11e8da7b1",
+  "size": 2534783,
+  "sha": "b4e24f029cb626214bcb67244b47425ee0cf6322",
   "files": 31,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 116,
   "skin": 11,
   "name": "Tigreal / Celestial General",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/snow_09.zip",
-  "size": 16057848,
-  "sha": "8e3b3d5abb886be62aad88c3eebced9f35c3b0b8",
-  "files": 44,
-  "built": "2026-12-25"
+  "size": 16045108,
+  "sha": "bad75ddd558e78edd0dadceacdc432bec180ffbc",
+  "files": 43,
+  "built": "2026-12-28"
  },
  {
   "hero": 114,
@@ -8534,50 +8534,50 @@
   "skin": 3,
   "name": "Terizla / Flare",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/terizla_02.zip",
-  "size": 3297512,
-  "sha": "192912aad7a6a1c0f1c75a40580677e680d00d85",
+  "size": 3297812,
+  "sha": "5c6e3bf09466e73bf8fc04753e72e107aef31462",
   "files": 38,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 114,
   "skin": 4,
   "name": "Terizla / Hammer Giant",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/terizla_03.zip",
-  "size": 4095033,
-  "sha": "557c2780dba4a088bc87189e7e82722595a50feb",
+  "size": 4095043,
+  "sha": "c1175540e9cb9aac7f9cd6ab05f31c39a6c1b650",
   "files": 35,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 114,
   "skin": 5,
   "name": "Terizla / Rustwreck",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/terizla_04.zip",
-  "size": 5370437,
-  "sha": "e922ecc5d70eea0225bc4c7f71d0b72feaa0d9e9",
+  "size": 5370736,
+  "sha": "9692e6f7fc0794b8eb5b71ca55690cfe2fc61a65",
   "files": 37,
-  "built": "2026-12-25"
+  "built": "2026-12-28"
  },
  {
   "hero": 114,
   "skin": 6,
   "name": "Terizla / Flames of Judgment",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/terizla_05.zip",
-  "size": 7233005,
-  "sha": "e1beba7d6179f4d390971bd91088c192a8cf3f23",
-  "files": 40,
-  "built": "2026-12-25"
+  "size": 7232550,
+  "sha": "b510e7795d4737124f9a6c9ffe138bd6e33d6d32",
+  "files": 39,
+  "built": "2026-12-28"
  },
  {
   "hero": 114,
   "skin": 7,
   "name": "Terizla / Soulblight Tyrant",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/terizla_06.zip",
-  "size": 11583407,
-  "sha": "ad5d08142d2a21b4285e349768acaf9c38abea1a",
-  "files": 46,
-  "built": "2026-12-25"
+  "size": 11583806,
+  "sha": "7dd6844e02bac5bec48b9a6a56e096cd51ce0dd5",
+  "files": 45,
+  "built": "2026-12-28"
  },
  {
   "hero": 115,
@@ -8594,40 +8594,40 @@
   "skin": 3,
   "name": "Thamuz / Liquid Fire",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/thalmuz_02.zip",
-  "size": 3609148,
-  "sha": "437e99515e64998350d8c1bf6922e5dee2f42831",
-  "files": 40,
-  "built": "2026-12-25"
+  "size": 3481765,
+  "sha": "bf83c9449eba4e42d2cd15dfd8cc32ab54c9d9b0",
+  "files": 37,
+  "built": "2026-12-28"
  },
  {
   "hero": 115,
   "skin": 4,
   "name": "Thamuz / Abyssal Reaper",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/thalmuz_03.zip",
-  "size": 4998047,
-  "sha": "01384fc4fc4fcb473ac929029144906eb0ddb8bd",
-  "files": 40,
-  "built": "2026-12-25"
+  "size": 4870671,
+  "sha": "15c9897474605776acff66d454ccea195f8a380f",
+  "files": 37,
+  "built": "2026-12-28"
  },
  {
   "hero": 115,
   "skin": 5,
   "name": "Thamuz / General Kai",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/thalmuz_04.zip",
-  "size": 15519069,
-  "sha": "b30e5bd48e076f83656bea5735c24ed05a3c48dd",
-  "files": 47,
-  "built": "2026-12-25"
+  "size": 15628447,
+  "sha": "16bfa67885dae82d49cd30299b02e1dc3f81a054",
+  "files": 45,
+  "built": "2026-12-28"
  },
  {
   "hero": 115,
   "skin": 6,
   "name": "Thamuz / Sanctified Flame",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/thalmuz_05.zip",
-  "size": 6759032,
-  "sha": "a055c29c9087c5bff98d1261495ad349c99a8e88",
-  "files": 38,
-  "built": "2026-12-25"
+  "size": 6758571,
+  "sha": "703a044c7fc95f9ae3e066bda8fcf5591aa98492",
+  "files": 37,
+  "built": "2026-12-28"
  },
  {
   "hero": 115,
@@ -10143,10 +10143,10 @@
   "skin": 4,
   "name": "Saber / Codename - Storm",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/shikongjianhao_03_t.zip",
-  "size": 29604950,
-  "sha": "9cc8d6184b4d9cf08ac9b7ea1cd5e7aad4858b17",
-  "files": 64,
-  "built": "2026-12-25",
+  "size": 29462791,
+  "sha": "ddff84f1a8fb491f7507d55dc365bf71ef1ecd1b",
+  "files": 61,
+  "built": "2026-12-28",
   "form": "t",
   "title": "Codename - Storm",
   "stage": "Final form"
@@ -10156,10 +10156,10 @@
   "skin": 7,
   "name": "Lesley / Angelic Agent",
   "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/sniper_06_t.zip",
-  "size": 20146117,
-  "sha": "b319cddbd6500c09378a33ed79088cce9d524db8",
-  "files": 68,
-  "built": "2026-12-25",
+  "size": 20137029,
+  "sha": "5db83ef959630a345ef08d108b87b1817d3c4c87",
+  "files": 62,
+  "built": "2026-12-28",
   "form": "t",
   "title": "Angelic Agent",
   "stage": "Final form"
