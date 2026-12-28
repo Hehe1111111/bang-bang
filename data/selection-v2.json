@@ -5583,10 +5583,6 @@
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/nolanosborne_03.zip",
 "size": 15585027
 },
-"a1e7ab509564468f3289ab99feae495077f0d9d3": {
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/obsidia_03.zip",
-"size": 54572658
-},
 "fdcb9c851bade33e5b4b06b0cbfbcf7566916cda": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/pakuite_07.zip",
 "size": 9753383
@@ -5666,5 +5662,9 @@
 "cefe1099fd2c91dea1df473f56f783da21e5cce6": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/xavier_02.zip",
 "size": 14672478
+},
+"96cc834d779b3dc323ccfa63447e5975259b1e25": {
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/obsidia_03.zip",
+"size": 54703241
 }
 }
