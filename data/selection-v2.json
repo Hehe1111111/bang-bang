@@ -5259,10 +5259,6 @@
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-2/xiongmao_06.zip",
 "size": 3139334
 },
-"145ace9e8357277564898aec5f9366a6aa8cae22": {
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/xiongmao_07.zip",
-"size": 11042208
-},
 "a6c3293e982dc85dfa14167c6cefca45bb417ddd": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/xiongmao_08.zip",
 "size": 8851651
@@ -5666,5 +5662,9 @@
 "5dc8ba6d259ddb51395606490527d5814ad4f3b7": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/obsidia_03.zip",
 "size": 54698896
+},
+"b01197e887e744f3a405460452cd5a13d29c1292": {
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/xiongmao_07.zip",
+"size": 11040901
 }
 }
