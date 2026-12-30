@@ -4555,10 +4555,6 @@
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/nvqishi_09.zip",
 "size": 8945267
 },
-"ac1f0191e0fd60c4a0b8882bed19dddadfd6fcb7": {
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/obsidia_02.zip",
-"size": 9860248
-},
 "3da00e4245ff14e7d8fd24358263457e6cb3203a": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-3/odette_02.zip",
 "size": 4743472
@@ -5666,5 +5662,9 @@
 "86d01f9d679c5468b7ac1be11a035e788a157b90": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-4/eudora_09.zip",
 "size": 13334833
+},
+"105c81ed6812b154fd8f2fa318cbc6fd99653d87": {
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/obsidia_02.zip",
+"size": 9861475
 }
 }
