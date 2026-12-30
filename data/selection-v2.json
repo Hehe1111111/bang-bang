@@ -4735,10 +4735,6 @@
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-1/sdhunter_05.zip",
 "size": 3884487
 },
-"4f813ad68415c6156303128f1ed472621242849f": {
-"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/sdhunter_07.zip",
-"size": 11664838
-},
 "6c9db97312c611935d6f28f8062eca860b32801d": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/selena_02.zip",
 "size": 7354814
@@ -5666,5 +5662,9 @@
 "16342be3310ccb3542ab3de426cc1bba5f7f6d24": {
 "url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/wanwan_06.zip",
 "size": 8475294
+},
+"f71a3622cd70085d53ee3b6a070cd7ceeacfc7f5": {
+"url": "https://github.com/Hehe1111111/bang-bang/releases/download/skins-6/sdhunter_07.zip",
+"size": 11666483
 }
 }
